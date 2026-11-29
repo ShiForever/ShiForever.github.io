@@ -1,15 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN" data-lang="zh">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Jiawen Shi - Homepage</title>
+  <title>施嘉文 - 个人主页 | Jiawen Shi - Homepage</title>
 
   <meta
     name="description"
-    content="Jiawen Shi, an undergraduate student in Mathematics and Applied Mathematics at Huazhong University of Science and Technology."
+    content="施嘉文（Jiawen Shi），华中科技大学数学与统计学院数学与应用数学专业（数学拔尖实验班）本科生，中国科学技术大学 VIDAR 实验室直博生。"
   >
+
+  <script>
+    (function () {
+      var params = new URLSearchParams([invalid URL]);
+      var urlLang = params.get("lang");
+      var savedLang = null;
+      try {
+        savedLang = localStorage.getItem("homepage_lang");
+      } catch (e) {}
+      var lang = (urlLang === "en" || urlLang === "zh")
+        ? urlLang
+        : (savedLang === "en" || savedLang === "zh")
+          ? savedLang
+          : "zh";
+      document.documentElement.setAttribute("data-lang", lang);
+      document.documentElement.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+    })();
+  </script>
 
   <style>
     :root {
@@ -36,9 +54,22 @@
       margin: 0;
       background: var(--background);
       color: var(--text);
-      font-family: "Trebuchet MS", Helvetica, sans-serif;
+      font-family: "Trebuchet MS", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
       font-size: 15px;
-      line-height: 1.5;
+      line-height: 1.55;
+    }
+
+    html[data-lang="zh"] body {
+      line-height: 1.7;
+    }
+
+    /* 双语切换显隐控制 */
+    html[data-lang="zh"] .lang-en {
+      display: none !important;
+    }
+
+    html[data-lang="en"] .lang-zh {
+      display: none !important;
     }
 
     a {
@@ -67,7 +98,7 @@
       margin: 0 auto;
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 24px;
     }
 
     .nav-brand {
@@ -79,10 +110,12 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 20px;
       overflow-x: auto;
       white-space: nowrap;
       scrollbar-width: none;
+      flex: 1;
+      min-width: 0;
     }
 
     .nav-links::-webkit-scrollbar {
@@ -117,6 +150,47 @@
       transform: scaleX(1);
     }
 
+    /* 语言切换按钮 */
+
+    .lang-switch {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .lang-btn {
+      padding: 2px 6px;
+      border: none;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--heading);
+    }
+
+    .lang-btn.active {
+      color: var(--heading);
+      background: rgba(112, 165, 235, 0.18);
+    }
+
+    .lang-sep {
+      color: var(--border);
+      font-size: 12px;
+      user-select: none;
+    }
+
     /* 页面主体 */
 
     main {
@@ -140,7 +214,7 @@
       margin: 0 0 22px;
       padding-bottom: 10px;
       font-size: 21px;
-      line-height: 1.2;
+      line-height: 1.25;
       border-bottom: 1px solid var(--border);
     }
 
@@ -215,9 +289,15 @@
       display: flex;
       flex-wrap: wrap;
       gap: 9px 18px;
+      align-items: center;
     }
 
     .profile-links a {
+      font-weight: 700;
+    }
+
+    .profile-email {
+      color: var(--nav-text);
       font-weight: 700;
     }
 
@@ -254,6 +334,10 @@
       margin: 4px 0 8px;
       color: var(--nav-text);
       font-style: italic;
+    }
+
+    html[data-lang="zh"] .entry-subtitle {
+      font-style: normal;
     }
 
     .news-list {
@@ -298,7 +382,7 @@
       }
 
       .nav-inner {
-        gap: 20px;
+        gap: 14px;
       }
 
       .profile {
@@ -328,18 +412,54 @@
   <!-- 顶部导航栏 -->
   <nav class="top-nav">
     <div class="nav-inner">
-      <a class="nav-brand" href="#homepage">Homepage</a>
+      <a class="nav-brand" href="#homepage">
+        <span class="lang-zh">个人主页</span>
+        <span class="lang-en">Homepage</span>
+      </a>
 
       <div class="nav-links">
-        <a href="#about-me">About Me</a>
-        <a href="#news">News</a>
-        <a href="#education">Education</a>
-        <a href="#research-interests">Research Interests</a>
-        <a href="#projects">Projects</a>
-        <a href="#coursework">Coursework</a>
-        <a href="#honors">Honors &amp; Awards</a>
-        <a href="#leadership-service">Leadership &amp; Service</a>
-        <a href="#skills">Skills</a>
+        <a href="#about-me">
+          <span class="lang-zh">个人简介</span>
+          <span class="lang-en">About Me</span>
+        </a>
+        <a href="#news">
+          <span class="lang-zh">近期动态</span>
+          <span class="lang-en">News</span>
+        </a>
+        <a href="#education">
+          <span class="lang-zh">教育背景</span>
+          <span class="lang-en">Education</span>
+        </a>
+        <a href="#research-interests">
+          <span class="lang-zh">研究兴趣</span>
+          <span class="lang-en">Research Interests</span>
+        </a>
+        <a href="#projects">
+          <span class="lang-zh">项目与学习</span>
+          <span class="lang-en">Projects</span>
+        </a>
+        <a href="#coursework">
+          <span class="lang-zh">课程与自学</span>
+          <span class="lang-en">Coursework</span>
+        </a>
+        <a href="#honors">
+          <span class="lang-zh">荣誉奖项</span>
+          <span class="lang-en">Honors &amp; Awards</span>
+        </a>
+        <a href="#leadership-service">
+          <span class="lang-zh">学生工作与服务</span>
+          <span class="lang-en">Leadership &amp; Service</span>
+        </a>
+        <a href="#skills">
+          <span class="lang-zh">专业技能</span>
+          <span class="lang-en">Skills</span>
+        </a>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn" data-lang-btn="zh">中文</button>
+        <span class="lang-sep">/</span>
+        <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
       </div>
     </div>
   </nav>
@@ -349,287 +469,357 @@
     <!-- 个人简介 -->
     <section id="about-me">
       <div class="profile">
-
-        <!-- 还没有照片时显示 JS -->
-      <img class="avatar" src="./myphoto.jpg" alt="Jiawen Shi">
+        <img class="avatar" src="./myphoto.jpg" alt="施嘉文 / Jiawen Shi">
 
         <div>
-          <div class="profile-name">Jiawen Shi</div>
+          <div class="profile-name">
+            <span class="lang-zh">施嘉文</span>
+            <span class="lang-en">Jiawen Shi</span>
+          </div>
 
-          <p class="profile-degree">
-            Undergraduate Student in Mathematics and Applied Mathematics
-          </p>
+          <p class="profile-degree lang-zh">数学与应用数学专业本科生</p>
+          <p class="profile-degree lang-en">Undergraduate Student in Mathematics and Applied Mathematics</p>
 
-          <p class="profile-degree">
-            Mathematics Honors Program (Elite Class)
-          </p>
+          <p class="profile-degree lang-zh">数学拔尖实验班</p>
+          <p class="profile-degree lang-en">Mathematics Honors Program (Elite Class)</p>
 
-          <p class="profile-degree">
-            Huazhong University of Science and Technology
-          </p>
+          <p class="profile-degree lang-zh">华中科技大学</p>
+          <p class="profile-degree lang-en">Huazhong University of Science and Technology</p>
 
-          <p class="profile-location">Wuhan, Hubei, China</p>
+          <p class="profile-location lang-zh">中国 · 湖北武汉</p>
+          <p class="profile-location lang-en">Wuhan, Hubei, China</p>
 
           <div class="profile-links">
-            <!-- 修改为你的真实邮箱 -->
-            <span style="color: #c5cad3; font-weight: 700;">
-u202310010@hust.edu.cn
-          </span>
+            <span class="profile-email">u202310010@hust.edu.cn</span>
 
-            <!-- 修改为你的 GitHub 用户名 -->
-            <a href="https://github.com/YOUR_GITHUB_USERNAME">
+            <a href="https://github.com/shiforever" target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
 
-            <!-- 上传PDF简历后取消注释 -->
-          <a href="./Jiawen_Shi_CV.pdf">CV</a>
+            <a href="./Jiawen_Shi_CV.pdf" target="_blank" rel="noopener noreferrer">
+              <span class="lang-zh">个人简历 (CV)</span>
+              <span class="lang-en">CV</span>
+            </a>
           </div>
 
           <div class="profile-intro">
-            <p>
-              I am an undergraduate student in Mathematics and Applied
-              Mathematics at the School of Mathematics and Statistics,
-              Huazhong University of Science and Technology (HUST).
-              I will join the School of Information Science and Technology 
-              at the University of Science and Technology of China (USTC) 
-              in September 2027 as a direct-entry Ph.D. student under the supervision 
-              of Prof. Zhiwei Xiong.
-            </p>
+            <div class="lang-zh">
+              <p>
+                我是华中科技大学数学与统计学院数学与应用数学专业（数学拔尖实验班）本科生。
+                将于 2027 年 9 月加入中国科学技术大学信息科学技术学院 VIDAR 实验室攻读直博学位，
+                师从熊志伟教授。
+              </p>
 
-            <p>
-              My weighted average over the first six semesters is
-              <strong>91.16/100</strong>, ranking
-              <strong>2nd among 38 students</strong>. I have received
-              systematic training in mathematical analysis, algebra,
-              probability, statistics, stochastic processes, geometry,
-              and operations research.
-            </p>
+              <p>
+                本科前六学期加权平均成绩为 <strong>91.16/100</strong>，专业排名
+                <strong>2/38</strong>。我系统接受了数学分析、高等代数、概率论、数理统计、
+                随机过程、微分几何与运筹学等扎实的数学训练。
+              </p>
 
-            <p>
-              My current interests lie at the intersection of mathematics
-              and artificial intelligence, with a focus on computer vision,
-              generative models, diffusion models, flow matching, multimodal
-              learning, and visual representation learning.
-            </p>
+              <p>
+                目前的研究兴趣位于数学与人工智能的交叉领域，重点关注计算机视觉、生成模型、
+                扩散模型（Diffusion Models）、流匹配（Flow Matching）、多模态学习与视觉表征学习。
+              </p>
+            </div>
+
+            <div class="lang-en">
+              <p>
+                I am an undergraduate student in Mathematics and Applied
+                Mathematics at the School of Mathematics and Statistics,
+                Huazhong University of Science and Technology (HUST).
+                I will join the School of Information Science and Technology
+                at the University of Science and Technology of China (USTC)
+                in September 2027 as a direct-entry Ph.D. student under the supervision
+                of Prof. Zhiwei Xiong.
+              </p>
+
+              <p>
+                My weighted average over the first six semesters is
+                <strong>91.16/100</strong>, ranking
+                <strong>2nd among 38 students</strong>. I have received
+                systematic training in mathematical analysis, algebra,
+                probability, statistics, stochastic processes, geometry,
+                and operations research.
+              </p>
+
+              <p>
+                My current interests lie at the intersection of mathematics
+                and artificial intelligence, with a focus on computer vision,
+                generative models, diffusion models, flow matching, multimodal
+                learning, and visual representation learning.
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 动态 -->
+    <!-- 近期动态 -->
     <section id="news">
-      <h1>News</h1>
+      <h1>
+        <span class="lang-zh">近期动态</span>
+        <span class="lang-en">News</span>
+      </h1>
 
       <ul class="news-list">
-          <li>
+        <li>
           <span class="news-date">2027.09</span>
-         Join the VIDAR Lab to pursue my Ph.D. degree.
+          <span class="lang-zh">加入 VIDAR 实验室攻读博士学位。</span>
+          <span class="lang-en">Join the VIDAR Lab to pursue my Ph.D. degree.</span>
         </li>
-        
-          <li>
-          <span class="news-date">2026.09-2027.8</span>
-         Get prepared for scientific research in group VIDAR lab.
+
+        <li>
+          <span class="news-date">2026.09–2027.08</span>
+          <span class="lang-zh">在 VIDAR 实验室开展科研准备与前期研究。</span>
+          <span class="lang-en">Get prepared for scientific research in the VIDAR Lab.</span>
         </li>
-        
+
         <li>
           <span class="news-date">2026.08</span>
-         Participated in a summer school program organized by Nanyang Technological University (NTU), Singapore.
+          <span class="lang-zh">参加新加坡南洋理工大学（NTU）组织的暑期学校项目。</span>
+          <span class="lang-en">Participated in a summer school program organized by Nanyang Technological University (NTU), Singapore.</span>
         </li>
 
         <li>
           <span class="news-date">2026</span>
-          Continuing independent study in diffusion models, flow matching,
-          and computer vision.
+          <span class="lang-zh">持续开展扩散模型、流匹配与计算机视觉方向的自主学习。</span>
+          <span class="lang-en">Continuing independent study in diffusion models, flow matching, and computer vision.</span>
         </li>
       </ul>
     </section>
 
-    <!-- 教育 -->
+    <!-- 教育背景 -->
     <section id="education">
-      <h1>Education</h1>
+      <h1>
+        <span class="lang-zh">教育背景</span>
+        <span class="lang-en">Education</span>
+      </h1>
 
       <div class="entry">
         <div class="entry-header">
           <span class="entry-title">
-            Huazhong University of Science and Technology
+            <span class="lang-zh">华中科技大学</span>
+            <span class="lang-en">Huazhong University of Science and Technology</span>
           </span>
 
-          <span class="entry-date">Wuhan, China</span>
+          <span class="entry-date">
+            <span class="lang-zh">中国 · 武汉</span>
+            <span class="lang-en">Wuhan, China</span>
+          </span>
         </div>
 
-        <p class="entry-subtitle">
-          Mathematics and Applied Mathematics · Mathematics Honors Program
-          (Elite/Base Class)
+        <p class="entry-subtitle lang-zh">
+          数学与应用数学 · 数学拔尖实验班
+        </p>
+        <p class="entry-subtitle lang-en">
+          Mathematics and Applied Mathematics · Mathematics Honors Program (Elite/Base Class)
         </p>
 
-        <ul>
-          <li>
-            Weighted average:
-            <strong>91.16/100</strong> over the first six semesters.
-          </li>
-   <li>
-          GPA:
-            <strong>4.52/5.00</strong> over the first six semesters.
-          </li>
-          <li>
-            Major ranking:
-            <strong>2/38</strong>.
-          </li>
-
+        <ul class="lang-zh">
+          <li>前六学期加权平均成绩：<strong>91.16/100</strong></li>
+          <li>前六学期 GPA：<strong>4.52/5.00</strong></li>
+          <li>专业排名：<strong>2/38</strong></li>
         </ul>
+
+        <ul class="lang-en">
+          <li>Weighted average: <strong>91.16/100</strong> over the first six semesters.</li>
+          <li>GPA: <strong>4.52/5.00</strong> over the first six semesters.</li>
+          <li>Major ranking: <strong>2/38</strong>.</li>
+        </ul>
+
         <p>
-  <strong>Transcript:</strong>
-  <a
-    href="./personal academic record.pdf"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    View PDF
-  </a>
-</p>
+          <strong>
+            <span class="lang-zh">成绩单：</span>
+            <span class="lang-en">Transcript:</span>
+          </strong>
+          <a
+            href="./personal academic record.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="lang-zh">查看 PDF</span>
+            <span class="lang-en">View PDF</span>
+          </a>
+        </p>
       </div>
     </section>
 
     <!-- 研究兴趣 -->
     <section id="research-interests">
-      <h1>Research Interests</h1>
+      <h1>
+        <span class="lang-zh">研究兴趣</span>
+        <span class="lang-en">Research Interests</span>
+      </h1>
 
-      <ul>
-        <li>Deep learning and computer vision</li>
-        <li>Diffusion models and flow matching,visual generative model</li>
-        <li>Multimodal learning</li>
-        <li>Reforcement learning for post training</li>
-        <li><strong>Vision foundation models</strong></li>
-        <li>Mathematical foundations of machine learning</li>
-      </ul>
+      <div class="lang-zh">
+        <ul>
+          <li>深度学习与计算机视觉</li>
+          <li>扩散模型、流匹配与视觉生成模型</li>
+          <li>多模态学习</li>
+          <li>面向后训练（Post-training）的强化学习</li>
+          <li><strong>视觉基础模型（Vision Foundation Models）</strong></li>
+          <li>机器学习的数学基础</li>
+        </ul>
 
-      <p>
-        I am particularly interested in understanding machine learning
-        models through their underlying probabilistic, optimization,
-        geometric, and representation-learning mechanisms.
-      </p>
+        <p>
+          我尤其关注从概率、优化、几何以及表征学习机制等底层视角来理解机器学习模型。
+        </p>
+      </div>
+
+      <div class="lang-en">
+        <ul>
+          <li>Deep learning and computer vision</li>
+          <li>Diffusion models, flow matching, and visual generative models</li>
+          <li>Multimodal learning</li>
+          <li>Reinforcement learning for post-training</li>
+          <li><strong>Vision foundation models</strong></li>
+          <li>Mathematical foundations of machine learning</li>
+        </ul>
+
+        <p>
+          I am particularly interested in understanding machine learning
+          models through their underlying probabilistic, optimization,
+          geometric, and representation-learning mechanisms.
+        </p>
+      </div>
     </section>
 
-    <!-- 项目 -->
+    <!-- 自主学习与项目 -->
     <section id="projects">
-      <h1>Independent Study &amp; Projects</h1>
+      <h1>
+        <span class="lang-zh">自主学习与项目</span>
+        <span class="lang-en">Independent Study &amp; Projects</span>
+      </h1>
 
       <div class="entry">
         <div class="entry-header">
           <span class="entry-title">
-            Diffusion Models and Flow Matching
+            <span class="lang-zh">扩散模型与流匹配</span>
+            <span class="lang-en">Diffusion Models and Flow Matching</span>
           </span>
 
-          <span class="entry-date">Independent Study</span>
+          <span class="entry-date">
+            <span class="lang-zh">自主学习</span>
+            <span class="lang-en">Independent Study</span>
+          </span>
         </div>
 
-        <p class="tags">
+        <p class="tags lang-zh">
+          生成建模 · 概率路径 · 分数匹配 · SDE/ODE
+        </p>
+        <p class="tags lang-en">
           Generative Modeling · Probability Paths · Score Matching · SDE/ODE
         </p>
 
-        <ul>
-          <li>
-            Studied VAE, GAN, DDPM, DDIM, score-based models, continuous
-            normalizing flows, and flow matching.
-          </li>
+        <ul class="lang-zh">
+          <li>系统学习了 VAE、GAN、DDPM、DDIM、基于分数的生成模型（Score-Based Models）、连续标准化流（CNF）及流匹配（Flow Matching）。</li>
+          <li>深入理解了扩散模型的前向加噪、反向生成、ELBO 推导、分数匹配以及 SDE/ODE 统一视角。</li>
+          <li>学习了流匹配中概率路径与速度场的构造方式。</li>
+          <li>开展了二维分布传输探索性实验，将高斯源分布传输至更复杂的目标分布。</li>
+          <li>可视化了概率分布随时间的演化过程，以直观理解生成模型的动力学机制。</li>
+        </ul>
 
-          <li>
-            Developed an understanding of forward noising, reverse
-            generation, ELBO, score matching, and the SDE/ODE perspectives
-            of diffusion models.
-          </li>
-
-          <li>
-            Studied the construction of probability paths and velocity
-            fields in flow matching.
-          </li>
-
-          <li>
-            Conducted exploratory two-dimensional experiments that transport
-            a Gaussian source distribution toward more complex target
-            distributions.
-          </li>
-
-          <li>
-            Visualized the evolution of probability distributions over time
-            to understand the dynamics of generative models.
-          </li>
+        <ul class="lang-en">
+          <li>Studied VAE, GAN, DDPM, DDIM, score-based models, continuous normalizing flows, and flow matching.</li>
+          <li>Developed an understanding of forward noising, reverse generation, ELBO, score matching, and the SDE/ODE perspectives of diffusion models.</li>
+          <li>Studied the construction of probability paths and velocity fields in flow matching.</li>
+          <li>Conducted exploratory two-dimensional experiments that transport a Gaussian source distribution toward more complex target distributions.</li>
+          <li>Visualized the evolution of probability distributions over time to understand the dynamics of generative models.</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="entry-header">
           <span class="entry-title">
-            Computer Vision and Representation Learning
+            <span class="lang-zh">计算机视觉与表征学习</span>
+            <span class="lang-en">Computer Vision and Representation Learning</span>
           </span>
 
-          <span class="entry-date">Literature Study</span>
+          <span class="entry-date">
+            <span class="lang-zh">文献研读</span>
+            <span class="lang-en">Literature Study</span>
+          </span>
         </div>
 
-        <p class="tags">
+        <p class="tags lang-zh">
+          计算机视觉 · 自监督学习 · Vision Transformer
+        </p>
+        <p class="tags lang-en">
           Computer Vision · Self-Supervised Learning · Vision Transformer
         </p>
 
-        <ul>
-          <li>
-            Studied image classification, object detection, semantic
-            segmentation, self-supervised learning, and vision transformers.
-          </li>
+        <ul class="lang-zh">
+          <li>学习了图像分类、目标检测、语义分割、自监督学习以及 Vision Transformer 等核心视觉任务与方法。</li>
+          <li>精读了 ResNet、Deformable ConvNets、Dynamic Convolution、SimCLR、MAE 等代表性论文。</li>
+          <li>重点关注网络结构设计对模型表征能力、优化特性以及训练与推理效率的影响。</li>
+        </ul>
 
-          <li>
-            Read representative papers including ResNet, Deformable
-            ConvNets, Dynamic Convolution, SimCLR, and MAE.
-          </li>
-
-          <li>
-            Focused on how architectural choices influence representation
-            capacity, optimization, training, and inference.
-          </li>
+        <ul class="lang-en">
+          <li>Studied image classification, object detection, semantic segmentation, self-supervised learning, and vision transformers.</li>
+          <li>Read representative papers including ResNet, Deformable ConvNets, Dynamic Convolution, SimCLR, and MAE.</li>
+          <li>Focused on how architectural choices influence representation capacity, optimization, training, and inference.</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="entry-header">
           <span class="entry-title">
-            Classical Image Processing Foundations
+            <span class="lang-zh">经典图像处理基础</span>
+            <span class="lang-en">Classical Image Processing Foundations</span>
           </span>
         </div>
 
-        <ul>
-          <li>
-            Studied gamma correction, histogram processing, Gaussian
-            filtering, bilateral filtering, and color-space transformations.
-          </li>
+        <ul class="lang-zh">
+          <li>学习了伽马校正、直方图处理、高斯滤波、双边滤波以及色彩空间变换等基础方法。</li>
+          <li>掌握了 Canny 边缘检测与 SIFT 特征提取原理。</li>
+        </ul>
 
-          <li>
-            Developed familiarity with Canny edge detection and SIFT
-            feature extraction.
-          </li>
+        <ul class="lang-en">
+          <li>Studied gamma correction, histogram processing, Gaussian filtering, bilateral filtering, and color-space transformations.</li>
+          <li>Developed familiarity with Canny edge detection and SIFT feature extraction.</li>
         </ul>
       </div>
     </section>
 
-    <!-- 课程 -->
+    <!-- 核心课程与自学 -->
     <section id="coursework">
-      <h1>Selected Coursework &amp; Self-Study</h1>
-<p>
-  Beyond my formal mathematics curriculum at Huazhong University of
-  Science and Technology, I have pursued a focused self-study track in
-  <strong>deep learning</strong>, <strong>computer vision</strong>,
-  <strong>generative modeling</strong>, and
-  <strong>visual representation learning</strong>, with particular
-  emphasis on <strong>diffusion models</strong> and
-  <strong>flow matching</strong>. This preparation connects my
-  mathematical foundation in probability, statistics, geometry, and
-  optimization with my goal of conducting research on generative vision,
-  visual foundation models, and mathematically grounded artificial
-  intelligence.
-</p>
-      
-      <div class="entry">
-        <h2>Mathematics</h2>
+      <h1>
+        <span class="lang-zh">核心课程与自学内容</span>
+        <span class="lang-en">Selected Coursework &amp; Self-Study</span>
+      </h1>
 
-        <p>
+      <p class="lang-zh">
+        在华中科技大学系统的数学专业课程之外，我围绕 <strong>深度学习</strong>、
+        <strong>计算机视觉</strong>、<strong>生成建模</strong> 与
+        <strong>视觉表征学习</strong> 开展了持续的自主学习，并重点钻研了
+        <strong>扩散模型</strong> 与 <strong>流匹配</strong>。这一知识积累将我在概率、统计、
+        几何与优化方面的数学基础，与我探索视觉生成、视觉基础模型及具有坚实数学基础的人工智能研究目标紧密结合。
+      </p>
+
+      <p class="lang-en">
+        Beyond my formal mathematics curriculum at Huazhong University of
+        Science and Technology, I have pursued a focused self-study track in
+        <strong>deep learning</strong>, <strong>computer vision</strong>,
+        <strong>generative modeling</strong>, and
+        <strong>visual representation learning</strong>, with particular
+        emphasis on <strong>diffusion models</strong> and
+        <strong>flow matching</strong>. This preparation connects my
+        mathematical foundation in probability, statistics, geometry, and
+        optimization with my goal of conducting research on generative vision,
+        visual foundation models, and mathematically grounded artificial
+        intelligence.
+      </p>
+
+      <div class="entry">
+        <h2>
+          <span class="lang-zh">数学基础</span>
+          <span class="lang-en">Mathematics</span>
+        </h2>
+
+        <p class="lang-zh">
+          数学分析、高等代数、概率论、数理统计、随机过程、微分几何、运筹学。
+        </p>
+        <p class="lang-en">
           Mathematical Analysis, Advanced Algebra, Probability Theory,
           Mathematical Statistics, Stochastic Processes, Differential
           Geometry, and Operations Research.
@@ -637,27 +827,45 @@ u202310010@hust.edu.cn
       </div>
 
       <div class="entry">
-        <h2>Machine Learning &amp; Deep Learning</h2>
+        <h2>
+          <span class="lang-zh">机器学习与深度学习</span>
+          <span class="lang-en">Machine Learning &amp; Deep Learning</span>
+        </h2>
 
-        <p>
+        <p class="lang-zh">
+          线性模型、神经网络、CNN、RNN、注意力机制（Attention）、Transformer、ResNet、Vision Transformer。
+        </p>
+        <p class="lang-en">
           Linear Models, Neural Networks, CNNs, RNNs, Attention,
           Transformers, ResNet, and Vision Transformer.
         </p>
       </div>
 
       <div class="entry">
-        <h2>Generative Modeling</h2>
+        <h2>
+          <span class="lang-zh">生成建模</span>
+          <span class="lang-en">Generative Modeling</span>
+        </h2>
 
-        <p>
+        <p class="lang-zh">
+          VAE、GAN、DDPM、DDIM、Score-Based Models、连续标准化流（CNF）、流匹配（Flow Matching）、SDE/ODE 理论框架。
+        </p>
+        <p class="lang-en">
           VAE, GAN, DDPM, DDIM, Score-Based Models, Continuous Normalizing
           Flows, Flow Matching, and SDE/ODE Formulations.
         </p>
       </div>
 
       <div class="entry">
-        <h2>Computer Vision</h2>
+        <h2>
+          <span class="lang-zh">计算机视觉</span>
+          <span class="lang-en">Computer Vision</span>
+        </h2>
 
-        <p>
+        <p class="lang-zh">
+          图像分类、目标检测、语义分割、自监督学习、视觉表征学习、Vision Transformer。
+        </p>
+        <p class="lang-en">
           Image Classification, Object Detection, Semantic Segmentation,
           Self-Supervised Learning, Visual Representation Learning, and
           Vision Transformers.
@@ -665,206 +873,289 @@ u202310010@hust.edu.cn
       </div>
     </section>
 
-    <!-- 获奖 -->
+    <!-- 荣誉奖项 -->
     <section id="honors">
-      <h1>Honors &amp; Awards</h1>
+      <h1>
+        <span class="lang-zh">荣誉奖项</span>
+        <span class="lang-en">Honors &amp; Awards</span>
+      </h1>
 
-      <ul>
-        <li>National Encouragement Scholarship, 2024</li>
+      <ul class="lang-zh">
+        <li><strong>国家奖学金，2026</strong></li>
+        <li>国家励志奖学金，2025</li>
+        <li>国家励志奖学金，2024</li>
+        <li>华中科技大学本科生自强励志奖学金，2024</li>
+        <li>华中科技大学本科生社会公益奖学金，2024</li>
+        <li>华中科技大学三好学生，2024</li>
+        <li>全国大学生数学建模竞赛湖北省三等奖</li>
+        <li>全国大学生数学竞赛（数学类）湖北省二等奖</li>
+      </ul>
+
+      <ul class="lang-en">
+        <li><strong>National Scholarship, 2026</strong></li>
         <li>National Encouragement Scholarship, 2025</li>
-      <li>
-        Undergraduate Self-Improvement and Endeavor Scholarship,
-        Huazhong University of Science and Technology, 2024
-      </li>
-
-      <li>
-      Undergraduate Community Service Scholarship,
-      Huazhong University of Science and Technology, 2024
-      </li>
-        <li>
-         Outstanding Student, Huazhong University of Science and Technology, 2024
-        </li>
-
-        <li>
-          China Undergraduate Mathematical Contest in Modeling,
-          Hubei Provincial Third Prize
-        </li>
-
-        <li>
-          Chinese Mathematics Competitions (CMC), Hubei Provincial
-          Second Prize, Mathematics Category
-        </li>
-
-        <li>
-       <strong>   National Scholarship, expected 2026</strong>
-        </li>
+        <li>National Encouragement Scholarship, 2024</li>
+        <li>Undergraduate Self-Improvement and Endeavor Scholarship, Huazhong University of Science and Technology, 2024</li>
+        <li>Undergraduate Community Service Scholarship, Huazhong University of Science and Technology, 2024</li>
+        <li>Outstanding Student, Huazhong University of Science and Technology, 2024</li>
+        <li>China Undergraduate Mathematical Contest in Modeling, Hubei Provincial Third Prize</li>
+        <li>Chinese Mathematics Competitions (CMC), Hubei Provincial Second Prize, Mathematics Category</li>
       </ul>
     </section>
-<!--志愿服务经历 -->
-  <section id="leadership-service">
-  <h1>Leadership &amp; Service</h1>
 
-  <!-- 部长经历 -->
-  <div class="entry">
-    <div class="entry-header">
-      <span class="entry-title">
-        School of Mathematics and Statistics,
-        Huazhong University of Science and Technology
-      </span>
+    <!-- 学生工作与志愿服务 -->
+    <section id="leadership-service">
+      <h1>
+        <span class="lang-zh">学生工作与志愿服务</span>
+        <span class="lang-en">Leadership &amp; Service</span>
+      </h1>
 
-      <span class="entry-date">2024–2026</span>
-    </div>
+      <!-- 部长经历 -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            <span class="lang-zh">华中科技大学数学与统计学院</span>
+            <span class="lang-en">School of Mathematics and Statistics, Huazhong University of Science and Technology</span>
+          </span>
 
-    <p class="entry-subtitle">
-      Head of the Volunteer Service and Social Practice Department
-    </p>
+          <span class="entry-date">2024–2026</span>
+        </div>
 
-    <ul>
-      <li>
-        Coordinated volunteer service and social practice activities
-        within the School of Mathematics and Statistics.
-      </li>
+        <p class="entry-subtitle lang-zh">志愿服务与社会实践部部长</p>
+        <p class="entry-subtitle lang-en">Head of the Volunteer Service and Social Practice Department</p>
 
-      <li>
-        Provided guidance for student summer social practice programs,
-        including project planning, team organization, implementation,
-        documentation, and outcome evaluation.
-      </li>
+        <ul class="lang-zh">
+          <li>统筹协调数学与统计学院的志愿服务与社会实践活动。</li>
+          <li>指导学生暑期社会实践项目，涵盖项目策划、团队组建、实施推进、材料归档及成果评估。</li>
+          <li>通过立项评审、进度跟进、结项答辩与经验分享会，为各学生实践团队提供全程支持。</li>
+          <li>协助组织学院迎新、校园公益活动、学业帮扶及多项大型学生活动。</li>
+        </ul>
 
-      <li>
-        Supported student teams through project review, progress
-        tracking, final presentations, and experience-sharing activities.
-      </li>
+        <ul class="lang-en">
+          <li>Coordinated volunteer service and social practice activities within the School of Mathematics and Statistics.</li>
+          <li>Provided guidance for student summer social practice programs, including project planning, team organization, implementation, documentation, and outcome evaluation.</li>
+          <li>Supported student teams through project review, progress tracking, final presentations, and experience-sharing activities.</li>
+          <li>Assisted with the coordination of new-student orientation, campus charity events, academic support activities, and major student events.</li>
+        </ul>
+      </div>
 
-      <li>
-        Assisted with the coordination of new-student orientation,
-        campus charity events, academic support activities, and major
-        student events.
-      </li>
-    </ul>
-  </div>
+      <!-- 社会实践活动 -->
+      <div class="entry">
+        <h2>
+          <span class="lang-zh">代表性社会实践与志愿服务活动</span>
+          <span class="lang-en">Selected Social Practice &amp; Service Activities</span>
+        </h2>
+      </div>
 
-  <!-- 社会实践活动 -->
-  <div class="entry">
-    <h2>Selected Social Practice &amp; Service Activities</h2>
-  </div>
+      <!-- 微积分模拟考试 -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            <span class="lang-zh">微积分模拟考试</span>
+            <span class="lang-en">Mock Calculus Examination</span>
+          </span>
 
-  <!-- 微积分模拟考试 -->
-  <div class="entry">
-    <div class="entry-header">
-      <span class="entry-title">
-        Mock Calculus Examination
-      </span>
+          <span class="entry-date">
+            <span class="lang-zh">2024.12.01–2024.12.31</span>
+            <span class="lang-en">Dec. 1–31, 2024</span>
+          </span>
+        </div>
 
-      <span class="entry-date">Dec. 1–31, 2024</span>
-    </div>
+        <p class="lang-zh">
+          参与微积分模拟考试的命题与阅卷工作，帮助同学们梳理核心知识点、备战期末考试。
+        </p>
+        <p class="lang-en">
+          Contributed to question design and paper grading for a mock
+          calculus examination, supporting students in reviewing core
+          concepts and preparing for their final examination.
+        </p>
+      </div>
 
-    <p>
-      Contributed to question design and paper grading for a mock
-      calculus examination, supporting students in reviewing core
-      concepts and preparing for their final examination.
-    </p>
-  </div>
+      <!-- 校园公益活动 -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            <span class="lang-zh">“关爱留守儿童，让希望绽放”校园公益活动</span>
+            <span class="lang-en">“Caring for Left-Behind Children, Letting Hope Blossom” Campus Charity Event</span>
+          </span>
 
-  <!-- 校园公益活动 -->
-  <div class="entry">
-    <div class="entry-header">
-      <span class="entry-title">
-        “Caring for Left-Behind Children, Letting Hope Blossom”
-        Campus Charity Event
-      </span>
+          <span class="entry-date">
+            <span class="lang-zh">2024.11.16–2024.11.17</span>
+            <span class="lang-en">Nov. 16–17, 2024</span>
+          </span>
+        </div>
 
-      <span class="entry-date">Nov. 16–17, 2024</span>
-    </div>
+        <p class="lang-zh">
+          协助策划与执行面向留守儿童关爱与帮扶的校园公益活动，提升校园公益关注度。
+        </p>
+        <p class="lang-en">
+          Helped organize and deliver a campus charity event dedicated to
+          raising awareness of and providing support for left-behind
+          children.
+        </p>
+      </div>
 
-    <p>
-      Helped organize and deliver a campus charity event dedicated to
-      raising awareness of and providing support for left-behind
-      children.
-    </p>
-  </div>
+      <!-- 学院迎新 -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            <span class="lang-zh">数学与统计学院迎新工作</span>
+            <span class="lang-en">New Student Orientation, School of Mathematics and Statistics</span>
+          </span>
 
-  <!-- 学院迎新 -->
-  <div class="entry">
-    <div class="entry-header">
-      <span class="entry-title">
-        New Student Orientation,
-        School of Mathematics and Statistics
-      </span>
+          <span class="entry-date">
+            <span class="lang-zh">2024.09.01–2024.09.07</span>
+            <span class="lang-en">Sept. 1–7, 2024</span>
+          </span>
+        </div>
 
-      <span class="entry-date">Sept. 1–7, 2024</span>
-    </div>
+        <p class="lang-zh">
+          负责新生接待、报到注册、信息咨询与现场协调等迎新服务工作。
+        </p>
+        <p class="lang-en">
+          Supported new-student reception, registration, information
+          services, and on-site coordination for incoming students.
+        </p>
+      </div>
 
-    <p>
-      Supported new-student reception, registration, information
-      services, and on-site coordination for incoming students.
-    </p>
-  </div>
+      <!-- 回访母校 -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            <span class="lang-zh">“回访母校”招生宣讲实践活动</span>
+            <span class="lang-en">Return-to-Alma-Mater Outreach Program</span>
+          </span>
 
-  <!-- 回访母校 -->
-  <div class="entry">
-    <div class="entry-header">
-      <span class="entry-title">
-        Return-to-Alma-Mater Outreach Program
-      </span>
+          <span class="entry-date">
+            <span class="lang-zh">2023.12.24–2024.02.26</span>
+            <span class="lang-en">Dec. 24, 2023–Feb. 26, 2024</span>
+          </span>
+        </div>
 
-      <span class="entry-date">
-        Dec. 24, 2023–Feb. 26, 2024
-      </span>
-    </div>
+        <p class="lang-zh">
+          回到高中母校开展宣讲交流，向学弟学妹分享大学学习体验并介绍华中科技大学。
+        </p>
+        <p class="lang-en">
+          Participated in an outreach visit to my former high school,
+          sharing university study experiences and information about
+          Huazhong University of Science and Technology with prospective
+          students.
+        </p>
+      </div>
 
-    <p>
-      Participated in an outreach visit to my former high school,
-      sharing university study experiences and information about
-      Huazhong University of Science and Technology with prospective
-      students.
-    </p>
-  </div>
+      <!-- 迎新晚会 -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">
+            <span class="lang-zh">学院迎新晚会筹备与组织</span>
+            <span class="lang-en">Welcome Gala Preparation and Organization</span>
+          </span>
 
-  <!-- 迎新晚会 -->
-  <div class="entry">
-    <div class="entry-header">
-      <span class="entry-title">
-        Welcome Gala Preparation and Organization
-      </span>
+          <span class="entry-date">
+            <span class="lang-zh">2023.11.20–2023.11.30</span>
+            <span class="lang-en">Nov. 20–30, 2023</span>
+          </span>
+        </div>
 
-      <span class="entry-date">Nov. 20–30, 2023</span>
-    </div>
+        <p class="lang-zh">
+          参与学院迎新晚会的筹备与组织，协助完成活动策划、人员协调与现场执行。
+        </p>
+        <p class="lang-en">
+          Participated in the preparation and organization of the
+          school’s welcome gala, assisting with event planning,
+          coordination, and on-site execution.
+        </p>
+      </div>
+    </section>
 
-    <p>
-      Participated in the preparation and organization of the
-      school’s welcome gala, assisting with event planning,
-      coordination, and on-site execution.
-    </p>
-  </div>
-</section>
-    <!-- 技能 -->
+    <!-- 专业技能 -->
     <section id="skills">
-      <h1>Skills</h1>
+      <h1>
+        <span class="lang-zh">专业技能</span>
+        <span class="lang-en">Skills</span>
+      </h1>
 
-      <p>
-        <strong>Mathematics:</strong>
-        Analysis, Probability, Statistics, Stochastic Processes,
-        Optimization, and Geometry.
-      </p>
+      <div class="lang-zh">
+        <p>
+          <strong>数学基础：</strong>
+          分析学、概率论、数理统计、随机过程、最优化与几何。
+        </p>
 
-      <p>
-        <strong>Artificial Intelligence:</strong>
-        Deep Learning, Generative Modeling, Diffusion Models,
-        Flow Matching, and Multimodal Learning.
-      </p>
+        <p>
+          <strong>人工智能：</strong>
+          深度学习、生成建模、扩散模型、流匹配与多模态学习。
+        </p>
 
-      <p>
-        <strong>Computer Vision:</strong>
-        Image Classification, Object Detection, Semantic Segmentation,
-        Self-Supervised Learning, and Vision Transformers.
-      </p>
+        <p>
+          <strong>计算机视觉：</strong>
+          图像分类、目标检测、语义分割、自监督学习与 Vision Transformer。
+        </p>
+      </div>
+
+      <div class="lang-en">
+        <p>
+          <strong>Mathematics:</strong>
+          Analysis, Probability, Statistics, Stochastic Processes,
+          Optimization, and Geometry.
+        </p>
+
+        <p>
+          <strong>Artificial Intelligence:</strong>
+          Deep Learning, Generative Modeling, Diffusion Models,
+          Flow Matching, and Multimodal Learning.
+        </p>
+
+        <p>
+          <strong>Computer Vision:</strong>
+          Image Classification, Object Detection, Semantic Segmentation,
+          Self-Supervised Learning, and Vision Transformers.
+        </p>
+      </div>
     </section>
 
     <footer>
-      © 2026 Jiawen Shi · Hosted with GitHub Pages
+      <span class="lang-zh">© 2026 施嘉文 · 基于 GitHub Pages 构建</span>
+      <span class="lang-en">© 2026 Jiawen Shi · Hosted with GitHub Pages</span>
     </footer>
 
   </main>
+
+  <script>
+    (function () {
+      var titles = {
+        zh: "施嘉文 - 个人主页",
+        en: "Jiawen Shi - Homepage"
+      };
+
+      function applyLang(lang, updateStorage) {
+        document.documentElement.setAttribute("data-lang", lang);
+        document.documentElement.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+        document.title = titles[lang] || titles.zh;
+
+        var buttons = document.querySelectorAll("[data-lang-btn]");
+        buttons.forEach(function (btn) {
+          var isActive = btn.getAttribute("data-lang-btn") === lang;
+          btn.classList.toggle("active", isActive);
+          btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        });
+
+        if (updateStorage) {
+          try {
+            localStorage.setItem("homepage_lang", lang);
+          } catch (e) {}
+        }
+      }
+
+      var initialLang = document.documentElement.getAttribute("data-lang") || "zh";
+      applyLang(initialLang, false);
+
+      document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var targetLang = btn.getAttribute("data-lang-btn");
+          applyLang(targetLang, true);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
