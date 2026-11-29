@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>平移旋转棋 · 典藏正式版</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 底层红木桌面纹理画布 -->
+  <canvas id="table-wood-canvas" aria-hidden="true"></canvas>
+
+  <!-- 正式开场标题界面 -->
+  <div id="title-overlay" class="overlay-backdrop">
+    <div class="title-plaque">
+      <div class="plaque-corner tl"></div>
+      <div class="plaque-corner tr"></div>
+      <div class="plaque-corner bl"></div>
+      <div class="plaque-corner br"></div>
+
+      <div class="title-seal-row">
+        <span class="vermilion-stamp">典藏</span>
+        <div class="title-heading-group">
+          <h1 class="game-title">平移旋转棋</h1>
+          <p class="game-subtitle">首翻定色 · 双盘机关 · 盲打暗战</p>
+        </div>
+      </div>
+
+      <div class="setup-grid">
+        <div class="setup-block">
+          <div class="setup-label">对弈模式</div>
+          <div class="segmented-bar" id="mode-selector">
+            <button class="seg-btn active" data-mode="pve">人机对弈</button>
+            <button class="seg-btn" data-mode="pvp">双人同屏</button>
+          </div>
+        </div>
+
+        <div class="setup-block" id="ai-tier-block">
+          <div class="setup-label">执弈 AI 棋力</div>
+          <div class="tier-grid" id="ai-tier-selector">
+            <button class="tier-btn" data-tier="easy">
+              <span class="tier-name">入门</span>
+              <span class="tier-desc">随性翻打 · 轻松体验</span>
+            </button>
+            <button class="tier-btn active" data-tier="normal">
+              <span class="tier-name">进阶</span>
+              <span class="tier-desc">单步权衡 · 善用盲炮</span>
+            </button>
+            <button class="tier-btn" data-tier="hard">
+              <span class="tier-name">高手</span>
+              <span class="tier-desc">两步连算 · 机关设伏</span>
+            </button>
+            <button class="tier-btn" data-tier="master">
+              <span class="tier-name">宗师</span>
+              <span class="tier-desc">深层博弈 · 算度冷却</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="career-strip" id="title-career-strip">
+        <div class="career-item">
+          <span class="career-val" id="stat-total">0</span>
+          <span class="career-lbl">总对局</span>
+        </div>
+        <div class="career-divider"></div>
+        <div class="career-item">
+          <span class="career-val" id="stat-winrate">0%</span>
+          <span class="career-lbl">人机胜率</span>
+        </div>
+        <div class="career-divider"></div>
+        <div class="career-item">
+          <span class="career-val" id="stat-streak">0</span>
+          <span class="career-lbl">最高连胜</span>
+        </div>
+        <div class="career-divider"></div>
+        <div class="career-item">
+          <span class="career-val" id="stat-blindkills">0</span>
+          <span class="career-lbl">盲炮斩获</span>
+        </div>
+      </div>
+
+      <div class="title-actions">
+        <button id="btn-start-game" class="brass-primary-btn">开局对弈</button>
+        <button id="btn-title-rules" class="brass-ghost-btn">详尽规则</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主对弈桌面 -->
+  <div id="tabletop" class="tabletop">
+    <!-- 顶部印章 HUD -->
+    <header id="top-hud" class="top-hud">
+      <!-- 左侧玩家席（先手 · 控制左盘 A-D） -->
+      <div class="player-seal-card" id="player-card-0">
+        <div class="seal-emblem" id="seal-emblem-0">先</div>
+        <div class="player-meta">
+          <div class="player-name-row">
+            <span class="player-name" id="player-name-0">先手方</span>
+            <span class="seat-tag">左盘 A–D</span>
+          </div>
+          <div class="player-status-row">
+            <span class="piece-count">存子 <strong id="count-0">16</strong></span>
+            <span class="cooldown-pill ready" id="cd-pill-0">首翻定色</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 中央铜牌战况栏 -->
+      <div class="center-hud-bar">
+        <div class="turn-banner">
+          <span class="turn-num" id="turn-counter">第 1 回合</span>
+          <span class="phase-dot">·</span>
+          <span class="phase-text" id="phase-text">请翻开任意暗子以定红黑</span>
+        </div>
+        <div class="intel-strip" id="intel-strip" title="基于场上明子与阵亡棋子精确推算">
+          <span class="intel-chip">暗子 <strong id="intel-hidden">32</strong></span>
+          <span class="intel-chip" id="intel-split-chip">敌暗 <strong id="intel-enemy-hidden">--</strong> / 友暗 <strong id="intel-ally-hidden">--</strong></span>
+          <span class="intel-chip accent" id="intel-cannon-chip">盲炮命中 <strong id="intel-cannon-rate">--</strong></span>
+        </div>
+        <div class="hud-icon-tools">
+          <button class="hud-tool-btn" id="btn-sound" title="音效开关">🔊</button>
+          <button class="hud-tool-btn" id="btn-rules" title="详尽规则说明书">规则</button>
+          <button class="hud-tool-btn" id="btn-drawer" title="战局棋谱与阵亡棋匣">棋谱</button>
+          <button class="hud-tool-btn" id="btn-menu" title="返回主菜单">主菜单</button>
+        </div>
+      </div>
+
+      <!-- 右侧玩家席（后手/AI · 控制右盘 E-H） -->
+      <div class="player-seal-card right" id="player-card-1">
+        <div class="player-meta">
+          <div class="player-name-row">
+            <span class="seat-tag">右盘 E–H</span>
+            <span class="player-name" id="player-name-1">后手方</span>
+          </div>
+          <div class="player-status-row">
+            <span class="cooldown-pill ready" id="cd-pill-1">首翻定色</span>
+            <span class="piece-count">存子 <strong id="count-1">16</strong></span>
+          </div>
+        </div>
+        <div class="seal-emblem" id="seal-emblem-1">后</div>
+      </div>
+    </header>
+
+    <!-- 棋盘舞台区 -->
+    <main id="board-stage" class="board-stage">
+      <div id="board-chassis" class="board-chassis">
+        <!-- 左 4x4 旋转木盘 (cols 0-3, A-D) -->
+        <section class="tray-wrapper" id="tray-wrap-0" data-tray="0">
+          <div class="tray-header-label">
+            <span class="tray-owner-badge" id="tray-badge-0">先手机关盘</span>
+            <span class="tray-coords-top"><span>A</span><span>B</span><span>C</span><span>D</span></span>
+          </div>
+          <div class="tray-mechanism-stage">
+            <div class="brass-gear-ring" id="gear-0" aria-hidden="true"></div>
+            <div class="shift-arrows-layer" id="shift-arrows-0"></div>
+            <div class="wood-tray" id="tray-0">
+              <canvas class="tray-wood-canvas" id="tray-canvas-0" width="420" height="420"></canvas>
+              <div class="grid-cells" id="grid-0"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 中央楚河铜缝（平移模式时动态加宽以防箭头拥挤） -->
+        <div class="center-seam" id="center-seam">
+          <div class="seam-line"></div>
+          <div class="seam-medallion">界</div>
+          <div class="seam-line"></div>
+        </div>
+
+        <!-- 右 4x4 旋转木盘 (cols 4-7, E-H) -->
+        <section class="tray-wrapper" id="tray-wrap-1" data-tray="1">
+          <div class="tray-header-label">
+            <span class="tray-owner-badge" id="tray-badge-1">后手机关盘</span>
+            <span class="tray-coords-top"><span>E</span><span>F</span><span>G</span><span>H</span></span>
+          </div>
+          <div class="tray-mechanism-stage">
+            <div class="brass-gear-ring" id="gear-1" aria-hidden="true"></div>
+            <div class="shift-arrows-layer" id="shift-arrows-1"></div>
+            <div class="wood-tray" id="tray-1">
+              <canvas class="tray-wood-canvas" id="tray-canvas-1" width="420" height="420"></canvas>
+              <div class="grid-cells" id="grid-1"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 特效与辅助线覆盖层 -->
+        <svg id="tactical-svg" class="tactical-svg" aria-hidden="true"></svg>
+        <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+        <div id="floating-text-layer" class="floating-text-layer" aria-hidden="true"></div>
+      </div>
+    </main>
+
+    <!-- 底部黄铜机关操作台 -->
+    <footer id="action-dock" class="action-dock">
+      <div class="dock-left-hint" id="action-hint">
+        点击任意暗子翻开，定色后解锁己方机关盘
+      </div>
+
+      <div class="dock-mechanisms">
+        <button class="mech-btn" id="btn-rot-ccw" data-mech="rot-ccw">
+          <span class="mech-icon">↺</span>
+          <span class="mech-label">逆转 90°</span>
+        </button>
+        <button class="mech-btn" id="btn-rot-cw" data-mech="rot-cw">
+          <span class="mech-icon">↻</span>
+          <span class="mech-label">顺转 90°</span>
+        </button>
+        <button class="mech-btn" id="btn-shift-mode" data-mech="shift">
+          <span class="mech-icon">⇄</span>
+          <span class="mech-label">行列平移</span>
+        </button>
+      </div>
+
+      <div class="dock-right-controls">
+        <button class="dock-sub-btn" id="btn-restart">重开本局</button>
+        <button class="dock-sub-btn danger" id="btn-resign">认输</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- 可折叠右侧抽屉：阵亡棋匣 + 战局棋谱 -->
+  <aside id="side-drawer" class="side-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>战局实录与棋匣</h2>
+      <button class="drawer-close" id="btn-close-drawer" title="收起">✕</button>
+    </div>
+    <div class="drawer-section">
+      <div class="drawer-subhead">阵亡棋匣 · 红方损失</div>
+      <div class="captured-tray" id="captured-red"><span class="empty-note">暂无阵亡</span></div>
+      <div class="drawer-subhead">阵亡棋匣 · 黑方损失</div>
+      <div class="captured-tray" id="captured-black"><span class="empty-note">暂无阵亡</span></div>
+    </div>
+    <div class="drawer-section log-section">
+      <div class="drawer-subhead">对弈棋谱</div>
+      <ol class="battle-log" id="battle-log"></ol>
+    </div>
+  </aside>
+
+  <!-- 详尽规则说明书弹窗（四标签页） -->
+  <div id="rulebook-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card rulebook-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="vermilion-stamp small">规制</span>
+          <h2>《平移旋转棋》完整规则说明书</h2>
+        </div>
+        <button class="modal-close" id="btn-close-rules">✕</button>
+      </div>
+      <div class="rule-tabs" id="rule-tabs">
+        <button class="rule-tab active" data-tab="basics">基础与定色</button>
+        <button class="rule-tab" data-tab="hierarchy">子力与吃子</button>
+        <button class="rule-tab" data-tab="mechanisms">盲打与机关</button>
+        <button class="rule-tab" data-tab="rulings">裁定与进阶</button>
+      </div>
+      <div class="rule-body" id="rule-body">
+        <!-- Tab 1 -->
+        <div class="rule-pane active" data-pane="basics">
+          <h3>一、棋盘与双盘机关座位制</h3>
+          <p>棋盘为 <strong>4 × 8（共 32 格）</strong>，由左右两块紧邻的 <strong>4 × 4 实木机关盘</strong> 组成（左盘 <code>A1–D4</code>，右盘 <code>E1–H4</code>）。中央铜缝仅标识两盘边界，<strong>完全畅通</strong>，棋子平移走子与炮隔子打子均可自由跨越中线。</p>
+          <ul>
+            <li><strong>机关盘归属座位</strong>：先手方（左席 / 人机模式中的玩家）始终控制<strong>左盘（A–D）</strong>；后手方（右席 / AI）始终控制<strong>右盘（E–H）</strong>。</li>
+            <li><strong>全盘混洗暗置</strong>：红黑各 16 枚棋子共 32 枚，完全打乱后背面朝上（统一镌刻「暗」字，不泄露颜色）随机布满全部 32 格。</li>
+          </ul>
+          <h3>二、首翻定色</h3>
+          <p>首回合<strong>不能发动任何机关</strong>，先手方必须翻开棋盘上任意一枚暗子。该暗子翻出为红色则先手执红、后手执黑；翻出为黑色则先手执黑、后手执红。定色完成后，双方立即解锁各自座位对应的机关盘。</p>
+          <h3>三、每回合行动（四选一）</h3>
+          <p>轮到己方回合时，从以下 4 种行动中任选其一，完成后回合立即结束：</p>
+          <ol>
+            <li><strong>翻开暗子</strong>：翻开全盘任意位置（不限左右盘）的一枚未翻开暗子。</li>
+            <li><strong>明子移动或吃子</strong>：移动己方一枚明子，可走入空格、吃敌方明子，或对暗子发动<strong>盲打</strong>。</li>
+            <li><strong>区域旋转 ±90°</strong>（受机关冷却限制）：将己方机关盘内全部 16 格整体顺时针或逆时针旋转 90°。</li>
+            <li><strong>行列循环平移</strong>（受机关冷却限制）：将己方机关盘内任意一条非空行或非空列循环推进 1 格。</li>
+          </ol>
+        </div>
+
+        <!-- Tab 2 -->
+        <div class="rule-pane" data-pane="hierarchy">
+          <h3>一、子力等级与数量（红黑统一显示「炮」）</h3>
+          <table class="rule-table">
+            <thead>
+              <tr><th>等级</th><th>红方</th><th>黑方</th><th>数量</th><th>吃子权限</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>7（最高）</td><td class="c-red">帅</td><td class="c-blk">将</td><td>各 1</td><td>吃除 兵/卒 外所有棋子（含同级）</td></tr>
+              <tr><td>6</td><td class="c-red">仕</td><td class="c-blk">士</td><td>各 2</td><td>吃 仕/士 及以下所有棋子</td></tr>
+              <tr><td>5</td><td class="c-red">相</td><td class="c-blk">象</td><td>各 2</td><td>吃 相/象 及以下所有棋子</td></tr>
+              <tr><td>4</td><td class="c-red">俥</td><td class="c-blk">车</td><td>各 2</td><td>吃 俥/车 及以下所有棋子</td></tr>
+              <tr><td>3</td><td class="c-red">傌</td><td class="c-blk">马</td><td>各 2</td><td>吃 傌/马 及以下所有棋子</td></tr>
+              <tr><td>2（特殊）</td><td class="c-red">炮</td><td class="c-blk">炮</td><td>各 2</td><td>走空格 1 格；隔恰 1 子直线打任意等级敌子</td></tr>
+              <tr><td>1（克将）</td><td class="c-red">兵</td><td class="c-blk">卒</td><td>各 5</td><td>吃 兵/卒 与 <strong>帅/将</strong></td></tr>
+            </tbody>
+          </table>
+          <h3>二、常规走子与炮的特殊规则</h3>
+          <ul>
+            <li><strong>普通棋子</strong>：上下左右移动 1 格，可进入空格或吃掉合法等级的相邻敌子；同级允许互吃。</li>
+            <li><strong>炮的移动</strong>：不吃子时，只能上下左右移动 <strong>1 格至空格</strong>。</li>
+            <li><strong>炮的隔子打子</strong>：沿横行或纵列直线（可跨中线覆盖全盘 4×8），与目标之间<strong>恰好隔着 1 枚任意棋子（炮架，不限红黑或明暗）</strong>时，可直接吃掉任意等级的敌方明子（含帅/将与兵/卒）。</li>
+          </ul>
+        </div>
+
+        <!-- Tab 3 -->
+        <div class="rule-pane" data-pane="mechanisms">
+          <h3>一、盲打暗子规则</h3>
+          <p><strong>普通棋子盲打相邻暗子</strong>：攻击时目标暗子立即翻开，按翻出结果瞬间结算：</p>
+          <ul>
+            <li><strong>翻出友军</strong>：<strong>安全翻开</strong>，友军留在原地翻明，攻击方退回原位，无伤亡。</li>
+            <li><strong>翻出可吃的敌军</strong>：攻击成功，敌子阵亡，攻击方进驻该格。</li>
+            <li><strong>翻出不可吃的敌军</strong>（等级高于己方，或帅/将误撞兵/卒）：攻击方<strong>当场暴毙</strong>，敌子留在原地翻明。</li>
+          </ul>
+          <p><strong>炮隔子盲打暗子</strong>：炮隔恰 1 枚炮架射击未翻开暗子时，目标立即翻开：</p>
+          <ul>
+            <li><strong>翻出敌军</strong>：无视等级直接击杀，炮进驻该格。</li>
+            <li><strong>翻出友军</strong>：误伤反噬，<strong>炮自身暴毙</strong>，友军留在原地翻明。</li>
+          </ul>
+          <h3>二、双盘机关与「共享 1 回合冷却」</h3>
+          <ul>
+            <li><strong>区域旋转 ±90°</strong>：将己方 4×4 机关盘内全部 16 格（含空格、暗子、闯入的敌方棋子）整体顺时针或逆时针旋转 90°。</li>
+            <li><strong>行列循环平移</strong>：在己方 4×4 机关盘内任选一条<strong>至少含 1 枚棋子</strong>的行或列，整体向选定方向推动 1 格，边缘棋子从另一端循环绕回。</li>
+            <li><strong>共享机关冷却（核心节奏限制）</strong>：<strong>区域旋转</strong>与<strong>行列平移</strong>共享 <strong>1 回合冷却</strong>。发动任一机关后，你的<strong>下一个回合</strong>无法再使用旋转或平移（必须翻棋或走子），再下一回合自动恢复就绪。</li>
+          </ul>
+        </div>
+
+        <!-- Tab 4 -->
+        <div class="rule-pane" data-pane="rulings">
+          <h3>一、胜负与和棋裁定</h3>
+          <ul>
+            <li><strong>全歼获胜</strong>：对手场上剩余棋子数（明子 + 暗子）归零时，己方立即获胜。</li>
+            <li><strong>绝对子力压制判胜</strong>：当敌方剩余暗子归零（敌方场上棋子已全部翻明），且己方明子中存在至少一枚「无敌子」（等级严格高于对手最大棋子、对手无有效「炮」威胁，且若该子为帅/将时对手无兵/卒）能通吃对手全部剩余棋子时，<strong>直接判己方获胜</strong>。</li>
+            <li><strong>困毙获胜</strong>：轮到一方行动时，若其没有任何合法步法（无暗可翻、无子可走且机关处于冷却或空盘），判该方负。</li>
+            <li><strong>60 步自然和棋</strong>：连续 60 个半回合（双方各 30 步）内既无翻棋也无吃子/暴毙，自动判和以防循环僵持。</li>
+          </ul>
+          <h3>二、实战细节与策略提示</h3>
+          <ul>
+            <li><strong>善用暗子情报</strong>：顶部铜牌会依据已知明子与阵亡棋子实时计算剩余敌暗/友暗比例与<strong>盲炮命中率</strong>。当敌暗比例高于 65% 时，盲炮往往是破局利器。</li>
+            <li><strong>悬停预览机关轨迹</strong>：鼠标悬停在旋转按钮或平移箭头上，棋盘会显示半透明幽灵棋子落点；选中己方「炮」并将鼠标悬停在射程目标上时，会高亮显示弹道虚线与炮架。</li>
+            <li><strong>机关连招思路</strong>：利用旋转将己方高子送至中线边缘突袭对盘，或通过行列平移为炮凭空制造炮架、把对手的帅/将转到己方兵/卒面前。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 胜利视频动画全屏覆盖层 -->
+  <div id="victory-video-overlay" class="victory-video-overlay hidden" aria-hidden="true">
+    <video id="victory-video" src="video.mp4" playsinline preload="auto"></video>
+    <div class="video-controls-bar">
+      <button id="btn-video-unmute" class="video-ctrl-btn hidden">🔇 开启原声</button>
+      <button id="btn-skip-video" class="video-ctrl-btn">跳过动画 ⏭</button>
+    </div>
+  </div>
+
+  <!-- 终局荣耀印章弹窗 -->
+  <div id="gameover-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card gameover-card">
+      <div class="gameover-seal-badge" id="go-seal">胜</div>
+      <h2 class="go-title" id="go-title">红方大胜</h2>
+      <div class="go-honor-tag" id="go-honor">神机妙算</div>
+      <p class="go-reason" id="go-reason">对手已全军覆没</p>
+      <div class="go-stats-grid">
+        <div class="go-stat"><span id="go-turns">0</span><label>总回合</label></div>
+        <div class="go-stat"><span id="go-captures">0</span><label>总歼敌</label></div>
+        <div class="go-stat"><span id="go-blinds">0</span><label>盲打交锋</label></div>
+        <div class="go-stat"><span id="go-mechs">0</span><label>机关发动</label></div>
+      </div>
+      <div class="go-actions">
+        <button id="btn-play-again" class="brass-primary-btn">再来一局</button>
+        <button id="btn-go-menu" class="brass-ghost-btn">返回主界面</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 按依赖顺序加载（完全兼容 file:// 双击直接运行） -->
+  <script src="audio.js"></script>
+  <script src="rules.js"></script>
+  <script src="ai.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
