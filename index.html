@@ -1,1161 +1,379 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-lang="zh">
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>施嘉文 - 个人主页 | Jiawen Shi - Homepage</title>
-
-  <meta
-    name="description"
-    content="施嘉文（Jiawen Shi），华中科技大学数学与统计学院数学与应用数学专业（数学拔尖实验班）本科生，中国科学技术大学 VIDAR 实验室直博生。"
-  >
-
-  <script>
-    (function () {
-      var params = new URLSearchParams([invalid URL]);
-      var urlLang = params.get("lang");
-      var savedLang = null;
-      try {
-        savedLang = localStorage.getItem("homepage_lang");
-      } catch (e) {}
-      var lang = (urlLang === "en" || urlLang === "zh")
-        ? urlLang
-        : (savedLang === "en" || savedLang === "zh")
-          ? savedLang
-          : "zh";
-      document.documentElement.setAttribute("data-lang", lang);
-      document.documentElement.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
-    })();
-  </script>
-
-  <style>
-    :root {
-      --background: #0f1117;
-      --nav-background: #161a22;
-      --heading: #e8eaed;
-      --text: #9aa3b2;
-      --nav-text: #c5cad3;
-      --link: #70a5eb;
-      --border: #2a303b;
-      --hover: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 80px;
-    }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family: "Trebuchet MS", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-      font-size: 15px;
-      line-height: 1.55;
-    }
-
-    html[data-lang="zh"] body {
-      line-height: 1.7;
-    }
-
-    /* 双语切换显隐控制 */
-    html[data-lang="zh"] .lang-en {
-      display: none !important;
-    }
-
-    html[data-lang="en"] .lang-zh {
-      display: none !important;
-    }
-
-    a {
-      color: var(--link);
-      text-decoration: none;
-    }
-
-    a:hover {
-      color: var(--hover);
-    }
-
-    /* 顶部导航栏 */
-
-    .top-nav {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      width: 100%;
-      background: var(--nav-background);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      width: min(1120px, calc(100% - 36px));
-      min-height: 58px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-brand {
-      flex-shrink: 0;
-      color: var(--heading);
-      font-weight: 700;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      overflow-x: auto;
-      white-space: nowrap;
-      scrollbar-width: none;
-      flex: 1;
-      min-width: 0;
-    }
-
-    .nav-links::-webkit-scrollbar {
-      display: none;
-    }
-
-    .nav-links a {
-      position: relative;
-      padding: 18px 0;
-      color: var(--nav-text);
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .nav-links a::after {
-      position: absolute;
-      right: 0;
-      bottom: 10px;
-      left: 0;
-      height: 2px;
-      background: var(--link);
-      content: "";
-      transform: scaleX(0);
-      transition: transform 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--heading);
-    }
-
-    .nav-links a:hover::after {
-      transform: scaleX(1);
-    }
-
-    /* 语言切换按钮 */
-
-    .lang-switch {
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 4px 8px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .lang-btn {
-      padding: 2px 6px;
-      border: none;
-      border-radius: 4px;
-      background: transparent;
-      color: var(--text);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: color 0.15s ease, background 0.15s ease;
-    }
-
-    .lang-btn:hover {
-      color: var(--heading);
-    }
-
-    .lang-btn.active {
-      color: var(--heading);
-      background: rgba(112, 165, 235, 0.18);
-    }
-
-    .lang-sep {
-      color: var(--border);
-      font-size: 12px;
-      user-select: none;
-    }
-
-    /* 页面主体 */
-
-    main {
-      width: min(1050px, calc(100% - 36px));
-      margin: 0 auto;
-      padding: 55px 0 80px;
-    }
-
-    section {
-      margin-bottom: 52px;
-      scroll-margin-top: 80px;
-    }
-
-    h1,
-    h2,
-    h3 {
-      color: var(--heading);
-    }
-
-    h1 {
-      margin: 0 0 22px;
-      padding-bottom: 10px;
-      font-size: 21px;
-      line-height: 1.25;
-      border-bottom: 1px solid var(--border);
-    }
-
-    h2 {
-      margin: 0 0 8px;
-      font-size: 18px;
-    }
-
-    h3 {
-      margin: 0 0 7px;
-      font-size: 16px;
-    }
-
-    p {
-      margin: 8px 0 15px;
-    }
-
-    strong {
-      color: var(--heading);
-    }
-
-    ul {
-      margin: 10px 0;
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    /* 个人信息区域 */
-
-    .profile {
-      display: grid;
-      grid-template-columns: 190px minmax(0, 1fr);
-      gap: 42px;
-      align-items: start;
-    }
-
-    .avatar {
-      width: 180px;
-      height: 180px;
-      display: grid;
-      place-items: center;
-      border: 2px solid var(--border);
-      border-radius: 8px;
-      background: var(--nav-background);
-      color: var(--heading);
-      font-size: 48px;
-      font-weight: 700;
-      object-fit: cover;
-    }
-
-    .profile-name {
-      margin: 0 0 4px;
-      color: var(--heading);
-      font-size: 25px;
-      font-weight: 700;
-    }
-
-    .profile-degree {
-      margin: 4px 0;
-      color: var(--nav-text);
-    }
-
-    .profile-location {
-      margin-top: 15px;
-    }
-
-    .profile-links {
-      margin: 17px 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px 18px;
-      align-items: center;
-    }
-
-    .profile-links a {
-      font-weight: 700;
-    }
-
-    .profile-email {
-      color: var(--nav-text);
-      font-weight: 700;
-    }
-
-    .profile-intro {
-      max-width: 760px;
-    }
-
-    /* 经历条目 */
-
-    .entry {
-      margin-bottom: 28px;
-    }
-
-    .entry-header {
-      display: flex;
-      justify-content: space-between;
-      gap: 25px;
-      align-items: baseline;
-    }
-
-    .entry-title {
-      color: var(--heading);
-      font-size: 16px;
-      font-weight: 700;
-    }
-
-    .entry-date {
-      flex-shrink: 0;
-      color: var(--nav-text);
-      font-size: 14px;
-    }
-
-    .entry-subtitle {
-      margin: 4px 0 8px;
-      color: var(--nav-text);
-      font-style: italic;
-    }
-
-    html[data-lang="zh"] .entry-subtitle {
-      font-style: normal;
-    }
-
-    .news-list {
-      padding-left: 0;
-      list-style: none;
-    }
-
-    .news-list li {
-      padding: 7px 0;
-      border-bottom: 1px dashed var(--border);
-    }
-
-    .news-date {
-      margin-right: 10px;
-      color: var(--heading);
-      font-weight: 700;
-    }
-
-    .tags {
-      margin-top: 8px;
-      color: var(--nav-text);
-      font-size: 14px;
-    }
-
-    .award-note {
-      color: #d2a85a;
-      font-style: italic;
-    }
-
-    footer {
-      margin-top: 70px;
-      padding-top: 20px;
-      color: #6f7888;
-      font-size: 13px;
-      text-align: center;
-      border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 760px) {
-      main {
-        padding-top: 35px;
-      }
-
-      .nav-inner {
-        gap: 14px;
-      }
-
-      .profile {
-        display: block;
-      }
-
-      .avatar {
-        width: 145px;
-        height: 145px;
-        margin-bottom: 25px;
-      }
-
-      .entry-header {
-        display: block;
-      }
-
-      .entry-date {
-        display: block;
-        margin-top: 4px;
-      }
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>平移旋转棋 · 典藏正式版</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
+<body>
+  <!-- 底层红木桌面纹理画布 -->
+  <canvas id="table-wood-canvas" aria-hidden="true"></canvas>
 
-<body id="homepage">
+  <!-- 正式开场标题界面 -->
+  <div id="title-overlay" class="overlay-backdrop">
+    <div class="title-plaque">
+      <div class="plaque-corner tl"></div>
+      <div class="plaque-corner tr"></div>
+      <div class="plaque-corner bl"></div>
+      <div class="plaque-corner br"></div>
 
-  <!-- 顶部导航栏 -->
-  <nav class="top-nav">
-    <div class="nav-inner">
-      <a class="nav-brand" href="#homepage">
-        <span class="lang-zh">个人主页</span>
-        <span class="lang-en">Homepage</span>
-      </a>
-
-      <div class="nav-links">
-        <a href="#about-me">
-          <span class="lang-zh">个人简介</span>
-          <span class="lang-en">About Me</span>
-        </a>
-        <a href="#news">
-          <span class="lang-zh">近期动态</span>
-          <span class="lang-en">News</span>
-        </a>
-        <a href="#education">
-          <span class="lang-zh">教育背景</span>
-          <span class="lang-en">Education</span>
-        </a>
-        <a href="#research-interests">
-          <span class="lang-zh">研究兴趣</span>
-          <span class="lang-en">Research Interests</span>
-        </a>
-        <a href="#projects">
-          <span class="lang-zh">项目与学习</span>
-          <span class="lang-en">Projects</span>
-        </a>
-        <a href="#coursework">
-          <span class="lang-zh">课程与自学</span>
-          <span class="lang-en">Coursework</span>
-        </a>
-        <a href="#honors">
-          <span class="lang-zh">荣誉奖项</span>
-          <span class="lang-en">Honors &amp; Awards</span>
-        </a>
-        <a href="#leadership-service">
-          <span class="lang-zh">学生工作与服务</span>
-          <span class="lang-en">Leadership &amp; Service</span>
-        </a>
-        <a href="#skills">
-          <span class="lang-zh">专业技能</span>
-          <span class="lang-en">Skills</span>
-        </a>
+      <div class="title-seal-row">
+        <span class="vermilion-stamp">典藏</span>
+        <div class="title-heading-group">
+          <h1 class="game-title">平移旋转棋</h1>
+          <p class="game-subtitle">首翻定色 · 双盘机关 · 盲打暗战</p>
+        </div>
       </div>
 
-      <div class="lang-switch" role="group" aria-label="Language switch">
-        <button type="button" class="lang-btn" data-lang-btn="zh">中文</button>
-        <span class="lang-sep">/</span>
-        <button type="button" class="lang-btn" data-lang-btn="en">EN</button>
+      <div class="setup-grid">
+        <div class="setup-block">
+          <div class="setup-label">对弈模式</div>
+          <div class="segmented-bar" id="mode-selector">
+            <button class="seg-btn active" data-mode="pve">人机对弈</button>
+            <button class="seg-btn" data-mode="pvp">双人同屏</button>
+          </div>
+        </div>
+
+        <div class="setup-block" id="ai-tier-block">
+          <div class="setup-label">执弈 AI 棋力</div>
+          <div class="tier-grid" id="ai-tier-selector">
+            <button class="tier-btn" data-tier="easy">
+              <span class="tier-name">入门</span>
+              <span class="tier-desc">随性翻打 · 轻松体验</span>
+            </button>
+            <button class="tier-btn active" data-tier="normal">
+              <span class="tier-name">进阶</span>
+              <span class="tier-desc">单步权衡 · 善用盲炮</span>
+            </button>
+            <button class="tier-btn" data-tier="hard">
+              <span class="tier-name">高手</span>
+              <span class="tier-desc">两步连算 · 机关设伏</span>
+            </button>
+            <button class="tier-btn" data-tier="master">
+              <span class="tier-name">宗师</span>
+              <span class="tier-desc">深层博弈 · 算度冷却</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="career-strip" id="title-career-strip">
+        <div class="career-item">
+          <span class="career-val" id="stat-total">0</span>
+          <span class="career-lbl">总对局</span>
+        </div>
+        <div class="career-divider"></div>
+        <div class="career-item">
+          <span class="career-val" id="stat-winrate">0%</span>
+          <span class="career-lbl">人机胜率</span>
+        </div>
+        <div class="career-divider"></div>
+        <div class="career-item">
+          <span class="career-val" id="stat-streak">0</span>
+          <span class="career-lbl">最高连胜</span>
+        </div>
+        <div class="career-divider"></div>
+        <div class="career-item">
+          <span class="career-val" id="stat-blindkills">0</span>
+          <span class="career-lbl">盲炮斩获</span>
+        </div>
+      </div>
+
+      <div class="title-actions">
+        <button id="btn-start-game" class="brass-primary-btn">开局对弈</button>
+        <button id="btn-title-rules" class="brass-ghost-btn">详尽规则</button>
       </div>
     </div>
-  </nav>
+  </div>
 
-  <main>
-
-    <!-- 个人简介 -->
-    <section id="about-me">
-      <div class="profile">
-        <img class="avatar" src="./myphoto.jpg" alt="施嘉文 / Jiawen Shi">
-
-        <div>
-          <div class="profile-name">
-            <span class="lang-zh">施嘉文</span>
-            <span class="lang-en">Jiawen Shi</span>
+  <!-- 主对弈桌面 -->
+  <div id="tabletop" class="tabletop">
+    <!-- 顶部印章 HUD -->
+    <header id="top-hud" class="top-hud">
+      <!-- 左侧玩家席（先手 · 控制左盘 A-D） -->
+      <div class="player-seal-card" id="player-card-0">
+        <div class="seal-emblem" id="seal-emblem-0">先</div>
+        <div class="player-meta">
+          <div class="player-name-row">
+            <span class="player-name" id="player-name-0">先手方</span>
+            <span class="seat-tag">左盘 A–D</span>
           </div>
-
-          <p class="profile-degree lang-zh">数学与应用数学专业本科生</p>
-          <p class="profile-degree lang-en">Undergraduate Student in Mathematics and Applied Mathematics</p>
-
-          <p class="profile-degree lang-zh">数学拔尖实验班</p>
-          <p class="profile-degree lang-en">Mathematics Honors Program (Elite Class)</p>
-
-          <p class="profile-degree lang-zh">华中科技大学</p>
-          <p class="profile-degree lang-en">Huazhong University of Science and Technology</p>
-
-          <p class="profile-location lang-zh">中国 · 湖北武汉</p>
-          <p class="profile-location lang-en">Wuhan, Hubei, China</p>
-
-          <div class="profile-links">
-            <span class="profile-email">u202310010@hust.edu.cn</span>
-
-            <a href="https://github.com/shiforever" target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-
-            <a href="./Jiawen_Shi_CV.pdf" target="_blank" rel="noopener noreferrer">
-              <span class="lang-zh">个人简历 (CV)</span>
-              <span class="lang-en">CV</span>
-            </a>
+          <div class="player-status-row">
+            <span class="piece-count">存子 <strong id="count-0">16</strong></span>
+            <span class="cooldown-pill ready" id="cd-pill-0">首翻定色</span>
           </div>
+        </div>
+      </div>
 
-          <div class="profile-intro">
-            <div class="lang-zh">
-              <p>
-                我是华中科技大学数学与统计学院数学与应用数学专业（数学拔尖实验班）本科生。
-                将于 2027 年 9 月加入中国科学技术大学信息科学技术学院 VIDAR 实验室攻读直博学位，
-                师从熊志伟教授。
-              </p>
+      <!-- 中央铜牌战况栏 -->
+      <div class="center-hud-bar">
+        <div class="turn-banner">
+          <span class="turn-num" id="turn-counter">第 1 回合</span>
+          <span class="phase-dot">·</span>
+          <span class="phase-text" id="phase-text">请翻开任意暗子以定红黑</span>
+        </div>
+        <div class="intel-strip" id="intel-strip" title="基于场上明子与阵亡棋子精确推算">
+          <span class="intel-chip">暗子 <strong id="intel-hidden">32</strong></span>
+          <span class="intel-chip" id="intel-split-chip">敌暗 <strong id="intel-enemy-hidden">--</strong> / 友暗 <strong id="intel-ally-hidden">--</strong></span>
+          <span class="intel-chip accent" id="intel-cannon-chip">盲炮命中 <strong id="intel-cannon-rate">--</strong></span>
+        </div>
+        <div class="hud-icon-tools">
+          <button class="hud-tool-btn" id="btn-sound" title="音效开关">🔊</button>
+          <button class="hud-tool-btn" id="btn-rules" title="详尽规则说明书">规则</button>
+          <button class="hud-tool-btn" id="btn-drawer" title="战局棋谱与阵亡棋匣">棋谱</button>
+          <button class="hud-tool-btn" id="btn-menu" title="返回主菜单">主菜单</button>
+        </div>
+      </div>
 
-              <p>
-                本科前六学期加权平均成绩为 <strong>91.16/100</strong>，专业排名
-                <strong>2/38</strong>。我系统接受了数学分析、高等代数、概率论、数理统计、
-                随机过程、微分几何与运筹学等扎实的数学训练。
-              </p>
+      <!-- 右侧玩家席（后手/AI · 控制右盘 E-H） -->
+      <div class="player-seal-card right" id="player-card-1">
+        <div class="player-meta">
+          <div class="player-name-row">
+            <span class="seat-tag">右盘 E–H</span>
+            <span class="player-name" id="player-name-1">后手方</span>
+          </div>
+          <div class="player-status-row">
+            <span class="cooldown-pill ready" id="cd-pill-1">首翻定色</span>
+            <span class="piece-count">存子 <strong id="count-1">16</strong></span>
+          </div>
+        </div>
+        <div class="seal-emblem" id="seal-emblem-1">后</div>
+      </div>
+    </header>
 
-              <p>
-                目前的研究兴趣位于数学与人工智能的交叉领域，重点关注计算机视觉、生成模型、
-                扩散模型（Diffusion Models）、流匹配（Flow Matching）、多模态学习与视觉表征学习。
-              </p>
-            </div>
-
-            <div class="lang-en">
-              <p>
-                I am an undergraduate student in Mathematics and Applied
-                Mathematics at the School of Mathematics and Statistics,
-                Huazhong University of Science and Technology (HUST).
-                I will join the School of Information Science and Technology
-                at the University of Science and Technology of China (USTC)
-                in September 2027 as a direct-entry Ph.D. student under the supervision
-                of Prof. Zhiwei Xiong.
-              </p>
-
-              <p>
-                My weighted average over the first six semesters is
-                <strong>91.16/100</strong>, ranking
-                <strong>2nd among 38 students</strong>. I have received
-                systematic training in mathematical analysis, algebra,
-                probability, statistics, stochastic processes, geometry,
-                and operations research.
-              </p>
-
-              <p>
-                My current interests lie at the intersection of mathematics
-                and artificial intelligence, with a focus on computer vision,
-                generative models, diffusion models, flow matching, multimodal
-                learning, and visual representation learning.
-              </p>
+    <!-- 棋盘舞台区 -->
+    <main id="board-stage" class="board-stage">
+      <div id="board-chassis" class="board-chassis">
+        <!-- 左 4x4 旋转木盘 (cols 0-3, A-D) -->
+        <section class="tray-wrapper" id="tray-wrap-0" data-tray="0">
+          <div class="tray-header-label">
+            <span class="tray-owner-badge" id="tray-badge-0">先手机关盘</span>
+            <span class="tray-coords-top"><span>A</span><span>B</span><span>C</span><span>D</span></span>
+          </div>
+          <div class="tray-mechanism-stage">
+            <div class="brass-gear-ring" id="gear-0" aria-hidden="true"></div>
+            <div class="shift-arrows-layer" id="shift-arrows-0"></div>
+            <div class="wood-tray" id="tray-0">
+              <canvas class="tray-wood-canvas" id="tray-canvas-0" width="420" height="420"></canvas>
+              <div class="grid-cells" id="grid-0"></div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <!-- 近期动态 -->
-    <section id="news">
-      <h1>
-        <span class="lang-zh">近期动态</span>
-        <span class="lang-en">News</span>
-      </h1>
-
-      <ul class="news-list">
-        <li>
-          <span class="news-date">2027.09</span>
-          <span class="lang-zh">加入 VIDAR 实验室攻读博士学位。</span>
-          <span class="lang-en">Join the VIDAR Lab to pursue my Ph.D. degree.</span>
-        </li>
-
-        <li>
-          <span class="news-date">2026.09–2027.08</span>
-          <span class="lang-zh">在 VIDAR 实验室开展科研准备与前期研究。</span>
-          <span class="lang-en">Get prepared for scientific research in the VIDAR Lab.</span>
-        </li>
-
-        <li>
-          <span class="news-date">2026.08</span>
-          <span class="lang-zh">参加新加坡南洋理工大学（NTU）组织的暑期学校项目。</span>
-          <span class="lang-en">Participated in a summer school program organized by Nanyang Technological University (NTU), Singapore.</span>
-        </li>
-
-        <li>
-          <span class="news-date">2026</span>
-          <span class="lang-zh">持续开展扩散模型、流匹配与计算机视觉方向的自主学习。</span>
-          <span class="lang-en">Continuing independent study in diffusion models, flow matching, and computer vision.</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- 教育背景 -->
-    <section id="education">
-      <h1>
-        <span class="lang-zh">教育背景</span>
-        <span class="lang-en">Education</span>
-      </h1>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">华中科技大学</span>
-            <span class="lang-en">Huazhong University of Science and Technology</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">中国 · 武汉</span>
-            <span class="lang-en">Wuhan, China</span>
-          </span>
+        <!-- 中央楚河铜缝（平移模式时动态加宽以防箭头拥挤） -->
+        <div class="center-seam" id="center-seam">
+          <div class="seam-line"></div>
+          <div class="seam-medallion">界</div>
+          <div class="seam-line"></div>
         </div>
 
-        <p class="entry-subtitle lang-zh">
-          数学与应用数学 · 数学拔尖实验班
-        </p>
-        <p class="entry-subtitle lang-en">
-          Mathematics and Applied Mathematics · Mathematics Honors Program (Elite/Base Class)
-        </p>
+        <!-- 右 4x4 旋转木盘 (cols 4-7, E-H) -->
+        <section class="tray-wrapper" id="tray-wrap-1" data-tray="1">
+          <div class="tray-header-label">
+            <span class="tray-owner-badge" id="tray-badge-1">后手机关盘</span>
+            <span class="tray-coords-top"><span>E</span><span>F</span><span>G</span><span>H</span></span>
+          </div>
+          <div class="tray-mechanism-stage">
+            <div class="brass-gear-ring" id="gear-1" aria-hidden="true"></div>
+            <div class="shift-arrows-layer" id="shift-arrows-1"></div>
+            <div class="wood-tray" id="tray-1">
+              <canvas class="tray-wood-canvas" id="tray-canvas-1" width="420" height="420"></canvas>
+              <div class="grid-cells" id="grid-1"></div>
+            </div>
+          </div>
+        </section>
 
-        <ul class="lang-zh">
-          <li>前六学期加权平均成绩：<strong>91.16/100</strong></li>
-          <li>前六学期 GPA：<strong>4.52/5.00</strong></li>
-          <li>专业排名：<strong>2/38</strong></li>
-        </ul>
-
-        <ul class="lang-en">
-          <li>Weighted average: <strong>91.16/100</strong> over the first six semesters.</li>
-          <li>GPA: <strong>4.52/5.00</strong> over the first six semesters.</li>
-          <li>Major ranking: <strong>2/38</strong>.</li>
-        </ul>
-
-        <p>
-          <strong>
-            <span class="lang-zh">成绩单：</span>
-            <span class="lang-en">Transcript:</span>
-          </strong>
-          <a
-            href="./personal academic record.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="lang-zh">查看 PDF</span>
-            <span class="lang-en">View PDF</span>
-          </a>
-        </p>
+        <!-- 特效与辅助线覆盖层 -->
+        <svg id="tactical-svg" class="tactical-svg" aria-hidden="true"></svg>
+        <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+        <div id="floating-text-layer" class="floating-text-layer" aria-hidden="true"></div>
       </div>
-    </section>
+    </main>
 
-    <!-- 研究兴趣 -->
-    <section id="research-interests">
-      <h1>
-        <span class="lang-zh">研究兴趣</span>
-        <span class="lang-en">Research Interests</span>
-      </h1>
-
-      <div class="lang-zh">
-        <ul>
-          <li>深度学习与计算机视觉</li>
-          <li>扩散模型、流匹配与视觉生成模型</li>
-          <li>多模态学习</li>
-          <li>面向后训练（Post-training）的强化学习</li>
-          <li><strong>视觉基础模型（Vision Foundation Models）</strong></li>
-          <li>机器学习的数学基础</li>
-        </ul>
-
-        <p>
-          我尤其关注从概率、优化、几何以及表征学习机制等底层视角来理解机器学习模型。
-        </p>
+    <!-- 底部黄铜机关操作台 -->
+    <footer id="action-dock" class="action-dock">
+      <div class="dock-left-hint" id="action-hint">
+        点击任意暗子翻开，定色后解锁己方机关盘
       </div>
 
-      <div class="lang-en">
-        <ul>
-          <li>Deep learning and computer vision</li>
-          <li>Diffusion models, flow matching, and visual generative models</li>
-          <li>Multimodal learning</li>
-          <li>Reinforcement learning for post-training</li>
-          <li><strong>Vision foundation models</strong></li>
-          <li>Mathematical foundations of machine learning</li>
-        </ul>
-
-        <p>
-          I am particularly interested in understanding machine learning
-          models through their underlying probabilistic, optimization,
-          geometric, and representation-learning mechanisms.
-        </p>
-      </div>
-    </section>
-
-    <!-- 自主学习与项目 -->
-    <section id="projects">
-      <h1>
-        <span class="lang-zh">自主学习与项目</span>
-        <span class="lang-en">Independent Study &amp; Projects</span>
-      </h1>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">扩散模型与流匹配</span>
-            <span class="lang-en">Diffusion Models and Flow Matching</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">自主学习</span>
-            <span class="lang-en">Independent Study</span>
-          </span>
-        </div>
-
-        <p class="tags lang-zh">
-          生成建模 · 概率路径 · 分数匹配 · SDE/ODE
-        </p>
-        <p class="tags lang-en">
-          Generative Modeling · Probability Paths · Score Matching · SDE/ODE
-        </p>
-
-        <ul class="lang-zh">
-          <li>系统学习了 VAE、GAN、DDPM、DDIM、基于分数的生成模型（Score-Based Models）、连续标准化流（CNF）及流匹配（Flow Matching）。</li>
-          <li>深入理解了扩散模型的前向加噪、反向生成、ELBO 推导、分数匹配以及 SDE/ODE 统一视角。</li>
-          <li>学习了流匹配中概率路径与速度场的构造方式。</li>
-          <li>开展了二维分布传输探索性实验，将高斯源分布传输至更复杂的目标分布。</li>
-          <li>可视化了概率分布随时间的演化过程，以直观理解生成模型的动力学机制。</li>
-        </ul>
-
-        <ul class="lang-en">
-          <li>Studied VAE, GAN, DDPM, DDIM, score-based models, continuous normalizing flows, and flow matching.</li>
-          <li>Developed an understanding of forward noising, reverse generation, ELBO, score matching, and the SDE/ODE perspectives of diffusion models.</li>
-          <li>Studied the construction of probability paths and velocity fields in flow matching.</li>
-          <li>Conducted exploratory two-dimensional experiments that transport a Gaussian source distribution toward more complex target distributions.</li>
-          <li>Visualized the evolution of probability distributions over time to understand the dynamics of generative models.</li>
-        </ul>
+      <div class="dock-mechanisms">
+        <button class="mech-btn" id="btn-rot-ccw" data-mech="rot-ccw">
+          <span class="mech-icon">↺</span>
+          <span class="mech-label">逆转 90°</span>
+        </button>
+        <button class="mech-btn" id="btn-rot-cw" data-mech="rot-cw">
+          <span class="mech-icon">↻</span>
+          <span class="mech-label">顺转 90°</span>
+        </button>
+        <button class="mech-btn" id="btn-shift-mode" data-mech="shift">
+          <span class="mech-icon">⇄</span>
+          <span class="mech-label">行列平移</span>
+        </button>
       </div>
 
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">计算机视觉与表征学习</span>
-            <span class="lang-en">Computer Vision and Representation Learning</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">文献研读</span>
-            <span class="lang-en">Literature Study</span>
-          </span>
-        </div>
-
-        <p class="tags lang-zh">
-          计算机视觉 · 自监督学习 · Vision Transformer
-        </p>
-        <p class="tags lang-en">
-          Computer Vision · Self-Supervised Learning · Vision Transformer
-        </p>
-
-        <ul class="lang-zh">
-          <li>学习了图像分类、目标检测、语义分割、自监督学习以及 Vision Transformer 等核心视觉任务与方法。</li>
-          <li>精读了 ResNet、Deformable ConvNets、Dynamic Convolution、SimCLR、MAE 等代表性论文。</li>
-          <li>重点关注网络结构设计对模型表征能力、优化特性以及训练与推理效率的影响。</li>
-        </ul>
-
-        <ul class="lang-en">
-          <li>Studied image classification, object detection, semantic segmentation, self-supervised learning, and vision transformers.</li>
-          <li>Read representative papers including ResNet, Deformable ConvNets, Dynamic Convolution, SimCLR, and MAE.</li>
-          <li>Focused on how architectural choices influence representation capacity, optimization, training, and inference.</li>
-        </ul>
+      <div class="dock-right-controls">
+        <button class="dock-sub-btn" id="btn-restart">重开本局</button>
+        <button class="dock-sub-btn danger" id="btn-resign">认输</button>
       </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">经典图像处理基础</span>
-            <span class="lang-en">Classical Image Processing Foundations</span>
-          </span>
-        </div>
-
-        <ul class="lang-zh">
-          <li>学习了伽马校正、直方图处理、高斯滤波、双边滤波以及色彩空间变换等基础方法。</li>
-          <li>掌握了 Canny 边缘检测与 SIFT 特征提取原理。</li>
-        </ul>
-
-        <ul class="lang-en">
-          <li>Studied gamma correction, histogram processing, Gaussian filtering, bilateral filtering, and color-space transformations.</li>
-          <li>Developed familiarity with Canny edge detection and SIFT feature extraction.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 核心课程与自学 -->
-    <section id="coursework">
-      <h1>
-        <span class="lang-zh">核心课程与自学内容</span>
-        <span class="lang-en">Selected Coursework &amp; Self-Study</span>
-      </h1>
-
-      <p class="lang-zh">
-        在华中科技大学系统的数学专业课程之外，我围绕 <strong>深度学习</strong>、
-        <strong>计算机视觉</strong>、<strong>生成建模</strong> 与
-        <strong>视觉表征学习</strong> 开展了持续的自主学习，并重点钻研了
-        <strong>扩散模型</strong> 与 <strong>流匹配</strong>。这一知识积累将我在概率、统计、
-        几何与优化方面的数学基础，与我探索视觉生成、视觉基础模型及具有坚实数学基础的人工智能研究目标紧密结合。
-      </p>
-
-      <p class="lang-en">
-        Beyond my formal mathematics curriculum at Huazhong University of
-        Science and Technology, I have pursued a focused self-study track in
-        <strong>deep learning</strong>, <strong>computer vision</strong>,
-        <strong>generative modeling</strong>, and
-        <strong>visual representation learning</strong>, with particular
-        emphasis on <strong>diffusion models</strong> and
-        <strong>flow matching</strong>. This preparation connects my
-        mathematical foundation in probability, statistics, geometry, and
-        optimization with my goal of conducting research on generative vision,
-        visual foundation models, and mathematically grounded artificial
-        intelligence.
-      </p>
-
-      <div class="entry">
-        <h2>
-          <span class="lang-zh">数学基础</span>
-          <span class="lang-en">Mathematics</span>
-        </h2>
-
-        <p class="lang-zh">
-          数学分析、高等代数、概率论、数理统计、随机过程、微分几何、运筹学。
-        </p>
-        <p class="lang-en">
-          Mathematical Analysis, Advanced Algebra, Probability Theory,
-          Mathematical Statistics, Stochastic Processes, Differential
-          Geometry, and Operations Research.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h2>
-          <span class="lang-zh">机器学习与深度学习</span>
-          <span class="lang-en">Machine Learning &amp; Deep Learning</span>
-        </h2>
-
-        <p class="lang-zh">
-          线性模型、神经网络、CNN、RNN、注意力机制（Attention）、Transformer、ResNet、Vision Transformer。
-        </p>
-        <p class="lang-en">
-          Linear Models, Neural Networks, CNNs, RNNs, Attention,
-          Transformers, ResNet, and Vision Transformer.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h2>
-          <span class="lang-zh">生成建模</span>
-          <span class="lang-en">Generative Modeling</span>
-        </h2>
-
-        <p class="lang-zh">
-          VAE、GAN、DDPM、DDIM、Score-Based Models、连续标准化流（CNF）、流匹配（Flow Matching）、SDE/ODE 理论框架。
-        </p>
-        <p class="lang-en">
-          VAE, GAN, DDPM, DDIM, Score-Based Models, Continuous Normalizing
-          Flows, Flow Matching, and SDE/ODE Formulations.
-        </p>
-      </div>
-
-      <div class="entry">
-        <h2>
-          <span class="lang-zh">计算机视觉</span>
-          <span class="lang-en">Computer Vision</span>
-        </h2>
-
-        <p class="lang-zh">
-          图像分类、目标检测、语义分割、自监督学习、视觉表征学习、Vision Transformer。
-        </p>
-        <p class="lang-en">
-          Image Classification, Object Detection, Semantic Segmentation,
-          Self-Supervised Learning, Visual Representation Learning, and
-          Vision Transformers.
-        </p>
-      </div>
-    </section>
-
-    <!-- 荣誉奖项 -->
-    <section id="honors">
-      <h1>
-        <span class="lang-zh">荣誉奖项</span>
-        <span class="lang-en">Honors &amp; Awards</span>
-      </h1>
-
-      <ul class="lang-zh">
-        <li><strong>国家奖学金，2026</strong></li>
-        <li>国家励志奖学金，2025</li>
-        <li>国家励志奖学金，2024</li>
-        <li>华中科技大学本科生自强励志奖学金，2024</li>
-        <li>华中科技大学本科生社会公益奖学金，2024</li>
-        <li>华中科技大学三好学生，2024</li>
-        <li>全国大学生数学建模竞赛湖北省三等奖</li>
-        <li>全国大学生数学竞赛（数学类）湖北省二等奖</li>
-      </ul>
-
-      <ul class="lang-en">
-        <li><strong>National Scholarship, 2026</strong></li>
-        <li>National Encouragement Scholarship, 2025</li>
-        <li>National Encouragement Scholarship, 2024</li>
-        <li>Undergraduate Self-Improvement and Endeavor Scholarship, Huazhong University of Science and Technology, 2024</li>
-        <li>Undergraduate Community Service Scholarship, Huazhong University of Science and Technology, 2024</li>
-        <li>Outstanding Student, Huazhong University of Science and Technology, 2024</li>
-        <li>China Undergraduate Mathematical Contest in Modeling, Hubei Provincial Third Prize</li>
-        <li>Chinese Mathematics Competitions (CMC), Hubei Provincial Second Prize, Mathematics Category</li>
-      </ul>
-    </section>
-
-    <!-- 学生工作与志愿服务 -->
-    <section id="leadership-service">
-      <h1>
-        <span class="lang-zh">学生工作与志愿服务</span>
-        <span class="lang-en">Leadership &amp; Service</span>
-      </h1>
-
-      <!-- 部长经历 -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">华中科技大学数学与统计学院</span>
-            <span class="lang-en">School of Mathematics and Statistics, Huazhong University of Science and Technology</span>
-          </span>
-
-          <span class="entry-date">2024–2026</span>
-        </div>
-
-        <p class="entry-subtitle lang-zh">志愿服务与社会实践部部长</p>
-        <p class="entry-subtitle lang-en">Head of the Volunteer Service and Social Practice Department</p>
-
-        <ul class="lang-zh">
-          <li>统筹协调数学与统计学院的志愿服务与社会实践活动。</li>
-          <li>指导学生暑期社会实践项目，涵盖项目策划、团队组建、实施推进、材料归档及成果评估。</li>
-          <li>通过立项评审、进度跟进、结项答辩与经验分享会，为各学生实践团队提供全程支持。</li>
-          <li>协助组织学院迎新、校园公益活动、学业帮扶及多项大型学生活动。</li>
-        </ul>
-
-        <ul class="lang-en">
-          <li>Coordinated volunteer service and social practice activities within the School of Mathematics and Statistics.</li>
-          <li>Provided guidance for student summer social practice programs, including project planning, team organization, implementation, documentation, and outcome evaluation.</li>
-          <li>Supported student teams through project review, progress tracking, final presentations, and experience-sharing activities.</li>
-          <li>Assisted with the coordination of new-student orientation, campus charity events, academic support activities, and major student events.</li>
-        </ul>
-      </div>
-
-      <!-- 社会实践活动 -->
-      <div class="entry">
-        <h2>
-          <span class="lang-zh">代表性社会实践与志愿服务活动</span>
-          <span class="lang-en">Selected Social Practice &amp; Service Activities</span>
-        </h2>
-      </div>
-
-      <!-- 微积分模拟考试 -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">微积分模拟考试</span>
-            <span class="lang-en">Mock Calculus Examination</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">2024.12.01–2024.12.31</span>
-            <span class="lang-en">Dec. 1–31, 2024</span>
-          </span>
-        </div>
-
-        <p class="lang-zh">
-          参与微积分模拟考试的命题与阅卷工作，帮助同学们梳理核心知识点、备战期末考试。
-        </p>
-        <p class="lang-en">
-          Contributed to question design and paper grading for a mock
-          calculus examination, supporting students in reviewing core
-          concepts and preparing for their final examination.
-        </p>
-      </div>
-
-      <!-- 校园公益活动 -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">“关爱留守儿童，让希望绽放”校园公益活动</span>
-            <span class="lang-en">“Caring for Left-Behind Children, Letting Hope Blossom” Campus Charity Event</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">2024.11.16–2024.11.17</span>
-            <span class="lang-en">Nov. 16–17, 2024</span>
-          </span>
-        </div>
-
-        <p class="lang-zh">
-          协助策划与执行面向留守儿童关爱与帮扶的校园公益活动，提升校园公益关注度。
-        </p>
-        <p class="lang-en">
-          Helped organize and deliver a campus charity event dedicated to
-          raising awareness of and providing support for left-behind
-          children.
-        </p>
-      </div>
-
-      <!-- 学院迎新 -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">数学与统计学院迎新工作</span>
-            <span class="lang-en">New Student Orientation, School of Mathematics and Statistics</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">2024.09.01–2024.09.07</span>
-            <span class="lang-en">Sept. 1–7, 2024</span>
-          </span>
-        </div>
-
-        <p class="lang-zh">
-          负责新生接待、报到注册、信息咨询与现场协调等迎新服务工作。
-        </p>
-        <p class="lang-en">
-          Supported new-student reception, registration, information
-          services, and on-site coordination for incoming students.
-        </p>
-      </div>
-
-      <!-- 回访母校 -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">“回访母校”招生宣讲实践活动</span>
-            <span class="lang-en">Return-to-Alma-Mater Outreach Program</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">2023.12.24–2024.02.26</span>
-            <span class="lang-en">Dec. 24, 2023–Feb. 26, 2024</span>
-          </span>
-        </div>
-
-        <p class="lang-zh">
-          回到高中母校开展宣讲交流，向学弟学妹分享大学学习体验并介绍华中科技大学。
-        </p>
-        <p class="lang-en">
-          Participated in an outreach visit to my former high school,
-          sharing university study experiences and information about
-          Huazhong University of Science and Technology with prospective
-          students.
-        </p>
-      </div>
-
-      <!-- 迎新晚会 -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">
-            <span class="lang-zh">学院迎新晚会筹备与组织</span>
-            <span class="lang-en">Welcome Gala Preparation and Organization</span>
-          </span>
-
-          <span class="entry-date">
-            <span class="lang-zh">2023.11.20–2023.11.30</span>
-            <span class="lang-en">Nov. 20–30, 2023</span>
-          </span>
-        </div>
-
-        <p class="lang-zh">
-          参与学院迎新晚会的筹备与组织，协助完成活动策划、人员协调与现场执行。
-        </p>
-        <p class="lang-en">
-          Participated in the preparation and organization of the
-          school’s welcome gala, assisting with event planning,
-          coordination, and on-site execution.
-        </p>
-      </div>
-    </section>
-
-    <!-- 专业技能 -->
-    <section id="skills">
-      <h1>
-        <span class="lang-zh">专业技能</span>
-        <span class="lang-en">Skills</span>
-      </h1>
-
-      <div class="lang-zh">
-        <p>
-          <strong>数学基础：</strong>
-          分析学、概率论、数理统计、随机过程、最优化与几何。
-        </p>
-
-        <p>
-          <strong>人工智能：</strong>
-          深度学习、生成建模、扩散模型、流匹配与多模态学习。
-        </p>
-
-        <p>
-          <strong>计算机视觉：</strong>
-          图像分类、目标检测、语义分割、自监督学习与 Vision Transformer。
-        </p>
-      </div>
-
-      <div class="lang-en">
-        <p>
-          <strong>Mathematics:</strong>
-          Analysis, Probability, Statistics, Stochastic Processes,
-          Optimization, and Geometry.
-        </p>
-
-        <p>
-          <strong>Artificial Intelligence:</strong>
-          Deep Learning, Generative Modeling, Diffusion Models,
-          Flow Matching, and Multimodal Learning.
-        </p>
-
-        <p>
-          <strong>Computer Vision:</strong>
-          Image Classification, Object Detection, Semantic Segmentation,
-          Self-Supervised Learning, and Vision Transformers.
-        </p>
-      </div>
-    </section>
-
-    <footer>
-      <span class="lang-zh">© 2026 施嘉文 · 基于 GitHub Pages 构建</span>
-      <span class="lang-en">© 2026 Jiawen Shi · Hosted with GitHub Pages</span>
     </footer>
+  </div>
 
-  </main>
+  <!-- 可折叠右侧抽屉：阵亡棋匣 + 战局棋谱 -->
+  <aside id="side-drawer" class="side-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>战局实录与棋匣</h2>
+      <button class="drawer-close" id="btn-close-drawer" title="收起">✕</button>
+    </div>
+    <div class="drawer-section">
+      <div class="drawer-subhead">阵亡棋匣 · 红方损失</div>
+      <div class="captured-tray" id="captured-red"><span class="empty-note">暂无阵亡</span></div>
+      <div class="drawer-subhead">阵亡棋匣 · 黑方损失</div>
+      <div class="captured-tray" id="captured-black"><span class="empty-note">暂无阵亡</span></div>
+    </div>
+    <div class="drawer-section log-section">
+      <div class="drawer-subhead">对弈棋谱</div>
+      <ol class="battle-log" id="battle-log"></ol>
+    </div>
+  </aside>
 
-  <script>
-    (function () {
-      var titles = {
-        zh: "施嘉文 - 个人主页",
-        en: "Jiawen Shi - Homepage"
-      };
+  <!-- 详尽规则说明书弹窗（四标签页） -->
+  <div id="rulebook-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card rulebook-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="vermilion-stamp small">规制</span>
+          <h2>《平移旋转棋》完整规则说明书</h2>
+        </div>
+        <button class="modal-close" id="btn-close-rules">✕</button>
+      </div>
+      <div class="rule-tabs" id="rule-tabs">
+        <button class="rule-tab active" data-tab="basics">基础与定色</button>
+        <button class="rule-tab" data-tab="hierarchy">子力与吃子</button>
+        <button class="rule-tab" data-tab="mechanisms">盲打与机关</button>
+        <button class="rule-tab" data-tab="rulings">裁定与进阶</button>
+      </div>
+      <div class="rule-body" id="rule-body">
+        <!-- Tab 1 -->
+        <div class="rule-pane active" data-pane="basics">
+          <h3>一、棋盘与双盘机关座位制</h3>
+          <p>棋盘为 <strong>4 × 8（共 32 格）</strong>，由左右两块紧邻的 <strong>4 × 4 实木机关盘</strong> 组成（左盘 <code>A1–D4</code>，右盘 <code>E1–H4</code>）。中央铜缝仅标识两盘边界，<strong>完全畅通</strong>，棋子平移走子与炮隔子打子均可自由跨越中线。</p>
+          <ul>
+            <li><strong>机关盘归属座位</strong>：先手方（左席 / 人机模式中的玩家）始终控制<strong>左盘（A–D）</strong>；后手方（右席 / AI）始终控制<strong>右盘（E–H）</strong>。</li>
+            <li><strong>全盘混洗暗置</strong>：红黑各 16 枚棋子共 32 枚，完全打乱后背面朝上（统一镌刻「暗」字，不泄露颜色）随机布满全部 32 格。</li>
+          </ul>
+          <h3>二、首翻定色</h3>
+          <p>首回合<strong>不能发动任何机关</strong>，先手方必须翻开棋盘上任意一枚暗子。该暗子翻出为红色则先手执红、后手执黑；翻出为黑色则先手执黑、后手执红。定色完成后，双方立即解锁各自座位对应的机关盘。</p>
+          <h3>三、每回合行动（四选一）</h3>
+          <p>轮到己方回合时，从以下 4 种行动中任选其一，完成后回合立即结束：</p>
+          <ol>
+            <li><strong>翻开暗子</strong>：翻开全盘任意位置（不限左右盘）的一枚未翻开暗子。</li>
+            <li><strong>明子移动或吃子</strong>：移动己方一枚明子，可走入空格、吃敌方明子，或对暗子发动<strong>盲打</strong>。</li>
+            <li><strong>区域旋转 ±90°</strong>（受机关冷却限制）：将己方机关盘内全部 16 格整体顺时针或逆时针旋转 90°。</li>
+            <li><strong>行列循环平移</strong>（受机关冷却限制）：将己方机关盘内任意一条非空行或非空列循环推进 1 格。</li>
+          </ol>
+        </div>
 
-      function applyLang(lang, updateStorage) {
-        document.documentElement.setAttribute("data-lang", lang);
-        document.documentElement.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
-        document.title = titles[lang] || titles.zh;
+        <!-- Tab 2 -->
+        <div class="rule-pane" data-pane="hierarchy">
+          <h3>一、子力等级与数量（红黑统一显示「炮」）</h3>
+          <table class="rule-table">
+            <thead>
+              <tr><th>等级</th><th>红方</th><th>黑方</th><th>数量</th><th>吃子权限</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>7（最高）</td><td class="c-red">帅</td><td class="c-blk">将</td><td>各 1</td><td>吃除 兵/卒 外所有棋子（含同级）</td></tr>
+              <tr><td>6</td><td class="c-red">仕</td><td class="c-blk">士</td><td>各 2</td><td>吃 仕/士 及以下所有棋子</td></tr>
+              <tr><td>5</td><td class="c-red">相</td><td class="c-blk">象</td><td>各 2</td><td>吃 相/象 及以下所有棋子</td></tr>
+              <tr><td>4</td><td class="c-red">俥</td><td class="c-blk">车</td><td>各 2</td><td>吃 俥/车 及以下所有棋子</td></tr>
+              <tr><td>3</td><td class="c-red">傌</td><td class="c-blk">马</td><td>各 2</td><td>吃 傌/马 及以下所有棋子</td></tr>
+              <tr><td>2（特殊）</td><td class="c-red">炮</td><td class="c-blk">炮</td><td>各 2</td><td>走空格 1 格；隔恰 1 子直线打任意等级敌子</td></tr>
+              <tr><td>1（克将）</td><td class="c-red">兵</td><td class="c-blk">卒</td><td>各 5</td><td>吃 兵/卒 与 <strong>帅/将</strong></td></tr>
+            </tbody>
+          </table>
+          <h3>二、常规走子与炮的特殊规则</h3>
+          <ul>
+            <li><strong>普通棋子</strong>：上下左右移动 1 格，可进入空格或吃掉合法等级的相邻敌子；同级允许互吃。</li>
+            <li><strong>炮的移动</strong>：不吃子时，只能上下左右移动 <strong>1 格至空格</strong>。</li>
+            <li><strong>炮的隔子打子</strong>：沿横行或纵列直线（可跨中线覆盖全盘 4×8），与目标之间<strong>恰好隔着 1 枚任意棋子（炮架，不限红黑或明暗）</strong>时，可直接吃掉任意等级的敌方明子（含帅/将与兵/卒）。</li>
+          </ul>
+        </div>
 
-        var buttons = document.querySelectorAll("[data-lang-btn]");
-        buttons.forEach(function (btn) {
-          var isActive = btn.getAttribute("data-lang-btn") === lang;
-          btn.classList.toggle("active", isActive);
-          btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-        });
+        <!-- Tab 3 -->
+        <div class="rule-pane" data-pane="mechanisms">
+          <h3>一、盲打暗子规则</h3>
+          <p><strong>普通棋子盲打相邻暗子</strong>：攻击时目标暗子立即翻开，按翻出结果瞬间结算：</p>
+          <ul>
+            <li><strong>翻出友军</strong>：<strong>安全翻开</strong>，友军留在原地翻明，攻击方退回原位，无伤亡。</li>
+            <li><strong>翻出可吃的敌军</strong>：攻击成功，敌子阵亡，攻击方进驻该格。</li>
+            <li><strong>翻出不可吃的敌军</strong>（等级高于己方，或帅/将误撞兵/卒）：攻击方<strong>当场暴毙</strong>，敌子留在原地翻明。</li>
+          </ul>
+          <p><strong>炮隔子盲打暗子</strong>：炮隔恰 1 枚炮架射击未翻开暗子时，目标立即翻开：</p>
+          <ul>
+            <li><strong>翻出敌军</strong>：无视等级直接击杀，炮进驻该格。</li>
+            <li><strong>翻出友军</strong>：误伤反噬，<strong>炮自身暴毙</strong>，友军留在原地翻明。</li>
+          </ul>
+          <h3>二、双盘机关与「共享 1 回合冷却」</h3>
+          <ul>
+            <li><strong>区域旋转 ±90°</strong>：将己方 4×4 机关盘内全部 16 格（含空格、暗子、闯入的敌方棋子）整体顺时针或逆时针旋转 90°。</li>
+            <li><strong>行列循环平移</strong>：在己方 4×4 机关盘内任选一条<strong>至少含 1 枚棋子</strong>的行或列，整体向选定方向推动 1 格，边缘棋子从另一端循环绕回。</li>
+            <li><strong>共享机关冷却（核心节奏限制）</strong>：<strong>区域旋转</strong>与<strong>行列平移</strong>共享 <strong>1 回合冷却</strong>。发动任一机关后，你的<strong>下一个回合</strong>无法再使用旋转或平移（必须翻棋或走子），再下一回合自动恢复就绪。</li>
+          </ul>
+        </div>
 
-        if (updateStorage) {
-          try {
-            localStorage.setItem("homepage_lang", lang);
-          } catch (e) {}
-        }
-      }
+        <!-- Tab 4 -->
+        <div class="rule-pane" data-pane="rulings">
+          <h3>一、胜负与和棋裁定</h3>
+          <ul>
+            <li><strong>全歼获胜</strong>：对手场上剩余棋子数（明子 + 暗子）归零时，己方立即获胜。</li>
+            <li><strong>绝对子力压制判胜</strong>：当敌方剩余暗子归零（敌方场上棋子已全部翻明），且己方明子中存在至少一枚「无敌子」（等级严格高于对手最大棋子、对手无有效「炮」威胁，且若该子为帅/将时对手无兵/卒）能通吃对手全部剩余棋子时，<strong>直接判己方获胜</strong>。</li>
+            <li><strong>困毙获胜</strong>：轮到一方行动时，若其没有任何合法步法（无暗可翻、无子可走且机关处于冷却或空盘），判该方负。</li>
+            <li><strong>60 步自然和棋</strong>：连续 60 个半回合（双方各 30 步）内既无翻棋也无吃子/暴毙，自动判和以防循环僵持。</li>
+          </ul>
+          <h3>二、实战细节与策略提示</h3>
+          <ul>
+            <li><strong>善用暗子情报</strong>：顶部铜牌会依据已知明子与阵亡棋子实时计算剩余敌暗/友暗比例与<strong>盲炮命中率</strong>。当敌暗比例高于 65% 时，盲炮往往是破局利器。</li>
+            <li><strong>悬停预览机关轨迹</strong>：鼠标悬停在旋转按钮或平移箭头上，棋盘会显示半透明幽灵棋子落点；选中己方「炮」并将鼠标悬停在射程目标上时，会高亮显示弹道虚线与炮架。</li>
+            <li><strong>机关连招思路</strong>：利用旋转将己方高子送至中线边缘突袭对盘，或通过行列平移为炮凭空制造炮架、把对手的帅/将转到己方兵/卒面前。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
 
-      var initialLang = document.documentElement.getAttribute("data-lang") || "zh";
-      applyLang(initialLang, false);
+  <!-- 胜利视频动画全屏覆盖层 -->
+  <div id="victory-video-overlay" class="victory-video-overlay hidden" aria-hidden="true">
+    <video id="victory-video" src="video.mp4" playsinline preload="auto"></video>
+    <div class="video-controls-bar">
+      <button id="btn-video-unmute" class="video-ctrl-btn hidden">🔇 开启原声</button>
+      <button id="btn-skip-video" class="video-ctrl-btn">跳过动画 ⏭</button>
+    </div>
+  </div>
 
-      document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var targetLang = btn.getAttribute("data-lang-btn");
-          applyLang(targetLang, true);
-        });
-      });
-    })();
-  </script>
+  <!-- 终局荣耀印章弹窗 -->
+  <div id="gameover-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card gameover-card">
+      <div class="gameover-seal-badge" id="go-seal">胜</div>
+      <h2 class="go-title" id="go-title">红方大胜</h2>
+      <div class="go-honor-tag" id="go-honor">神机妙算</div>
+      <p class="go-reason" id="go-reason">对手已全军覆没</p>
+      <div class="go-stats-grid">
+        <div class="go-stat"><span id="go-turns">0</span><label>总回合</label></div>
+        <div class="go-stat"><span id="go-captures">0</span><label>总歼敌</label></div>
+        <div class="go-stat"><span id="go-blinds">0</span><label>盲打交锋</label></div>
+        <div class="go-stat"><span id="go-mechs">0</span><label>机关发动</label></div>
+      </div>
+      <div class="go-actions">
+        <button id="btn-play-again" class="brass-primary-btn">再来一局</button>
+        <button id="btn-go-menu" class="brass-ghost-btn">返回主界面</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 按依赖顺序加载（完全兼容 file:// 双击直接运行） -->
+  <script src="audio.js"></script>
+  <script src="rules.js"></script>
+  <script src="ai.js"></script>
+  <script src="game.js"></script>
 </body>
 </html>
