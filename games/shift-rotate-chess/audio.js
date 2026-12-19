@@ -5,7 +5,8 @@
   class SoundEngine {
     constructor() {
       this.ctx = null;
-      this.enabled = localStorage.getItem('src_sound_enabled') !== 'false';
+      this.enabled = true;
+      try { this.enabled = localStorage.getItem('src_sound_enabled') !== 'false'; } catch {}
     }
 
     ensureContext() {
@@ -22,7 +23,7 @@
 
     toggle() {
       this.enabled = !this.enabled;
-      localStorage.setItem('src_sound_enabled', String(this.enabled));
+      try { localStorage.setItem('src_sound_enabled', String(this.enabled)); } catch {}
       if (this.enabled) this.playWoodClick(1.1);
       return this.enabled;
     }
