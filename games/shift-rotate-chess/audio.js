@@ -13,7 +13,9 @@
       if (!this.enabled) return null;
       if (!this.ctx) {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (AudioCtx) this.ctx = new AudioCtx();
+        if (AudioCtx) {
+          try { this.ctx = new AudioCtx(); } catch { return null; }
+        }
       }
       if (this.ctx && this.ctx.state === 'suspended') {
         this.ctx.resume().catch(() => {});
@@ -119,17 +121,19 @@
       this.playWoodClick(0.65, 0.35);
     }
 
-    playRotate() {
+    playRotate(scale = 1) {
+      if (!scale) return this.playWoodClick(.75,.25);
       const ctx = this.ensureContext();
       if (!ctx) return;
       // 模拟黄铜棘轮 4 声脆响 + 沉稳木盘咬合
       [0, 55, 115, 185].forEach((ms, idx) => {
-        setTimeout(() => this.playWoodClick(0.9 + idx * 0.11, 0.16), ms);
+        setTimeout(() => this.playWoodClick(0.9 + idx * 0.11, 0.13), ms*scale);
       });
-      setTimeout(() => this.playWoodClick(0.68, 0.32), 270);
+      setTimeout(() => this.playWoodClick(0.68, 0.32), 305*scale);
     }
 
-    playShift() {
+    playShift(scale = 1) {
+      if (!scale) return this.playWoodClick(1.04,.23);
       const ctx = this.ensureContext();
       if (!ctx) return;
       const now = ctx.currentTime;
@@ -158,7 +162,7 @@
       src.connect(bp).connect(g).connect(ctx.destination);
       src.start(now);
 
-      setTimeout(() => this.playWoodClick(1.05, 0.26), 190);
+      setTimeout(() => this.playWoodClick(1.05, 0.26), 258*scale);
     }
 
     playPentatonic(notes, stepMs = 85, vol = 0.11) {

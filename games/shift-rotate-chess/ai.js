@@ -7,7 +7,8 @@
   const cell=i=>[i>>3,i%8], index=([r,c])=>8*r+c;
   const encode=p=>!p?0:!p.revealed?DARK:p.color==='red'?p.rank:-p.rank;
   const movable=(u,v)=>u===1?v===1||v===7:u===7?v!==1:u!==2&&u>=v;
-  const same=(a,b)=>a.every((x,i)=>x===b[i]);
+  const distances=Array.from({length:32},(_,i)=>Array.from({length:32},(_,j)=>
+    abs((i>>3)-(j>>3))+abs((i%8)-(j%8))));
   const rays=Array.from({length:32},(_,i)=>[-8,8,-1,1].map(d=>{
     let a=[];
     for(let j=i+d;j>=0&&j<32&&(abs(d)===8||(j>>3)===(i>>3));j+=d)a.push(j);
@@ -49,8 +50,9 @@
     return {take,loss,safe,total:take+loss+safe};
   }
   const side=s=>s.red===s.seat?1:-1;
-  const id=s=>String.fromCharCode(...s.b,10+s.seat,20+s.cd);
-  const sig=s=>String.fromCharCode(...s.b);
+  // Coordinates alone don't identify positions: moving the same row is not
+  // available twice in a row, and a repetition must have the same side to play.
+  const sig=s=>String.fromCharCode(...s.b,10+s.seat,20+s.cd);
   function turn(s,b,mech,progress,pool=s.pool){
     return {b,pool,red:s.red,seat:1-s.seat,cd:(s.cd&~(1<<s.seat))|(mech?1<<s.seat:0),
       quiet:progress?0:s.quiet+1};
@@ -79,12 +81,26 @@
       }
     }
     if(!capturesOnly&&!(s.cd&(1<<s.seat))){
-      const seen=new Set([sig(s)]);
+      const seen=new Set([String.fromCharCode(...b)]);
       for(const m of machines[s.seat]){
         const a=b.slice();
         for(const [from,to] of m.map)a[to]=b[from];
         const k=String.fromCharCode(...a);
         if(!seen.has(k)){known.push({m,b:a,order:-7});seen.add(k)}
+      }
+      // One symmetric rotation is still legal when every effective move is
+      // blocked. Count its cooldown instead of reporting a false stalemate.
+      if(!known.length&&!chance.length&&machines[s.seat][0].map.some(([from])=>b[from])){
+        known.push({m:machines[s.seat][0],b:b.slice(),order:-7});
+      }
+    }
+    // With only one possible identity, flips and blind actions have no
+    // uncertainty. Search them at full depth, including the last hidden piece.
+    if(chance.length){
+      const rank=s.pool.findIndex(n=>n>0);
+      if(rank>0&&s.pool.every((n,k)=>!n||k===rank)){
+        for(const a of chance)known.push({...a,dark:true,rank,order:25});
+        chance.length=0;
       }
     }
     return {known,chance};
@@ -97,6 +113,7 @@
   }
   function play(s,a){
     if(a.m)return turn(s,a.b,true,false);
+    if(a.rank)return reveal(s,a,a.rank);
     const b=s.b.slice();b[a.j]=b[a.i];b[a.i]=0;
     return turn(s,b,false,a.take);
   }
@@ -115,31 +132,44 @@
   function evaluate(s,ply=0){
     const b=s.b,us=side(s),P=s.pool;
     let nr=0,nb=0,hr=0,hb=0,rm=0,bm=0,rc=0,bc=0,rp=0,bp=0,mat=0;
+    let redOfficer=0,blackOfficer=0,canAct=false;
     for(let i=1;i<8;i++){hr+=P[i];hb+=P[i+8];mat+=(P[i]-P[i+8])*worth[i]}
     for(let i=0;i<32;i++){
       const p=b[i];if(!p||p===DARK)continue;
-      if(p>0){nr++;rm=Math.max(rm,p);if(p===2)rc++;if(p===1)rp++;mat+=worth[p]}
-      else{nb++;bm=Math.max(bm,-p);if(p===-2)bc++;if(p===-1)bp++;mat-=worth[-p]}
+      if((i&4)===s.seat*4&&!(s.cd&(1<<s.seat)))canAct=true;
+      if(p>0){
+        nr++;rm=Math.max(rm,p);if(p===2)rc++;if(p===1)rp++;mat+=worth[p];
+        if(p>=3&&p<=6)redOfficer=Math.max(redOfficer,p);
+      }else{
+        nb++;bm=Math.max(bm,-p);if(p===-2)bc++;if(p===-1)bp++;mat-=worth[-p];
+        if(p<=-3&&p>=-6)blackOfficer=Math.max(blackOfficer,-p);
+      }
     }
     const n=nr+nb+hr+hb;
     let win=0;
     if(!nr&&!hr)win=-1;
     else if(!nb&&!hb)win=1;
-    else if(!hb&&rm>bm&&rm!==2&&!(bc&&n>=3)&&!(rm===7&&bp))win=1;
-    else if(!hr&&bm>rm&&bm!==2&&!(rc&&n>=3)&&!(bm===7&&rp))win=-1;
+    // Same predicate as rules.js/checkAbsoluteDominance. A pawn blocks
+    // a general's claim, but not a rook/horse/advisor/elephant on its side.
+    else if(!hb&&!(bc&&n>=3)&&(redOfficer>bm||(rm===7&&bm<7&&!bp)))win=1;
+    else if(!hr&&!(rc&&n>=3)&&(blackOfficer>rm||(bm===7&&rm<7&&!rp)))win=-1;
     if(win)return win*us*(WIN-ply);
     if(s.quiet>=60)return 0;
+    // Two exposed cannons, or cannon vs pawn, cannot ever capture. Score the
+    // line as a draw without ending play early or changing the 60-ply rule.
+    if(n===2&&!hr&&!hb&&(rc||bc)&&rm<=2&&bm<=2)return 0;
     mat+=((bm===7||P[15])?(rp+P[1])*47:0)-((rm===7||P[7])?(bp+P[9])*47:0);
     if(n<=3)mat-=((rc+P[2])-(bc+P[10]))*(n===2?485:120);
     let pos=0,ourBest=0,theirBest=0,ours=0,theirs=0;
     const late=hr+hb<5;
+    canAct=canAct||hr+hb>0;
     for(let i=0;i<32;i++){
       let p=b[i];if(!p||p===DARK)continue;
       const u=abs(p),sign=p>0?1:-1;
-      let score=4-rays[i].length,reach=0;
+      let score=0,reach=0,pressure=0;
       for(const ray of rays[i]){
         let j=ray[0];
-        if(!b[j])score+=4;
+        if(!b[j]){score+=4;if(sign===us)canAct=true}
         if(u===2){
           let screen=false;
           for(const k of ray)if(b[k]){
@@ -150,18 +180,32 @@
         const v=b[j];
         if(v===DARK||p*v>=0||(u!==2&&!movable(u,abs(v))))continue;
         const stake=worth[abs(v)];
-        if(sign===us){ourBest=Math.max(ourBest,stake);ours+=stake}
+        if(sign===us){canAct=true;ourBest=Math.max(ourBest,stake);ours+=stake}
         else{theirBest=Math.max(theirBest,stake);theirs+=stake}
       }
-      if(late&&u!==2){
+      if(late){
         for(let j=0;j<32;j++){
-          const v=b[j];if(!v||v===DARK||v*p>0||!movable(u,abs(v)))continue;
-          const d=abs((i>>3)-(j>>3))+abs(i%8-j%8);
-          reach=Math.max(reach,(10-d)*(movable(abs(v),u)?3:11));
+          const v=b[j];if(!v||v===DARK||v*p>0)continue;
+          const rank=abs(v),d=distances[i][j];
+          if(u===2){
+            // A cannon needs a screen. Seek a firing lane, not adjacency.
+            const aligned=(i>>3)===(j>>3)||i%8===j%8;
+            if(aligned&&d>=2)reach=Math.max(reach,16+rank*2);
+          }else if(movable(u,rank)){
+            const safe=!movable(rank,u);
+            const close=10-d;
+            const weight=(safe?10:3)+(rank===2?4:0)+(rank===7?6:0);
+            reach=Math.max(reach,close*weight);
+            // Reward converging on several prey, including the piece that
+            // prevents a material win. A lone fleeing target shouldn't pull
+            // every pursuer away from the other side of the board.
+            pressure+=close*(safe?2:1);
+          }
         }
       }
-      pos+=sign*(score+reach);
+      pos+=sign*(score+reach+Math.min(85,pressure));
     }
+    if(!canAct)return -WIN+ply;
     const tempo=ourBest*.65-theirBest*.18+Math.min(1400,ours)*.07-Math.min(1400,theirs)*.055;
     const cd=(s.cd&(1<<s.seat)?-10:0)+(s.cd&(1<<(1-s.seat))?10:0);
     return (mat+pos)*us+tempo+cd;
@@ -172,15 +216,41 @@
     const start=performance.now(),deadline=start+(options.ms??millis);
     const cap=options.depth??depthCap, cache=new Map(), timeout={};
     let nodes=0,depth=0;
-    const tick=()=>{if((++nodes&127)===0&&performance.now()>=deadline)throw timeout};
+    let checks=0;
+    const tick=()=>{nodes++;if((++checks&63)===0&&performance.now()>=deadline)throw timeout};
     const {known,chance}=moves(s);
     if(s.red<0){
       const choices=chance.filter(a=>a.j%8===3||a.j%8===4);
       return {action:external(choices[Math.floor(Math.random()*choices.length)]),depth:0,nodes:0};
     }
-    const repeat=history.slice(-14).map(x=>typeof x==='string'?x:sig(x));
+    const repeat=history.slice(-80).map(x=>typeof x==='string'?x:sig(x));
+    // Penalize returning to an old position and undoing the previous move,
+    // even when the opponent has moved elsewhere. Keep tactical gains worth
+    // far more than these preferences. A forced win always takes precedence.
+    const visits=new Map();
+    for(const h of repeat)visits.set(h,(visits.get(h)||0)+1);
+    let undoFrom=-1,undoTo=-1;
+    if(s.quiet>=2&&repeat.length>=2){
+      const before=repeat[repeat.length-2],after=repeat[repeat.length-1];
+      let changes=0;
+      for(let i=0;i<32;i++)if(before[i]!==after[i]){
+        changes++;
+        if(!before.charCodeAt(i))undoFrom=i;
+        if(!after.charCodeAt(i))undoTo=i;
+      }
+      if(changes!==2||before[undoTo]!==after[undoFrom])undoFrom=-1;
+    }
+    function penalty(a){
+      // Break small evaluation ties in favor of a tangible exchange. Never
+      // sacrifice a pawn (140) just to reset the quiet counter.
+      if(a.take)return -Math.min(65,25+s.quiet*2);
+      if(a.rank||a.child.quiet>=60)return 0;
+      const repeated=visits.get(sig(a.child))||0;
+      const back=a.i===undoFrom&&a.j===undoTo;
+      return Math.min(190,repeated*85)+(back?32:0)+(a.m?5:0);
+    }
     // Expectation over all distinct public ranks, weighted without replacement.
-    // At the root the strongest candidates get an explicit capture reply.
+    // At the root all candidates get an explicit capture reply.
     function expected(t,a,reply=false){
       let sum=0,count=0;
       for(let k=1;k<16;k++)if(t.pool[k]){
@@ -237,7 +307,7 @@
       if(d<=0)return calm(t,alpha,beta,ply,cap>=4?2:1);
       const initial=evaluate(t,ply);
       if(abs(initial)>WIN-500||t.quiet>=60)return initial;
-      const key=id(t)+','+t.quiet+','+d,old=cache.get(key);
+      const key=sig(t)+String.fromCharCode(...t.pool,t.quiet,d),old=cache.get(key);
       if(old!==undefined)return old;
       const {known:k,chance:c}=moves(t);
       if(!k.length&&!c.length)return -WIN+ply;
@@ -258,28 +328,37 @@
       if(best>floor)cache.set(key,best);
       return best;
     }
-    for(const a of chance){
-      a.dark=true;a.value=expected(s,a,cap>=2);
-    }
     for(const a of known){
       a.child=play(s,a);
-      const recent=sig(a.child);
-      a.penalty=repeat.filter(x=>x===recent).length*95+(a.m?5:0);
-      a.value=-evaluate(a.child,1)-a.penalty;
+      a.value=-evaluate(a.child,1);
+      if(a.value===WIN-1)return {action:external(a),depth:1,nodes,ms:Math.round(performance.now()-start)};
+      a.penalty=penalty(a);
+      // Maintain a safe response even if a small search budget expires
+      // before depth 2 completes. Screen obvious recaptures at every tier.
+      if(abs(a.value)<WIN-500&&a.child.quiet<60){
+        for(const hit of moves(a.child,true).known){
+          a.value=Math.min(a.value,evaluate(play(a.child,hit),2));
+          nodes++;
+        }
+      }
+      if(abs(a.value)<WIN-500)a.value-=a.penalty;
+    }
+    for(const a of chance){
+      a.dark=true;a.value=expected(s,a,true);
+      if(a.value===WIN-1)return {action:external(a),depth:1,nodes,ms:Math.round(performance.now()-start)};
+      if(abs(a.value)<WIN-500)a.value+=Math.min(40,8+s.quiet*2);
     }
     const all=known.concat(chance);
-    if(!all.length){
-      // If every effective move is a symmetry, any nonempty line is legal.
-      const m=machines[s.seat].find(m=>m.map.some(([from])=>s.b[from]));
-      return m&&!(s.cd&(1<<s.seat))?{action:m.action,depth:0,nodes}:null;
-    }
+    if(!all.length)return null;
     depth=1;
     for(let d=2;d<=cap;d++){
       try{
         known.sort((a,b)=>b.value-a.value);
         let alpha=-INF;
         for(const a of known){
-          const val=-search(a.child,d-1,-INF,-alpha-a.penalty,1)-a.penalty;
+          const beta=abs(alpha)>=WIN-500?-alpha:-alpha-a.penalty;
+          const raw=-search(a.child,d-1,-INF,beta,1);
+          const val=abs(raw)>=WIN-500?raw:raw-a.penalty;
           a.next=val;
           if(val>alpha)alpha=val;
         }
@@ -288,7 +367,7 @@
         if(alpha>=WIN-2||!known.length||performance.now()>=deadline)break;
       }catch(e){if(e===timeout)break;throw e}
     }
-    if(tier==='easy')for(const a of all)a.value+=Math.random()*290-(a.m?100:0);
+    if(tier==='easy')for(const a of all)if(abs(a.value)<WIN-500)a.value+=Math.random()*240-(a.m?80:0);
     all.sort((a,b)=>b.value-a.value);
     const a=all[0];
     return {action:external(a),depth,nodes,ms:Math.round(performance.now()-start)};
