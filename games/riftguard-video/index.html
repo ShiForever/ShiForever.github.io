@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>裂变协议 · 核心守卫 V4 — 实机演示</title>
-<meta name="description" content="观看 UE5 游戏《裂变协议》五关演示、第一波连续战斗和断潮长刀旋风斩实机录像。1080p、60 帧，保留游戏原声。">
+<meta name="description" content="观看 UE5 游戏《裂变协议》零号巨像攻核战、五关演示、第一波战斗与断潮长刀实机录像。1080p、60 帧，保留游戏原声。">
 <style>
 :root{font-family:Arial,"Microsoft YaHei UI","PingFang SC",sans-serif;background:#090e12;color:#eef3f7;--dim:#a6b3bd;--edge:#2a3841;--gold:#f4bc68;--mono:"Cascadia Code",Consolas,monospace}
 *{box-sizing:border-box}
@@ -56,7 +56,7 @@ aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;jus
  .wrap{width:100%;padding:0 14px}
  header{min-height:57px}.brand{letter-spacing:1px;font-size:12px}nav{gap:12px;font-size:13px}nav a:first-child{display:none}
  h1 span{font-size:.56em;margin-left:9px}
- .take{width:100%}.take button{padding:10px 7px;font-size:13px;flex:auto}
+ .take{width:100%;display:grid;grid-template-columns:1fr 1fr}.take button{padding:10px 5px;font-size:13px}
  .deck{margin:0 -14px;border-radius:0;border-left:0;border-right:0}
  #chapters button{font-size:13px;grid-template-columns:35px 1fr;gap:7px}
  #chapters time{font-size:11px}#chapters{gap:0 15px}
@@ -69,7 +69,7 @@ aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;jus
 <div class="wrap">
 <header>
   <a class="brand" href="../../#riftguard-v4"><svg aria-hidden="true" viewBox="0 0 26 34" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 24 17 13 32 2 17ZM13 9l5.8 8-5.8 8-5.8-8Z"/><path d="M13 13v8"/></svg>RIFTGUARD V4</a>
-  <nav><a href="../../#playground" data-en="Home">返回主页</a><a href="../riftguard-v4/" class="action" data-en="Play online →">在线试玩 →</a><button id="lang" type="button" aria-label="Switch to English">EN</button></nav>
+  <nav><a href="../../#playground" data-en="Home">返回主页</a><a href="../riftguard-v4/?v=ashfall-50f64dca" class="action" data-en="Play online →">在线试玩 →</a><button id="lang" type="button" aria-label="Switch to English">EN</button></nav>
 </header>
 <main>
  <div class="top">
@@ -78,13 +78,13 @@ aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;jus
  </div>
  <div class="deck">
    <div class="stage">
-     <video id="film" controls playsinline preload="metadata" aria-label="五关实机演示"></video>
+     <video id="film" controls playsinline preload="metadata" aria-label="灰烬突击"></video>
      <div id="error" hidden>此浏览器无法播放，请下载原片。</div>
    </div>
    <aside>
      <div class="rec" data-en="Chapters">跳转至片段</div>
      <div id="chapters"></div>
-     <a id="original" class="orig" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/riftguard-v4/Breakwater-V4.mp4">下载原片 ↓</a>
+     <a id="original" class="orig" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/riftguard-v4/Siege.mp4">下载原片 ↓</a>
    </aside>
  </div>
  <div class="caption"><span id="description"></span><span class="meta" id="meta"></span></div>
@@ -93,9 +93,10 @@ aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;jus
 </div>
 <script>
 const tracks=[
- {id:'campaign',original:'Breakwater-V4.mp4',time:'01:20',size:331,title:['五关演示','Campaign'],about:['五关实机剪辑，保留游戏原声。片中近战为早期版本，新动作见「断潮 · 旋风斩」。','Highlights from all five sectors with in-game audio. See Blade & dash for the updated melee combat.'],
+ {"id":"siege","original":"Siege.mp4","time":"00:30","size":81,"title":["灰烬突击","Ashfall"],"about":["巨像冲锋时，两翼增援也在扑向核心。跳到 00:13 看回防，00:21 看格挡反斩。UE5 实机剪辑，使用预设装备、脚本操作及分段战斗场景，保留游戏原声。","While the Colossus charges, reinforcements close in on the core. Jump to 00:13 for the defense or 00:21 for a parry. Edited UE5 gameplay with scripted inputs, preset gear, staged encounters and in-game audio."],"parts":[[0,"侧闪冲锋","Dodge the charge"],[5.18334,"灰烬齐射","Shoulder barrage"],[8.91667,"跳过震地波","Leap the shockwave"],[13.23334,"两翼攻核","Defend the core"],[21.23334,"格挡反斩","Parry and counter"],[25,"属性与抽卡","Stats and cards"]]},
+ {id:'campaign',original:'Breakwater-V4.mp4',time:'01:20',size:331,title:['五关演示','Campaign'],about:['早期版本的五关实机剪辑，保留游戏原声。最新首领战见「灰烬突击」，新近战动作见「断潮 · 旋风斩」。','An earlier build of all five sectors. See Ashfall for the latest boss fight and Blade & dash for the new melee moves.'],
  parts:[[0,'开场','Intro'],[1.83,'黑山前哨','Outpost'],[18.22,'武器与装备','Armory'],[21,'战前补给','Requisition'],[24.32,'钢铁熔炉','Foundry'],[40.8,'暴雨港区','Storm Harbor'],[51.95,'跨峡铁路','Railway'],[68.10,'零号收容区','Containment']]},
- {id:'defense',original:'First-Wave.mp4',time:'00:16',size:60,title:['首波战斗','First wave'],about:['第一关连续战斗。身体致命伤会让敌人分裂，爆头才能彻底击杀。','One continuous wave. Finish enemies with headshots to stop them splitting.'],
+ {id:'defense',original:'First-Wave.mp4',time:'00:16',size:60,title:['首波战斗','First wave'],about:['第一关早期版本连续战斗。身体致命伤会让敌人分裂，爆头才能彻底击杀。','One continuous wave in an earlier build. Finish enemies with headshots to stop them splitting.'],
  parts:[[0,'第一波开始','First contact'],[13.9,'选择强化','Card selection']]},
  {"id":"duanchao","original":"DuanChao.mp4","time":"00:23.5","size":102,"title":["断潮 · 旋风斩","Blade & dash"],"about":["UE5 实机录制，使用预设装备和脚本操作，保留游戏原声。测试场按 H 试刀，长按左键三连斩，按 Q 突进环斩。","UE5 gameplay with preset gear, scripted inputs and in-game audio. Press H in the range, hold left click for a three-hit combo, and press Q to dash and slash."],"parts":[[0,"暴雨突进","Storm dash"],[2.4,"断潮检视","Inspect the blade"],[5.3333,"靶场三连斩","Three-hit combo"],[8.7333,"环斩四靶","Four targets"],[11.0333,"前哨分裂","Splitting enemies"],[13.45,"突进接连斩","Dash into combo"],[17.25,"列车截击","Train ambush"],[19.2833,"附魔双环斩","Infused double spin"]]}
 ];
@@ -118,7 +119,7 @@ function choose(next,start){
  const url=entry.id+'.mp4';
  if(film.getAttribute('src')!==url){
   film.pause();$('error').hidden=true;
-  if(entry.id==='duanchao')film.poster='duanchao.jpg';else if(next===0)film.poster='../riftguard-v4/containment.png';else film.removeAttribute('poster');
+  if(entry.id==='siege'||entry.id==='duanchao')film.poster=entry.id+'.jpg';else if(entry.id==='campaign')film.poster='../riftguard-v4/containment.png';else film.removeAttribute('poster');
   film.src=url; film.load();
  }
  idx=next;
