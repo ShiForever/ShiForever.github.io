@@ -867,7 +867,7 @@ async function deleteDataCache() {
     outside(window.ueExtraArgs || [], 'window.ueExtraArgs'), outside(defaults, "the page's ue-args"), outside(profileIni, 'the device profile'),
     // -ForceRes: the display metrics report r.SetRes' 1280x720, so without it the engine picked a smaller window (888x500);
     // the canvas is already at its density (ue-max-dpr, or ue-touch-dpr on a touch screen)
-    ['-resx=' + canvas.width, '-resy=' + canvas.height, '-windowed', '-ForceRes'],
+    ['-resx=' + canvas.width, '-resy=' + canvas.height, '-GuardCanvasScale=' + dpr, '-windowed', '-ForceRes'],
     // the harness's own arguments (wasm-harness.js: the page's time origin for the engine's boot markers)
     (window.__harness && window.__harness.ueArgs) || []);
   resolveEngineArgs(args.slice());

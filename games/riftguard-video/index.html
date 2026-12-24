@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>裂变协议 · 核心守卫 V4 — 实机演示</title>
-<meta name="description" content="观看 UE5 游戏《裂变协议》五关实机演示和第一波连续战斗。1080p、60 帧，保留游戏原声。">
+<meta name="description" content="观看 UE5 游戏《裂变协议》五关演示、第一波连续战斗和断潮长刀旋风斩实机录像。1080p、60 帧，保留游戏原声。">
 <style>
 :root{font-family:Arial,"Microsoft YaHei UI","PingFang SC",sans-serif;background:#090e12;color:#eef3f7;--dim:#a6b3bd;--edge:#2a3841;--gold:#f4bc68;--mono:"Cascadia Code",Consolas,monospace}
 *{box-sizing:border-box}
@@ -78,7 +78,7 @@ aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;jus
  </div>
  <div class="deck">
    <div class="stage">
-     <video id="film" controls playsinline preload="metadata" src="campaign.mp4" poster="../riftguard-v4/containment.png" aria-label="五关实机演示"></video>
+     <video id="film" controls playsinline preload="metadata" aria-label="五关实机演示"></video>
      <div id="error" hidden>此浏览器无法播放，请下载原片。</div>
    </div>
    <aside>
@@ -93,10 +93,11 @@ aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;jus
 </div>
 <script>
 const tracks=[
- {id:'campaign',original:'Breakwater-V4.mp4',time:'01:20',size:331,title:['五关演示','Campaign'],about:['UE5 游戏内录制。镜头按关卡剪辑，保留游戏原声。','Captured in UE5 with in-game audio. Highlights from all five sectors.'],
+ {id:'campaign',original:'Breakwater-V4.mp4',time:'01:20',size:331,title:['五关演示','Campaign'],about:['五关实机剪辑，保留游戏原声。片中近战为早期版本，新动作见「断潮 · 旋风斩」。','Highlights from all five sectors with in-game audio. See Blade & dash for the updated melee combat.'],
  parts:[[0,'开场','Intro'],[1.83,'黑山前哨','Outpost'],[18.22,'武器与装备','Armory'],[21,'战前补给','Requisition'],[24.32,'钢铁熔炉','Foundry'],[40.8,'暴雨港区','Storm Harbor'],[51.95,'跨峡铁路','Railway'],[68.10,'零号收容区','Containment']]},
  {id:'defense',original:'First-Wave.mp4',time:'00:16',size:60,title:['首波战斗','First wave'],about:['第一关连续战斗。身体致命伤会让敌人分裂，爆头才能彻底击杀。','One continuous wave. Finish enemies with headshots to stop them splitting.'],
- parts:[[0,'第一波开始','First contact'],[13.9,'选择强化','Card selection']]}
+ parts:[[0,'第一波开始','First contact'],[13.9,'选择强化','Card selection']]},
+ {"id":"duanchao","original":"DuanChao.mp4","time":"00:23.5","size":102,"title":["断潮 · 旋风斩","Blade & dash"],"about":["UE5 实机录制，使用预设装备和脚本操作，保留游戏原声。测试场按 H 试刀，长按左键三连斩，按 Q 突进环斩。","UE5 gameplay with preset gear, scripted inputs and in-game audio. Press H in the range, hold left click for a three-hit combo, and press Q to dash and slash."],"parts":[[0,"暴雨突进","Storm dash"],[2.4,"断潮检视","Inspect the blade"],[5.3333,"靶场三连斩","Three-hit combo"],[8.7333,"环斩四靶","Four targets"],[11.0333,"前哨分裂","Splitting enemies"],[13.45,"突进接连斩","Dash into combo"],[17.25,"列车截击","Train ambush"],[19.2833,"附魔双环斩","Infused double spin"]]}
 ];
 const $=id=>document.getElementById(id),film=$('film'),base='https://github.com/ShiForever/ShiForever.github.io/releases/download/riftguard-v4/';
 let english=false;try{english=localStorage.getItem('homepage_lang')==='en'}catch{}
@@ -117,7 +118,7 @@ function choose(next,start){
  const url=entry.id+'.mp4';
  if(film.getAttribute('src')!==url){
   film.pause();$('error').hidden=true;
-  if(next===0)film.poster='../riftguard-v4/containment.png';else film.removeAttribute('poster');
+  if(entry.id==='duanchao')film.poster='duanchao.jpg';else if(next===0)film.poster='../riftguard-v4/containment.png';else film.removeAttribute('poster');
   film.src=url; film.load();
  }
  idx=next;
