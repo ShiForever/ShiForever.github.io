@@ -38,7 +38,7 @@ window.ueStrings = window.ueStrings || {};
     'Copy the link for Chrome': '复制链接，用 Chrome 打开',
     'Copied: paste it into Chrome': '已复制，请粘贴到 Chrome 地址栏',
     'Get Chrome': '下载 Chrome',
-    'Get the downloadable version': '下载 Windows 试玩版',
+    'Get the downloadable version': '下载 Windows 完整版',
     'This game runs single-threaded on iPhone and iPad: the threaded version needs more memory than Safari gives a tab.': '受 Safari 标签页内存限制，iPhone 和 iPad 将以单线程模式运行游戏。',
     "This browser won't let the game store files here (private browsing), so saved games, settings and the game's log are kept only until this tab closes.": '当前浏览模式不允许保存本地文件。关闭标签页后，游戏存档、设置和日志将被清除。',
     'This browser has no room to keep the game, so it downloads again on the next visit.': '浏览器存储空间不足，下次访问时会重新下载游戏。',

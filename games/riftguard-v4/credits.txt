@@ -1,0 +1,24 @@
+裂变协议 · 核心守卫 V4     /     RIFTGUARD V4
+
+简体中文界面。桌面键鼠推荐。浏览器版使用 WebGPU，采用针对网页调整的灯光和材质。封面来自 Windows 版「零号收容区」实机。
+场景、设施、武器及战术装备使用 Blender 制作，部分道具、材质及天空环境来自 Poly Haven，角色与部分效果采用 Unreal Engine 模板内容。音效包含 Sound 制作的素材。
+
+Simplified Chinese interface. A desktop browser with WebGPU, mouse and keyboard is recommended.
+The loading screen is a Windows in-game capture. Web rendering differs from the native build.
+Original modeled assets were created in Blender. Includes Poly Haven materials, props and environments, Unreal Engine template content and Sound-generated effects.
+
+RiftGuard V4 uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+使用说明与许可
+本作品供免费游玩。运行游戏即表示同意以下引擎使用条款。在适用法律允许的范围内，你可为运行本游戏而使用其中集成的引擎技术。该技术按现状提供。就该技术而言，不作任何明示或默示的陈述、保证或条件承诺，亦不承担任何相关责任。第三方组件的许可和权利声明继续适用。
+
+Engine terms
+By playing, you agree to these terms. You may use the embedded engine technology as necessary to run this game. To the extent permitted by law, that technology is provided as is. All representations, warranties, conditions and liabilities relating to that technology are expressly disclaimed. Applicable third-party notices remain in effect.
+
+Epic Games　https://www.unrealengine.com/eula/unrealengine
+Poly Haven (CC0)　https://polyhaven.com/license
+
+第三方声明 / Third-party notices
+
+Portions of this software are copyright © The FreeType Project (http://www.freetype.org). All rights reserved.

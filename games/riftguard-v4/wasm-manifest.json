@@ -1,0 +1,14 @@
+[
+  {"path": "/Engine/Config/StagedBuild_RiftGuard.ini", "url": "Engine/Config/StagedBuild_RiftGuard.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 826187, "sha1": "a98682f0bc85f3fd589a27d7438e770c060f087f", "tier": "deferred"},
+  {"path": "/RiftGuard/Content/Paks/RiftGuard-Wasm.pak", "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.pak", "size": 9373838, "sha1": "bb439c7911b2a4ac7f580a27d429a919570f432b"},
+  {"path": "/RiftGuard/Content/Paks/RiftGuard-Wasm.ucas", "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.ucas", "size": 393788944, "sha1": "663f737af20b862b4f2db4db1820a4ce51664098"},
+  {"path": "/RiftGuard/Content/Paks/RiftGuard-Wasm.utoc", "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.utoc", "size": 430436, "sha1": "67bf4c541af4b64119c9c83929e59b13278dfcff"},
+  {"path": "/RiftGuard/Content/Paks/global.ucas", "url": "RiftGuard/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/RiftGuard/Content/Paks/global.utoc", "url": "RiftGuard/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"},
+  {"path": "/RiftGuard/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "RiftGuard/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5542677, "sha1": "aa0911fa6ec12ca31dd8827f6dd8f3461e2a4e00", "tier": "deferred"},
+  {"path": "/RiftGuard/Content/ShaderArchive-RiftGuard-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "RiftGuard/Content/ShaderArchive-RiftGuard-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 2128367, "sha1": "39efa214adb900ebec46ce9690c2364d325a1c2a", "tier": "deferred"},
+  {"path": "/RiftGuard/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "RiftGuard/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 22676, "sha1": "ff99cee944d80672fc47acbb2249cc638ffbc548", "tier": "deferred"},
+  {"path": "/RiftGuard/Content/ShaderTypeInfo-RiftGuard-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "RiftGuard/Content/ShaderTypeInfo-RiftGuard-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 9368, "sha1": "73a1ba6fb2c8d6a51817420ac4e0fe8f342ddfcf", "tier": "deferred"}
+]
