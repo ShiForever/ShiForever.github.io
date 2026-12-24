@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>裂变协议 · 核心守卫 V4 — 实机演示</title>
+<meta name="description" content="观看 UE5 游戏《裂变协议》五关实机演示和第一波连续战斗。1080p、60 帧，保留游戏原声。">
+<style>
+:root{font-family:Arial,"Microsoft YaHei UI","PingFang SC",sans-serif;background:#090e12;color:#eef3f7;--dim:#a6b3bd;--edge:#2a3841;--gold:#f4bc68;--mono:"Cascadia Code",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(100% 72% at 30% -18%,#1d303e,transparent);min-height:100vh}
+a,button{color:inherit;text-decoration:none}button{background:none;border:0;cursor:pointer;font:inherit}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+a:hover,button:hover{color:var(--gold)}
+.wrap{width:min(94%,1440px);margin:0 auto;padding:0 8px}
+header,nav,.caption,.foot,.brand,.rec{display:flex;align-items:center}
+header,.caption,.foot{justify-content:space-between}
+header{min-height:68px;border-bottom:1px solid var(--edge);gap:18px}
+.brand{gap:10px;font-weight:700;letter-spacing:1.5px;font-size:13px}
+.brand svg{width:23px;height:30px;color:var(--gold)}
+nav{gap:26px;font-size:14px}nav a:first-child{color:var(--dim)}
+.top{display:flex;justify-content:space-between;align-items:flex-end;margin:28px 0 20px;gap:18px;flex-wrap:wrap}
+h1{margin:0;font-size:clamp(27px,2.45vw,40px);letter-spacing:.03em}
+h1 span{color:var(--dim);font-weight:400;font-size:.66em;margin-left:13px;display:inline-block}
+.take{display:flex;flex-wrap:wrap;gap:6px}
+.take button{color:var(--dim);border:1px solid #33424b;padding:10px 14px;font-size:14px;border-radius:4px}
+.take [aria-pressed=true]{color:#11181c;background:var(--gold);border-color:var(--gold);font-weight:700}
+.take button:hover{border-color:var(--gold)}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) clamp(235px,20vw,308px);border:1px solid var(--edge);background:#0f171e;border-radius:6px;overflow:hidden}
+.stage{display:grid;background:#020506;align-items:center;min-width:0}
+video{display:block;width:100%;aspect-ratio:16/9;background:#030507;max-height:76vh;outline-offset:-3px!important}
+aside{padding:22px clamp(15px,1.6vw,25px);display:flex;flex-direction:column;justify-content:center}
+.rec,.foot,.meta,.caption{color:var(--dim);font-size:13px}
+.rec{font:12px var(--mono);text-transform:uppercase;letter-spacing:.13em;gap:10px}
+.rec:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+#chapters{margin:17px 0 21px}
+#chapters button{display:grid;align-items:center;grid-template-columns:48px 1fr;gap:9px;width:100%;min-height:clamp(42px,3.65vw,59px);border-bottom:1px solid #26323a;text-align:left;font-size:15px;padding:6px 0}
+#chapters time{font:13px var(--mono);color:var(--dim)}
+#chapters [aria-current=true],#chapters [aria-current=true] time{color:var(--gold)}
+#chapters [aria-current=true] time:before{content:"";display:inline-block;width:3px;height:11px;background:var(--gold);margin:0 5px 0 -8px;vertical-align:middle}
+.orig{font-size:14px;display:inline-flex;align-items:center;gap:10px;color:var(--gold);line-height:1.6}
+.caption{gap:20px;padding:16px 0;line-height:1.65}
+.meta{white-space:nowrap;font:13px var(--mono)}
+.foot{border-top:1px solid var(--edge);padding:19px 0 38px;gap:16px;flex-wrap:wrap}
+.foot a:hover,nav a:hover{color:var(--gold)}.action{color:var(--gold);font-weight:bold}
+#error{margin:10px;color:var(--gold)}
+@media(max-width:900px){
+ .deck{grid-template-columns:1fr}
+ aside{padding:18px 20px}#chapters{margin:10px 0 13px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px}
+ .wrap{width:96%}.top{margin:21px 0 13px}
+ .caption{align-items:baseline;flex-direction:column;gap:6px}
+ nav{gap:16px}video{max-height:81vh}
+}
+@media(max-width:560px){
+ .wrap{width:100%;padding:0 14px}
+ header{min-height:57px}.brand{letter-spacing:1px;font-size:12px}nav{gap:12px;font-size:13px}nav a:first-child{display:none}
+ h1 span{font-size:.56em;margin-left:9px}
+ .take{width:100%}.take button{padding:10px 7px;font-size:13px;flex:auto}
+ .deck{margin:0 -14px;border-radius:0;border-left:0;border-right:0}
+ #chapters button{font-size:13px;grid-template-columns:35px 1fr;gap:7px}
+ #chapters time{font-size:11px}#chapters{gap:0 15px}
+ .caption{padding-top:13px}.meta{font-size:12px}.foot{padding-bottom:20px}
+}
+@media(max-width:360px){#chapters{grid-template-columns:1fr}nav{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="../../#riftguard-v4"><svg aria-hidden="true" viewBox="0 0 26 34" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 24 17 13 32 2 17ZM13 9l5.8 8-5.8 8-5.8-8Z"/><path d="M13 13v8"/></svg>RIFTGUARD V4</a>
+  <nav><a href="../../#playground" data-en="Home">返回主页</a><a href="../riftguard-v4/" class="action" data-en="Play online →">在线试玩 →</a><button id="lang" type="button" aria-label="Switch to English">EN</button></nav>
+</header>
+<main>
+ <div class="top">
+   <h1 id="game">裂变协议<span>实机演示</span></h1>
+   <div class="take" id="tracks" role="group" aria-label="选择录像"></div>
+ </div>
+ <div class="deck">
+   <div class="stage">
+     <video id="film" controls playsinline preload="metadata" src="campaign.mp4" poster="../riftguard-v4/containment.png" aria-label="五关实机演示"></video>
+     <div id="error" hidden>此浏览器无法播放，请下载原片。</div>
+   </div>
+   <aside>
+     <div class="rec" data-en="Chapters">跳转至片段</div>
+     <div id="chapters"></div>
+     <a id="original" class="orig" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/riftguard-v4/Breakwater-V4.mp4">下载原片 ↓</a>
+   </aside>
+ </div>
+ <div class="caption"><span id="description"></span><span class="meta" id="meta"></span></div>
+</main>
+<div class="foot"><a href="https://github.com/ShiForever/ShiForever.github.io/releases/tag/riftguard-v4" data-en="All downloads on GitHub ↗">GitHub 全部下载 ↗</a><a href="https://github.com/ShiForever/ShiForever.github.io/releases/download/riftguard-v4/RiftGuard-V4-Windows.zip" data-en="Download Windows game ↓">下载 Windows 完整版 ↓</a></div>
+</div>
+<script>
+const tracks=[
+ {id:'campaign',original:'Breakwater-V4.mp4',time:'01:20',size:331,title:['五关演示','Campaign'],about:['UE5 游戏内录制。镜头按关卡剪辑，保留游戏原声。','Captured in UE5 with in-game audio. Highlights from all five sectors.'],
+ parts:[[0,'开场','Intro'],[1.83,'黑山前哨','Outpost'],[18.22,'武器与装备','Armory'],[21,'战前补给','Requisition'],[24.32,'钢铁熔炉','Foundry'],[40.8,'暴雨港区','Storm Harbor'],[51.95,'跨峡铁路','Railway'],[68.10,'零号收容区','Containment']]},
+ {id:'defense',original:'First-Wave.mp4',time:'00:16',size:60,title:['首波战斗','First wave'],about:['第一关连续战斗。身体致命伤会让敌人分裂，爆头才能彻底击杀。','One continuous wave. Finish enemies with headshots to stop them splitting.'],
+ parts:[[0,'第一波开始','First contact'],[13.9,'选择强化','Card selection']]}
+];
+const $=id=>document.getElementById(id),film=$('film'),base='https://github.com/ShiForever/ShiForever.github.io/releases/download/riftguard-v4/';
+let english=false;try{english=localStorage.getItem('homepage_lang')==='en'}catch{}
+let idx=Math.max(0,tracks.findIndex(t=>t.id===location.hash.slice(1)));
+const lang=(zh,en)=>english?en:zh;
+const stamp=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(Math.floor(n)%60).padStart(2,'0');
+function mark(){
+ const rows=tracks[idx].parts;
+ let pick=0;for(let n=1;n<rows.length;n++)if(rows[n][0]<=film.currentTime+.04)pick=n;
+ Array.from($('chapters').children).forEach((button,j)=>button.setAttribute('aria-current',String(pick===j)));
+}
+function run(){
+ const attempt=film.play();
+ if(attempt)attempt.catch(()=>{if(film.error)$('error').hidden=false});
+}
+function choose(next,start){
+ const entry=tracks[next];
+ const url=entry.id+'.mp4';
+ if(film.getAttribute('src')!==url){
+  film.pause();$('error').hidden=true;
+  if(next===0)film.poster='../riftguard-v4/containment.png';else film.removeAttribute('poster');
+  film.src=url; film.load();
+ }
+ idx=next;
+ if(start)history.replaceState(null,'','#'+entry.id);
+ render();
+ if(start)run();
+}
+function render(){
+ const entry=tracks[idx];
+ document.documentElement.lang=lang('zh-Hans','en');
+ document.title=lang('裂变协议 · 核心守卫 V4 — 实机演示','RiftGuard V4 — Gameplay');
+ document.querySelectorAll('[data-en]').forEach(el=>{if(!el.dataset.zh)el.dataset.zh=el.textContent;el.textContent=english?el.dataset.en:el.dataset.zh});
+ $('lang').textContent=lang('EN','中文');$('lang').setAttribute('aria-label',lang('Switch to English','切换到中文'));
+ $('game').innerHTML=lang('裂变协议<span>实机演示</span>','RiftGuard<span>Gameplay</span>');
+ film.setAttribute('aria-label',lang(...entry.title));$('tracks').setAttribute('aria-label',lang('选择录像','Videos'));
+ $('original').href=base+entry.original;$('original').textContent=lang('下载原片','Original MP4')+' · '+entry.size+' MiB ↓';
+ $('error').textContent=lang('此浏览器无法播放，请下载原片。','Playback failed. Download the original MP4 below.');
+ $('description').textContent=lang(...entry.about);$('meta').textContent='1080p   /   60 FPS   ·   '+entry.time;
+ $('tracks').replaceChildren(...tracks.map((t,i)=>{
+  const button=document.createElement('button');button.type='button';button.textContent=lang(...t.title);
+  button.setAttribute('aria-pressed',String(i===idx));button.onclick=()=>{choose(i,true);$('tracks').children[i].focus({preventScroll:true})};return button;
+ }));
+ $('chapters').replaceChildren(...entry.parts.map(([time,zh,en])=>{
+  const b=document.createElement('button'),s=document.createElement('time');
+  s.textContent=stamp(time);b.type='button';b.append(s,document.createTextNode(lang(zh,en)));
+  b.onclick=()=>{film.currentTime=time;run()};return b;
+ }));
+ mark();
+}
+film.addEventListener('error',()=>{$('error').hidden=false});
+film.addEventListener('timeupdate',mark);
+$('lang').onclick=()=>{english=!english;render()};
+window.addEventListener('hashchange',()=>choose(Math.max(0,tracks.findIndex(t=>t.id===location.hash.slice(1))),false));
+choose(idx,false);
+</script>
+</body>
+</html>
