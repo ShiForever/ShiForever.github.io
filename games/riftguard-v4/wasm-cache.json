@@ -18,60 +18,60 @@
   {
     "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.js",
     "size": 278090,
-    "sha1": "83169c912083751c9acf11d379ed8ad9f75811e6"
+    "sha1": "54a5f495a0f90217183d348bf695d321ed672bd2"
   },
   {
     "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.wasm",
-    "size": 146835077,
-    "sha1": "acca30e0f06a7db1f5fb2076bfe0fc5a337a59b5",
-    "code": "a1fafa049b2a40bd79772da1625de05b26c06b16",
+    "size": 146850891,
+    "sha1": "0344eee524c2b1851eeaf76b2dbbfc7f54cd5980",
+    "code": "3b77aad48967e9b6fa877d63dc089689033130e6",
     "parts": [
       {
         "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.wasm.0",
         "size": 33554432,
-        "sha1": "ce114322612a4885e1c57d0242037d73d88b95c9"
+        "sha1": "05547393d0980a491751bd5cae388f21ea79d331"
       },
       {
         "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.wasm.1",
         "size": 33554432,
-        "sha1": "e8b80e7dc3bfc8d6ab0fe7a9f1b1c8762cef0f56"
+        "sha1": "f27d82d5a0f3da39e92f952af052b91ec9641816"
       },
       {
         "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.wasm.2",
         "size": 33554432,
-        "sha1": "28c72b8289a7003b1e9389877c698b63e6aa3392"
+        "sha1": "ae6d40edd18c4b8d86609fe252b05d142ddeed67"
       },
       {
         "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.wasm.3",
         "size": 33554432,
-        "sha1": "58be3fd84b8c3e664b2601bd71546f94cb42c4ce"
+        "sha1": "387d009cfb293508aebe58e4e3b14ab0d40f9def"
       },
       {
         "url": "RiftGuard/Binaries/Wasm/RiftGuard-Wasm-Shipping.wasm.4",
-        "size": 12617349,
-        "sha1": "85986e8a203ecb6e03839aeb9545a41577e9dff9"
+        "size": 12633163,
+        "sha1": "5c99713fa45568b951def4cd7368671f222ede96"
       }
     ]
   },
   {
     "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.pak",
-    "size": 9373838,
-    "sha1": "bb439c7911b2a4ac7f580a27d429a919570f432b"
+    "size": 9373881,
+    "sha1": "6ee289f8ebbfe48d0e9e92f9f2766f0554f8c6cc"
   },
   {
     "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.ucas",
-    "size": 393788944,
-    "sha1": "663f737af20b862b4f2db4db1820a4ce51664098",
+    "size": 393796144,
+    "sha1": "73f88972fa5073b1722e1d5ab9098b0971fa2ff3",
     "parts": [
       {
         "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.ucas.0",
         "size": 33554432,
-        "sha1": "1b834a6dd56c0d2b25f162ee1f083bc6a5977319"
+        "sha1": "09c652a9ec2107e5e05c3faf3fb7ef0ff7f111b5"
       },
       {
         "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.ucas.1",
         "size": 33554432,
-        "sha1": "edf12968682cd0c2d76ecd7e05021692a4cd041d"
+        "sha1": "894e014fa264b5b54ab6131785131a513c9a5b28"
       },
       {
         "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.ucas.2",
@@ -120,15 +120,15 @@
       },
       {
         "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.ucas.11",
-        "size": 24690192,
-        "sha1": "b09e624ca1ae5273051e37cd751ded0d126ad522"
+        "size": 24697392,
+        "sha1": "11eed4894c2ea7901d1f6c2c7881bbae14e070e9"
       }
     ]
   },
   {
     "url": "RiftGuard/Content/Paks/RiftGuard-Wasm.utoc",
     "size": 430436,
-    "sha1": "67bf4c541af4b64119c9c83929e59b13278dfcff"
+    "sha1": "3c67e04bdfa8455336514a82e351734a8770d48e"
   },
   {
     "url": "RiftGuard/Content/Paks/global.ucas",
