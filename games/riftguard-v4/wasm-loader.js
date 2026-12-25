@@ -6,6 +6,7 @@
 // which replaces the running one for every tab of the scope
 function swUrl() {
   const p = new URLSearchParams();
+  p.set('rg','parts1');
   const ranges = ueDiagnostics ? query.get('swranges') : null;
   if (ranges === 'wait' || ranges === 'net') p.set('ranges', ranges);
   if (pageMeta('ue-sw-isolation') === '1') p.set('isolate', '1');
@@ -180,7 +181,7 @@ function stopLoads(why) {
 window.addEventListener('ue-error', (event) => { const d = event.detail || {}; if (d.kind === 'page' && d.stop) stopLoads(d.stop); });
 // The host's kill switch for the data cache: wasm-cache.json is {"sw": "off"}
 async function swKilled() {
-  try { const list = await (await fetch('wasm-cache.json', { cache: 'no-cache' })).json(); return !!(list && !Array.isArray(list) && list.sw === 'off'); } catch (e) { return false; }
+  try { const list = await (await fetch('wasm-cache.json?v=feae48d5', { cache: 'no-cache' })).json(); return !!(list && !Array.isArray(list) && list.sw === 'off'); } catch (e) { return false; }
 }
 // The kill switch turns the data cache off (turnOffDataCache): it unregisters the workers, then deletes this page's data cache,
 // sw.js CACHE, 'ue-data-v2:' + its scope, which is this page's folder. The worker deletes it itself only on a navigation it sees
@@ -495,7 +496,9 @@ async function deleteDataCache() {
   // movement stick drove the camera stick too. (The engine's own virtual joystick scales with the viewport either way.) The
   // 3D scene keeps the ue-max-dpr resolution: the engine renders it at Module.sceneScale (WasmApplication.cpp)
   const deviceDpr = window.devicePixelRatio || 1;
-  const sceneDpr = Math.min(deviceDpr, Number(pageMeta('ue-max-dpr')) || 1);
+  const rgCoarse = navigator.maxTouchPoints > 0 && matchMedia('(pointer: coarse)').matches;
+  const rgFloor = rgCoarse ? 1 : Math.min(4/3, Math.sqrt(1920*1080 / Math.max(1, canvas.clientWidth*canvas.clientHeight)));
+  const sceneDpr = Math.min(Math.max(deviceDpr, rgFloor), Number(pageMeta('ue-max-dpr')) || 1);
   const touchScreen = navigator.maxTouchPoints > 0 && typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches;
   // ue-touch-dpr 1 (or less, 0 included) keeps the ue-max-dpr canvas, also when ue-max-dpr is below 1; no setting or a value
   // that is not a number gives the default 2
@@ -515,7 +518,7 @@ async function deleteDataCache() {
   let manifest = [];
   let files = [];
   try {
-    manifest = await (await fetch('wasm-manifest.json', { cache: 'no-cache' })).json();
+    manifest = await (await fetch('wasm-manifest.json?v=feae48d5', { cache: 'no-cache' })).json();
     mark('manifest');
   } catch (e) {
     console.log('HARNESS ABORT no wasm-manifest.json: ' + e);
@@ -524,7 +527,7 @@ async function deleteDataCache() {
   }
   let swOff = false;
   try {
-    files = await (await fetch('wasm-cache.json', { cache: 'no-cache' })).json();
+    files = await (await fetch('wasm-cache.json?v=feae48d5', { cache: 'no-cache' })).json();
   } catch (e) {
     // a stage packaged before wasm-cache.json existed
   }
@@ -612,6 +615,19 @@ async function deleteDataCache() {
         // ?swranges=wait registers the worker that waits for the whole-file load instead of reading ranges from the network
         const registration = await navigator.serviceWorker.register(swUrl());
         swScope = registration.scope;
+        // A returning player may still have the uncompressed release worker.
+        // Let the new registration activate before binding the new manifest.
+        if (navigator.serviceWorker.controller &&
+            new URL(navigator.serviceWorker.controller.scriptURL).searchParams.get('rg') !== 'parts1') {
+          const isCurrent = () => navigator.serviceWorker.controller &&
+            new URL(navigator.serviceWorker.controller.scriptURL).searchParams.get('rg') === 'parts1';
+          const until = performance.now() + 25000;
+          while (!isCurrent() && performance.now() < until) {
+            await new Promise(resolve => setTimeout(resolve, 50));
+          }
+          if (!isCurrent()) throw new Error('Update interrupted. Please reload the page.');
+          console.log('RG_RELEASE worker upgraded to parts1');
+        }
         // (A reload of a page whose worker was already active, and a hard reload, which the worker never controls,
         // waited here for ever at "Starting..."): a first install waits for the worker's claim (up to 15 s); an already active
         // worker that does not control the page gets a second for it, then this load runs uncached (the fetch backend reads the
@@ -788,7 +804,7 @@ async function deleteDataCache() {
   const late = (f) => !!f.late;
   window.ueStageFiles = files.filter((f) => /\/Binaries\/Wasm\//.test(f.url)).map((f) => ({ url: f.url, sha1: f.sha1 }));   // for error reports
   const needed = files.filter(f => (/\/Binaries\/Wasm\/[^/]+\.(js|wasm)$/.test(f.url) || /\/Content\/Paks\//.test(f.url)) && !late(f));
-  const wire = f => f.br || f.size;
+  const wire = f => f.wire || f.br || f.size;
   let total = needed.reduce((sum, f) => sum + wire(f), 0);
   const byUrl = new Map(needed.map(f => [new URL(f.url, location.href).href, f]));
   const loaded = new Map();

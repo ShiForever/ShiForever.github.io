@@ -1,0 +1,2162 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "0023A7CEBD1502F5",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "05E094DC1F24260E",
+			"Assets": [
+				"/Paper2D/OpaqueUnlitSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "05E48F5AC2280AE8",
+			"Assets": [
+				"/Landmass/Landscape/BlueprintBrushes/Materials/Sprite/M_BrushSprite_01"
+			]
+		},
+		{
+			"ShaderMapHash": "05F627B37F263D2D",
+			"Assets": [
+				"/Engine/EngineMaterials/EmissiveMeshMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "077C5379528DA635",
+			"Assets": [
+				"/HairStrands/Materials/HairDefaultMaterial",
+				"/HairStrands/Materials/HairMeshesDefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0A6BAB7D1EA8B62B",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_flood_lights/Materials/flood_lights",
+				"/Game/Breakwater/Props/PH_hanging_industrial_lamp/Materials/hanging_industrial_lamp",
+				"/Game/Breakwater/Props/PH_industrial_caged_sconce/Materials/industrial_caged_sconce",
+				"/Game/Breakwater/Props/PH_industrial_wall_lamp/Materials/industrial_wall_lamp",
+				"/Game/Breakwater/Props/PH_mounted_fluorescent_lights/Materials/mounted_fluorescent_lights_glass"
+			]
+		},
+		{
+			"ShaderMapHash": "0BD23456F8EBCF1B",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Ignition"
+			]
+		},
+		{
+			"ShaderMapHash": "0BDA7854D427CA76",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_TailMist"
+			]
+		},
+		{
+			"ShaderMapHash": "0E4BA504E535D768",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_Fetch"
+			]
+		},
+		{
+			"ShaderMapHash": "11973BE60734ABF1",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowTwoSidedVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "137BC4AD1C5C868E",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_BrinePool"
+			]
+		},
+		{
+			"ShaderMapHash": "14DEB51964F21652",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/ColorMaskBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "16743BE3B5F15C38",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "17B8C49C7A7BE35B",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_fir_tree_01/Materials/fir_tree_01_twig",
+				"/Game/Breakwater/Props/PH_pine_sapling_small/Materials/pine_sapling_small_twig",
+				"/Game/Breakwater/Props/PH_shrub_03/Materials/shrub_03"
+			]
+		},
+		{
+			"ShaderMapHash": "19299829D7CF2F79",
+			"Assets": [
+				"/CommonUI/M_UI_VirtualPointer"
+			]
+		},
+		{
+			"ShaderMapHash": "1960C9D038726090",
+			"Assets": [
+				"/Niagara/DefaultAssets/M_Gnomon_Alpha"
+			]
+		},
+		{
+			"ShaderMapHash": "1A48B394B5644333",
+			"Assets": [
+				"/ControlRig/Controls/ControlRigXRayMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "1B33A84FDED9483C",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "1DCCF399EE350506",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "1E5CE7CED7C9C09D",
+			"Assets": [
+				"/SpeedTreeImporter/SpeedTree9/SpeedTreeBillboardMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "1EACEE218FA8D7E4",
+			"Assets": [
+				"/Engine/EngineMaterials/PhAT_JointLimitMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "1F32064647FE458A",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/M_Dataflow_CheckerBoard"
+			]
+		},
+		{
+			"ShaderMapHash": "1F4B56AC28C87470",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "1F743FE69AFCCFC1",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "1F832F8ABD8B334A",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Flow_Surge"
+			]
+		},
+		{
+			"ShaderMapHash": "20FEF3EAA5DA4F73",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Unlit"
+			]
+		},
+		{
+			"ShaderMapHash": "210328AF1C0BB11C",
+			"Assets": [
+				"/MovieRenderPipeline/Materials/MoviePipeline_StencilCutout"
+			]
+		},
+		{
+			"ShaderMapHash": "21417467BCC8CB43",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "26B6E149DF9D9D9E",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Visor"
+			]
+		},
+		{
+			"ShaderMapHash": "2841AA6193974ED1",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/TranslucentTransformGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "294A049F93947DAD",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_barrel_03/Materials/barrel_03",
+				"/Game/Breakwater/Props/PH_coastal_cliff_01/Materials/coastal_cliff_01",
+				"/Game/Breakwater/Props/PH_coastal_cliff_04/Materials/coastal_cliff_04",
+				"/Game/Breakwater/Props/PH_concrete_road_barrier/Materials/concrete_road_barrier",
+				"/Game/Breakwater/Props/PH_fir_forest/Materials/fir_tree_01_bark",
+				"/Game/Breakwater/Props/PH_fir_forest/Materials/fir_tree_01_dead_branches",
+				"/Game/Breakwater/Props/PH_fir_forest/Materials/fir_tree_01_trunk_a",
+				"/Game/Breakwater/Props/PH_fir_forest/Materials/fir_tree_01_trunk_b",
+				"/Game/Breakwater/Props/PH_fir_forest/Materials/fir_tree_01_trunk_c",
+				"/Game/Breakwater/Props/PH_fir_forest/Materials/fir_tree_01_twig",
+				"/Game/Breakwater/Props/PH_fir_tree_01/Materials/fir_tree_01_bark",
+				"/Game/Breakwater/Props/PH_fir_tree_01/Materials/fir_tree_01_dead_branches",
+				"/Game/Breakwater/Props/PH_fir_tree_01/Materials/fir_tree_01_trunk_a",
+				"/Game/Breakwater/Props/PH_fir_tree_01/Materials/fir_tree_01_trunk_b",
+				"/Game/Breakwater/Props/PH_fir_tree_01/Materials/fir_tree_01_trunk_c",
+				"/Game/Breakwater/Props/PH_hand_truck/Materials/hand_truck",
+				"/Game/Breakwater/Props/PH_industrial_pastic_container/Materials/industrial_pastic_container",
+				"/Game/Breakwater/Props/PH_industrial_storage_cart/Materials/industrial_storage_cart",
+				"/Game/Breakwater/Props/PH_ladder_sectioned_01/Materials/ladder_sectioned_01",
+				"/Game/Breakwater/Props/PH_metal_tool_chest/Materials/metal_tool_chest",
+				"/Game/Breakwater/Props/PH_metal_toolbox/Materials/metal_toolbox",
+				"/Game/Breakwater/Props/PH_modular_chainlink_fence/Materials/modular_chainlink_fence_posts",
+				"/Game/Breakwater/Props/PH_modular_electric_cables/Materials/modular_electric_cables",
+				"/Game/Breakwater/Props/PH_modular_electric_cables/Materials/modular_electric_cables_boxes",
+				"/Game/Breakwater/Props/PH_modular_industrial_pipes_01/Materials/modular_industrial_pipes_01_group01",
+				"/Game/Breakwater/Props/PH_modular_industrial_pipes_01/Materials/modular_industrial_pipes_01_group02",
+				"/Game/Breakwater/Props/PH_mountainside/Materials/mountainside",
+				"/Game/Breakwater/Props/PH_mounted_fluorescent_lights/Materials/mounted_fluorescent_lights",
+				"/Game/Breakwater/Props/PH_namaqualand_cliff_01/Materials/drone_rock_01",
+				"/Game/Breakwater/Props/PH_old_military_compressor/Materials/old_military_compressor",
+				"/Game/Breakwater/Props/PH_old_military_crate/Materials/military_crate_m_01",
+				"/Game/Breakwater/Props/PH_old_tyre/Materials/old_tyre",
+				"/Game/Breakwater/Props/PH_overhead_crane/Materials/overhead_crane",
+				"/Game/Breakwater/Props/PH_overhead_crane/Materials/overhead_crane_trim",
+				"/Game/Breakwater/Props/PH_pine_forest/Materials/pine_sapling_medium_bark",
+				"/Game/Breakwater/Props/PH_pine_forest/Materials/pine_sapling_medium_dead_branches",
+				"/Game/Breakwater/Props/PH_pine_forest/Materials/pine_sapling_medium_twig",
+				"/Game/Breakwater/Props/PH_pine_sapling_small/Materials/pine_sapling_small_bark",
+				"/Game/Breakwater/Props/PH_plastic_container/Materials/plastic_container",
+				"/Game/Breakwater/Props/PH_power_box_01/Materials/power_box_01",
+				"/Game/Breakwater/Props/PH_rock_07/Materials/rock_07",
+				"/Game/Breakwater/Props/PH_rock_09/Materials/rock_09",
+				"/Game/Breakwater/Props/PH_rock_face_01/Materials/rock_face_01",
+				"/Game/Breakwater/Props/PH_rock_face_02/Materials/rock_face_02",
+				"/Game/Breakwater/Props/PH_rock_moss_set_01/Materials/rock_moss_set_01",
+				"/Game/Breakwater/Props/PH_rusted_wheel_rim_01/Materials/rusted_wheel_rim_01",
+				"/Game/Breakwater/Props/PH_small_lpg_tank/Materials/small_lpg_tank",
+				"/Game/Breakwater/Props/PH_steel_frame_shelves_02/Materials/steel_frame_shelves_02",
+				"/Game/Breakwater/Props/PH_street_lamp_01/Materials/street_lamp_01",
+				"/Game/Breakwater/Props/PH_street_lamp_01/Materials/street_lamp_01_bulb",
+				"/Game/Breakwater/Props/PH_street_lamp_01/Materials/street_lamp_01_glass",
+				"/Game/Breakwater/Props/PH_tool_cart/Materials/tool_cart",
+				"/Game/Breakwater/Props/PH_utility_box_02/Materials/utility_box_02",
+				"/Game/Breakwater/Props/PH_wooden_military_crate/Materials/wooden_military_crate"
+			]
+		},
+		{
+			"ShaderMapHash": "29EA2F520CEBD3B0",
+			"Assets": [
+				"/Game/Nova/M_Magma"
+			]
+		},
+		{
+			"ShaderMapHash": "2BD1515A7C9870D3",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/MaskBrushMaterial",
+				"/Engine/EditorLandscapeResources/MaskBrushMaterial_MaskedRegion"
+			]
+		},
+		{
+			"ShaderMapHash": "2BE90F4685E53B30",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Redline"
+			]
+		},
+		{
+			"ShaderMapHash": "2DDA73B90656A80C",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "30D99DA8193720F8",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/Native/MI_Default_Mask_DS_Foliage",
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "326421F6463BD243",
+			"Assets": [
+				"/MeshModelingToolsetExp/Materials/PointSetOverlaidComponentMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "32B1E4C641466489",
+			"Assets": [
+				"/Engine/VREditor/SnapGrid/SnapGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "32FBE610B5BCB031",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Condensate"
+			]
+		},
+		{
+			"ShaderMapHash": "336AB088689CF0E0",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/M_VolumeRenderSphereTracePP"
+			]
+		},
+		{
+			"ShaderMapHash": "33D5AD9D7A9A72A2",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "34EE52D50FEE5E06",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_CyanLight"
+			]
+		},
+		{
+			"ShaderMapHash": "3A7076208BFB060F",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Weather_Storm"
+			]
+		},
+		{
+			"ShaderMapHash": "3B2615848FE4609E",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Weather_Ash"
+			]
+		},
+		{
+			"ShaderMapHash": "3B730A76ECBECE97",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "3CA3C590677464DE",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_PhaseBarrier"
+			]
+		},
+		{
+			"ShaderMapHash": "3E9E427D47C24327",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Prism"
+			]
+		},
+		{
+			"ShaderMapHash": "40F56C8ABE9EE2AE",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Seismic"
+			]
+		},
+		{
+			"ShaderMapHash": "4287696B3E6F9926",
+			"Assets": [
+				"/Game/Weapons/Rifle/Materials/M_Rifle"
+			]
+		},
+		{
+			"ShaderMapHash": "42C84AE1EC6CD72B",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Spill"
+			]
+		},
+		{
+			"ShaderMapHash": "44736AB648BFAD9A",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Breaker"
+			]
+		},
+		{
+			"ShaderMapHash": "4544DF925E252C60",
+			"Assets": [
+				"/Engine/EngineMaterials/GizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "4584B2AC6FB74F9B",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_Tailwater"
+			]
+		},
+		{
+			"ShaderMapHash": "45B7A1E007DCA43F",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultLightFunctionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "45DAFEC465914812",
+			"Assets": [
+				"/Game/Weapons/Rifle/Materials/M_Weapon"
+			]
+		},
+		{
+			"ShaderMapHash": "46DF9B7260C2A3E9",
+			"Assets": [
+				"/Game/Nova/M_aerial_grass_rock",
+				"/Game/Nova/M_marble_01",
+				"/Game/Nova/M_marble_tiles",
+				"/Game/Nova/M_metal_plate",
+				"/Game/Nova/M_rock_face",
+				"/Game/Nova/M_rusty_metal_02"
+			]
+		},
+		{
+			"ShaderMapHash": "4831157662C94EC7",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_PrismHot"
+			]
+		},
+		{
+			"ShaderMapHash": "48D85C9F1E487824",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Alpine"
+			]
+		},
+		{
+			"ShaderMapHash": "4C88DEC2EFD920FA",
+			"Assets": [
+				"/Engine/EditorMaterials/PhAT_NoCollisionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "51BBBA0F6749D645",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_ClearCoat"
+			]
+		},
+		{
+			"ShaderMapHash": "56A73BF9A5A40B38",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Transmission"
+			]
+		},
+		{
+			"ShaderMapHash": "59CA8D0611E6B851",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_propane_tank/Materials/propane_tank"
+			]
+		},
+		{
+			"ShaderMapHash": "5A0DF9AAF5CE0846",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Flow_Whip"
+			]
+		},
+		{
+			"ShaderMapHash": "5BA465CB35E205CC",
+			"Assets": [
+				"/MeshModelingToolsetExp/Materials/LineSetOverlaidComponentMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "5BE3D1AB44C540FB",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugMeshMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "5D22A3BED5395AC3",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "5F181938ADEEB90D",
+			"Assets": [
+				"/Game/Optics/M_Alloy"
+			]
+		},
+		{
+			"ShaderMapHash": "5FE68971A11C04C7",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Weather_Cinder"
+			]
+		},
+		{
+			"ShaderMapHash": "5FF0FB341F119487",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Mint"
+			]
+		},
+		{
+			"ShaderMapHash": "6019242A156C2C6C",
+			"Assets": [
+				"/Game/Optics/M_Atmosphere"
+			]
+		},
+		{
+			"ShaderMapHash": "6340846B4D218DBB",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Dot"
+			]
+		},
+		{
+			"ShaderMapHash": "6880F5B12943E6EE",
+			"Assets": [
+				"/Game/Nova/M_Veil"
+			]
+		},
+		{
+			"ShaderMapHash": "69123587ED0D10DD",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough",
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "6A70CB7431C8F001",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Benchwood",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Cladding",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Pad",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Patina",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Sandstone",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Structural",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Window"
+			]
+		},
+		{
+			"ShaderMapHash": "6A8A7D69F1292C40",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "6AA62A0499BA8B26",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Violet"
+			]
+		},
+		{
+			"ShaderMapHash": "6B018DA26F97153D",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "6B7DE5C6315882F4",
+			"Assets": [
+				"/Engine/EditorMaterials/Camera/CineMat"
+			]
+		},
+		{
+			"ShaderMapHash": "6BD91099DC9DCD93",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_EdgeWake"
+			]
+		},
+		{
+			"ShaderMapHash": "6CA3E4015FB6BA24",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Puncture"
+			]
+		},
+		{
+			"ShaderMapHash": "6E74FC638786D12C",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Weather_Strike"
+			]
+		},
+		{
+			"ShaderMapHash": "6F734A9D08438C4C",
+			"Assets": [
+				"/Game/Breakwater/Particles/NS_Breach",
+				"/Game/Breakwater/Particles/NS_Shells"
+			]
+		},
+		{
+			"ShaderMapHash": "6F9CD2B9CF2D718D",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_HotMetal"
+			]
+		},
+		{
+			"ShaderMapHash": "6FDEA0DFF4241CDE",
+			"Assets": [
+				"/Engine/EditorMaterials/PhAT_UnselectedMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "70278542A44D0D21",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Cast",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Louvre",
+				"/Game/Breakwater/Machines/Surfaces/M_BW_Tarp"
+			]
+		},
+		{
+			"ShaderMapHash": "714731DCCD5B4B2D",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/Xray"
+			]
+		},
+		{
+			"ShaderMapHash": "718EA59485D20324",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultDeferredDecalMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "738475CA24C51D9C",
+			"Assets": [
+				"/CommonUI/VideoPlayerMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "73E54892A8C284CD",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Flux"
+			]
+		},
+		{
+			"ShaderMapHash": "74A973B443A93236",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowTwoSidedVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "757F7B4E30EB8425",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Arc"
+			]
+		},
+		{
+			"ShaderMapHash": "7649E9BD8B6D4593",
+			"Assets": [
+				"/Game/Art/M_Armor"
+			]
+		},
+		{
+			"ShaderMapHash": "77FE555B064DEB4C",
+			"Assets": [
+				"/Engine/EngineMaterials/NaniteHiddenSectionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "781EC6A7E8A995C7",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "7A283C7AF9AAB61E",
+			"Assets": [
+				"/Game/Nova/M_Sky"
+			]
+		},
+		{
+			"ShaderMapHash": "7A4A01289D214089",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "7B2314433CC81761",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugEditorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "7F01312FB598B209",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_GuardLens"
+			]
+		},
+		{
+			"ShaderMapHash": "80A05C8E616991DB",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Light"
+			]
+		},
+		{
+			"ShaderMapHash": "81671A79A922C655",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Outrider"
+			]
+		},
+		{
+			"ShaderMapHash": "8333157935A240AE",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Gather"
+			]
+		},
+		{
+			"ShaderMapHash": "8354B7669CABF8E4",
+			"Assets": [
+				"/Game/Breakwater/Particles/NS_Arc",
+				"/Game/Breakwater/Particles/NS_Breach",
+				"/Game/Breakwater/Particles/NS_Fire"
+			]
+		},
+		{
+			"ShaderMapHash": "860A2F7EE8870245",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_SignalDot"
+			]
+		},
+		{
+			"ShaderMapHash": "86886718E8578A3D",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SplineEditorMeshMat"
+			]
+		},
+		{
+			"ShaderMapHash": "883C9CBD90939BFF",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_SignalViolet"
+			]
+		},
+		{
+			"ShaderMapHash": "88C3E8602B120E0F",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_AshfallPath"
+			]
+		},
+		{
+			"ShaderMapHash": "89601D1B6EF43378",
+			"Assets": [
+				"/Engine/EngineMaterials/PPM_DefaultCalibrationColor"
+			]
+		},
+		{
+			"ShaderMapHash": "8966945A12CAF123",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_CoolingCrust"
+			]
+		},
+		{
+			"ShaderMapHash": "8A7F8B2CC46A8460",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial_WS_Normal_VT"
+			]
+		},
+		{
+			"ShaderMapHash": "8AE61A5E2B47A0A5",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_SignalCyanLight"
+			]
+		},
+		{
+			"ShaderMapHash": "8B3613F975038D7C",
+			"Assets": [
+				"/Engine/EditorMaterials/WidgetVertexColorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "8C73F32ABF25D245",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_Sodium"
+			]
+		},
+		{
+			"ShaderMapHash": "8CF100A523EAF4B0",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/TransformGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "8E23889C1686DC31",
+			"Assets": [
+				"/Niagara/DefaultAssets/M_Gnomon"
+			]
+		},
+		{
+			"ShaderMapHash": "922040E1C1459AEF",
+			"Assets": [
+				"/InterchangeAssets/gltf/Substrate/M_GLTF"
+			]
+		},
+		{
+			"ShaderMapHash": "92F5D25377EA2491",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/M_SimpleUnlitTranslucent"
+			]
+		},
+		{
+			"ShaderMapHash": "936A838345FE972C",
+			"Assets": [
+				"/MovieRenderPipeline/Materials/MovieRenderQueue_MotionVectors"
+			]
+		},
+		{
+			"ShaderMapHash": "93E15DF1D42E0C10",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LandscapeLayerUsageMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "978F20615E6B0E85",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Pressure"
+			]
+		},
+		{
+			"ShaderMapHash": "980BFEDDFC6CC265",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_flood_lights/Materials/flood_lights_glass",
+				"/Game/Breakwater/Props/PH_modular_chainlink_fence/Materials/modular_chainlink_fence_wire",
+				"/Game/Breakwater/Props/PH_old_military_compressor/Materials/old_military_compressor_glass"
+			]
+		},
+		{
+			"ShaderMapHash": "981DC3049450D8F0",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/Native/M_Default_Foliage",
+				"/Game/Breakwater/Surfaces/Native/MI_Default_Opaque_DS_Rigid",
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "98E8CC05D74077BB",
+			"Assets": [
+				"/Game/Optics/M_Masonry"
+			]
+		},
+		{
+			"ShaderMapHash": "9A16FB76A09E17EB",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Transmission_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "9A8BF05855FC23B3",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "9BAB59A6B8B9F77F",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Husk"
+			]
+		},
+		{
+			"ShaderMapHash": "9EAA249807DFF817",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Flow_Column"
+			]
+		},
+		{
+			"ShaderMapHash": "A0B34AA97F9C8A11",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "A1BBD8410DF569A9",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_ShellBrass"
+			]
+		},
+		{
+			"ShaderMapHash": "A1F4CE358066674F",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "A2E55B72C0DB963B",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "A306D3B83335F391",
+			"Assets": [
+				"/MovieRenderPipeline/Blueprints/M_MoviePipelineRenderPreview"
+			]
+		},
+		{
+			"ShaderMapHash": "A4BCC64EC2676494",
+			"Assets": [
+				"/Game/Breakwater/Particles/NS_Breach",
+				"/Game/Breakwater/Particles/NS_Embers"
+			]
+		},
+		{
+			"ShaderMapHash": "A508A0C24633D9D0",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_MarineFlare"
+			]
+		},
+		{
+			"ShaderMapHash": "A64AA9F2BAFFF7EB",
+			"Assets": [
+				"/Landmass/Landscape/BlueprintBrushes/Materials/Internal/BrushBounds"
+			]
+		},
+		{
+			"ShaderMapHash": "A66E8F1BF7C448DF",
+			"Assets": [
+				"/Game/Field/M_ServicePistol",
+				"/Game/Field/M_ServiceRifle"
+			]
+		},
+		{
+			"ShaderMapHash": "A7FD863259F27D0A",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/Native/M_Default_Rigid",
+				"/InterchangeAssets/gltf/M_Default"
+			]
+		},
+		{
+			"ShaderMapHash": "A8F06B4C91E41A74",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Molten"
+			]
+		},
+		{
+			"ShaderMapHash": "A9D12AE64CF78B1F",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_SignalMint"
+			]
+		},
+		{
+			"ShaderMapHash": "AB53F5409E6EA1DB",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_industrial_wall_lamp/Materials/industrial_wall_lamp_glass",
+				"/Game/Breakwater/Props/PH_portable_generator/Materials/portable_generator_glass"
+			]
+		},
+		{
+			"ShaderMapHash": "AC2E2DE1E493C323",
+			"Assets": [
+				"/Engine/EngineMaterials/WorldGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "AC80A2B013DA9085",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "ACF327C57BFC6D2C",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "AEBBB78DD18607E7",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_BootOcclusion"
+			]
+		},
+		{
+			"ShaderMapHash": "AFC8642A8F36F5D3",
+			"Assets": [
+				"/SpeedTreeImporter/SpeedTree9/SpeedTreeMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "B0625EC80EC116AF",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Rupture"
+			]
+		},
+		{
+			"ShaderMapHash": "B0A142842CF913E5",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial_VT"
+			]
+		},
+		{
+			"ShaderMapHash": "B0F876C4277A1EF1",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "B11CD2A358A4151B",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_DuanChao",
+				"/Game/Breakwater/Machines/Surfaces/M_Fireteam",
+				"/Game/Breakwater/Machines/Surfaces/M_K11",
+				"/Game/Breakwater/Machines/Surfaces/M_Kestrel",
+				"/Game/Breakwater/Machines/Surfaces/M_Luna",
+				"/Game/Breakwater/Machines/Surfaces/M_M90",
+				"/Game/Breakwater/Machines/Surfaces/M_Outfit",
+				"/Game/Breakwater/Machines/Surfaces/M_P12",
+				"/Game/Breakwater/Machines/Surfaces/M_R47",
+				"/Game/Breakwater/Machines/Surfaces/M_Reactor",
+				"/Game/Breakwater/Machines/Surfaces/M_S08",
+				"/Game/Breakwater/Machines/Surfaces/M_SAW",
+				"/Game/Breakwater/Machines/Surfaces/M_Sentinel",
+				"/Game/Breakwater/Machines/Surfaces/M_Tac",
+				"/Game/Breakwater/Machines/Surfaces/M_TacM",
+				"/Game/Breakwater/Machines/Surfaces/M_TB2",
+				"/Game/Breakwater/Machines/Surfaces/M_Ticker",
+				"/Game/Breakwater/Machines/Surfaces/M_TideRig",
+				"/Game/Breakwater/Machines/Surfaces/M_Vanguard"
+			]
+		},
+		{
+			"ShaderMapHash": "B3B08A2B5B97A144",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_SignalSodium"
+			]
+		},
+		{
+			"ShaderMapHash": "B57644052BA5BE00",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_SpecularGlossiness"
+			]
+		},
+		{
+			"ShaderMapHash": "B64200C0C706C20F",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_Convection"
+			]
+		},
+		{
+			"ShaderMapHash": "B6878438D4932852",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "B843EF29A774DB39",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_TidalApron"
+			]
+		},
+		{
+			"ShaderMapHash": "BB91C80B397E89F9",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowSelection"
+			]
+		},
+		{
+			"ShaderMapHash": "BC5E70BECC4EE4C3",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Rainsign"
+			]
+		},
+		{
+			"ShaderMapHash": "BDA68B44CCFCA46B",
+			"Assets": [
+				"/Paper2D/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "BEAE61650F04880D",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LandscapeDirtyMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "BEBFBB0FD1879ECF",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Perimeter"
+			]
+		},
+		{
+			"ShaderMapHash": "BF07744FD3764801",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_hanging_industrial_lamp/Materials/hanging_industrial_lamp_glass"
+			]
+		},
+		{
+			"ShaderMapHash": "C000BC1357B4F0E4",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Teem"
+			]
+		},
+		{
+			"ShaderMapHash": "C103F651EF93AFA1",
+			"Assets": [
+				"/Engine/EditorMaterials/PreviewShadowIndicatorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "C1C059918B1A880E",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "C1CD569D876B2D7E",
+			"Assets": [
+				"/CommonUI/M_UI_HoldProgress"
+			]
+		},
+		{
+			"ShaderMapHash": "C1DAFEFD6C038F6B",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "C48DDDA156D1EA90",
+			"Assets": [
+				"/Engine/EngineMaterials/RemoveSurfaceMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "C5AC182FCEFD9F17",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Wake"
+			]
+		},
+		{
+			"ShaderMapHash": "C69086E83B401774",
+			"Assets": [
+				"/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale"
+			]
+		},
+		{
+			"ShaderMapHash": "C7F8C5424853A5BC",
+			"Assets": [
+				"/MovieRenderPipeline/Materials/MovieRenderQueue_WorldDepth"
+			]
+		},
+		{
+			"ShaderMapHash": "C88CAF59B0E87FC7",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Burst_Metal"
+			]
+		},
+		{
+			"ShaderMapHash": "C9D5F5BF1EF3DECA",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Sheen"
+			]
+		},
+		{
+			"ShaderMapHash": "C9F1EA2B22E2D281",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "C9F3F4922F300529",
+			"Assets": [
+				"/ControlRig/Controls/ControlRigGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "CC24243CC980935E",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_Melt"
+			]
+		},
+		{
+			"ShaderMapHash": "CE14C8444A4A94F5",
+			"Assets": [
+				"/HairStrands/Materials/HairCardsDefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "CE36AB89D060AF3E",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "CE58C514CF2E610A",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LayerVisMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "CFA1FF17FF543093",
+			"Assets": [
+				"/Game/Breakwater/Architecture/SM_Aegis/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Aegis/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Aegis/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Aegis/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Aegis/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Approach/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Approach_Spin/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Approach_Spin/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Approach_Spin/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_ApronGate/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Argosy/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Argosy_Prop/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Argosy_Prop/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Argosy_Prop/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_ArmsRack/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_ArmsRack/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_ArmsRack/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_ArmsRack/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_ArmsRack/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_BayBadge/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BayBadge/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_BayBadge/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_BayBadge/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BayBadge/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Blue/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Blue/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Blue/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Blue/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag01/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag01/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag01/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag01/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag02/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag02/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag02/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag03/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag03/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Tag03/Materials/K_Violet",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Violet/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Violet/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Violet/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BayBadge_Violet/Materials/K_Violet",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Beacon/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Beacon_Lens/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Beacon_Lens/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Beacon_Lens/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Bench/Materials/K_Benchwood",
+				"/Game/Breakwater/Architecture/SM_Bench/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Bench/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_Bench/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Bench/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_BenchPad/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BenchPad/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_BenchPad/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BenchPad/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapL/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapL/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapL/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapR/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapR/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapR/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_BreachArms_CapR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeL/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeL/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeR/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeR/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BreachArms_ForeR/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperL/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_BreachArms_UpperR/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Bulk/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Bulk/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Bulk/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Bulk/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_CableDrum/Materials/K_Benchwood",
+				"/Game/Breakwater/Architecture/SM_CableDrum/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_CableDrum/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_CableDrum/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Canyon/Materials/K_Sandstone",
+				"/Game/Breakwater/Architecture/SM_Canyon_Bench/Materials/K_Sandstone",
+				"/Game/Breakwater/Architecture/SM_Canyon_Needle/Materials/K_Sandstone",
+				"/Game/Breakwater/Architecture/SM_Casing/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Casing/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Casing/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Cassette/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Caster/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Caster/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Caster/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Caster/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Caster/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Caster/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Caster_Lake/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Caster_Steel/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Checkpoint/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Chronicle/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Chronicle/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Chronicle/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Chronicle/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Chronicle/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Chronicle_Beacon/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Chronicle_Pad/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Chronicle_Pad/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Chronicle_Pad/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Chronicle_Segment/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Container/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Container/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Container/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Container/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_ControlNest/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Coolant/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Coolant/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Coolant/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Coolant/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Coolant/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Cordon/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Cordon/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Cordon/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Cordon_Plate/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Cordon_Plate/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Louvre",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Customs/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Dewar/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Dewar/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Dewar/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Dewar/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Dewar/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Dispatch/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Dispatch/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_Dispatch/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Dispatch/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Dispatch/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Done/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Done/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Pixel/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Signal/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Signal/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Signal/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Dispatch_Signal/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Divide/Materials/K_ConcreteB",
+				"/Game/Breakwater/Architecture/SM_Downlink/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Downlink/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Downlink/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Downlink/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Downlink/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Downlink/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Downlink_Yoke/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Drain/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Drain/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FeedBridge/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FeedBridge/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_FeedBridge/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_FeedBridge/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FeedBridge/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_FeedBridge_Rail/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FeedBridge_Rail/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_FeedBridge_Rail/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FeedBridge_Truss/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_FeedBridge_Truss/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_FeedBridge_Truss/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Feeder/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_FieldRig/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FieldRig/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FieldRig/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Flare/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Flare/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Flare/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Flare/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Flare/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Flare/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Halo/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Halo/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Halo/Materials/K_Violet",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Lockout/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Lockout/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Lockout/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Lockout/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Mist/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Mist/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Mist/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Mist/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_FieldRig_Mist/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Flatcar/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Flatcar/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Flatcar/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Flatcar/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Furnace/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Furnace/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Furnace/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Furnace/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Furnace/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Gallery/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Gallery/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Gallery/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Gallery/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Gallery/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Gallery/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Gallery_Mouth/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Gantry/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_GearTray/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_GearTray/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_GearTray/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_GearTray/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_GearTray_Bits/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_GearTray_Bits/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_GearTray_Shell/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_GearTray_Shell/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_GearTray_Wipe/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_GearTray_Wipe/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_GearTray_Wipe/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Goliath/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Goliath/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Goliath/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Goliath/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Goliath/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfL/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfL/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfR/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_CalfR/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeL/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeL/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeL/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeR/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeR/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeR/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Greaves_KneeR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_SoleL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_SoleL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_SoleL/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Greaves_SoleR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_SoleR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_SoleR/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Greaves_ThighL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_ThighL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_ThighL/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Greaves_ThighR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Greaves_ThighR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Greaves_ThighR/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Hammer/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Hammer_Ram/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Hammer_Ram/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Handler/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Handset/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Handset/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Handset/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_Handset/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Handset/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Handset/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Louvre",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Hangar/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_HushWall/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Husk/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Husk/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Husk/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Impulse/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Impulse/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Impulse/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Infirmary/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Infirmary/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Infirmary/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Infirmary/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Infirmary/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Infirmary/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Injector/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Injector/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Injector/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Injector/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Injector/Materials/K_Violet",
+				"/Game/Breakwater/Architecture/SM_Injector_Flywheel/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Injector_Flywheel/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Injector_Flywheel/Materials/K_Violet",
+				"/Game/Breakwater/Architecture/SM_Jack/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Jack/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Jack/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Jack/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Jack_Crossing/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Jack_Crossing/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Jack_Crossing/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Jetty/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Kite/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Kite/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Kite/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Kite/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Kite/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Kite/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Kite_Rotor/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Kite_Rotor/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Kite_Tail/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Kite_Tail/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Ladle/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Ladle/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Ladle/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Ladle/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Launch/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_LaunchTable/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_LaunchTable_Direction/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_LaunchTable_Direction/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_LaunchTable_Seat/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_LaunchTable_Seat/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_LaunchTable_Seat/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_LineGate/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Locomotive/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Louver/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Louver/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Louver/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Louver/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Louver_Petal/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Louver_Petal/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Louver_Status/Materials/K_Violet",
+				"/Game/Breakwater/Architecture/SM_Louver_Turbine/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Louver_Turbine/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Louvre",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_MillBay/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign1/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign1/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign1/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign2/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign2/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign2/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign3/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign3/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign4/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_MillBay_Sign4/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Outfall/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Outfall_Drift/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Outfall_Flow/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Outrigger/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Outrigger/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Outrigger/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Outrigger/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Outrigger_Brake/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Petrol/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Petrol/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Petrol/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Petrol/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Petrol/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Petrol/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_PressureDoor/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Quay/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Quay/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Quay/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Quay/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Quay/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Quay/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_RangeMarks/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_RangeVault/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_RangeVault/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_RangeVault/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_RangeVault/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_RangeVault/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Benchwood",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_RangeVault_Booth/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Refuel/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Repeater/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Repeater/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Repeater/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Repeater_Call/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Repeater_Call/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Repeater_Call/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Repeater_Call/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Repeater_Call/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Repeater_Fold/Materials/K_Arc",
+				"/Game/Breakwater/Architecture/SM_Repeater_Fold/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Repeater_Fold/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Repeater_Fold/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Arc",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Rescue/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_RoadCase/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_RoadCase/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_RoadCase/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_RoadCase/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Searcher/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Searcher/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Searcher/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Searcher/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Searcher/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Searcher/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Searcher_Base/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sentry/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sentry/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sentry/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Sentry_Cradle/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sentry_Cradle/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sentry_Gun/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sentry_Gun/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Sentry_Gun/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Sentry_Gun/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sentry_Gun/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Sentry_Gun/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Sill/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sill/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Sill/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sink/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sink/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Sink/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Sink/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sink/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Spillway/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Stopbay/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Sunder/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sunder/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Sunder/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sunder/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Sunder_Claw/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sunder_Claw/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Sunder_Claw/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Sunder_Claw/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sunder_Claw/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Sunder_Rail/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sunder_Rail/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Sunder_Rail/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Sunder_Rail/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sunder_Spanner/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Sunder_Spanner/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Sunder_Spanner/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Sunder_Spanner/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Survey/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Survey/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Survey/Materials/K_Pad",
+				"/Game/Breakwater/Architecture/SM_Survey/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Survey/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Swallow/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Swallow/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Swallow/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Swallow/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Swallow/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Swallow/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Swallow_Eye/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Swallow_Eye/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Swallow_Eye/Materials/K_Mint",
+				"/Game/Breakwater/Architecture/SM_Swallow_Eye/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Swallow_Eye/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Swallow_FanL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Swallow_FanR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Swell/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Tender/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Tender/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Tender/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Tender/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Tender/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Tender/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Tug/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Tug/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Tug/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Tug/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Tug/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Tug/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Turbine/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Turbine/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Turbine/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Turbine/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Turbine_Rotor/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Turbine_Rotor/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Uplink/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Viaduct/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Viaduct/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Viaduct/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Pier/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Pier/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Pier/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Truss/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Truss/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Truss/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Truss/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Viaduct_Truss/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Warden/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Warden/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Warden/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Warden/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Warden/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Warden/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Warden_Core/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Warden_Core/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Warden_Core/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Warden_Core/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Warden_GateL/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Warden_GateL/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Warden_GateL/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Warden_GateR/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Warden_GateR/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Warden_GateR/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Warden_Head/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Warden_Head/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Warden_Head/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Warden_Head/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Warden_Head/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Warden_Head/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Cast",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Dot",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Patina",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Watchpost/Materials/K_Window",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_Cladding",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_CyanLight",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_Light",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_Sodium",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_Structural",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_Tarp",
+				"/Game/Breakwater/Architecture/SM_Winch/Materials/K_Window",
+				"/Game/Breakwater/Machines/SM_Aurora/Materials/K_Nickel",
+				"/Game/Breakwater/Machines/SM_Column/Materials/K_Nickel",
+				"/Game/Breakwater/Machines/SM_DuanChao/Materials/K_DuanChao_Skin",
+				"/Game/Breakwater/Machines/SM_DuanChao_Quillon/Materials/K_DuanChao_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam/Materials/K_Dot",
+				"/Game/Breakwater/Machines/SM_Fireteam/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam/Materials/K_Visor",
+				"/Game/Breakwater/Machines/SM_Fireteam_Bulwark/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Coupler/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Coupler/Materials/K_Violet",
+				"/Game/Breakwater/Machines/SM_Fireteam_Coupler/Materials/K_Visor",
+				"/Game/Breakwater/Machines/SM_Fireteam_Demolition/Materials/K_Dot",
+				"/Game/Breakwater/Machines/SM_Fireteam_Demolition/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Glass/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Fireteam_Glass/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Glass/Materials/K_Visor",
+				"/Game/Breakwater/Machines/SM_Fireteam_Grinder/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Grinder/Materials/K_Sodium",
+				"/Game/Breakwater/Machines/SM_Fireteam_Rescue/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Fireteam_Rescue/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Shroud/Materials/K_Fireteam_Skin",
+				"/Game/Breakwater/Machines/SM_Fireteam_Shroud/Materials/K_Mint",
+				"/Game/Breakwater/Machines/SM_K11/Materials/K_Dot",
+				"/Game/Breakwater/Machines/SM_K11/Materials/K_K11_Skin",
+				"/Game/Breakwater/Machines/SM_Kestrel/Materials/K_Kestrel_Skin",
+				"/Game/Breakwater/Machines/SM_Kestrel_Arrow/Materials/K_Kestrel_Skin",
+				"/Game/Breakwater/Machines/SM_Kestrel_Cord/Materials/K_Kestrel_Skin",
+				"/Game/Breakwater/Machines/SM_Luna/Materials/K_Arc",
+				"/Game/Breakwater/Machines/SM_Luna/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Luna/Materials/K_Luna_Skin",
+				"/Game/Breakwater/Machines/SM_Luna_Rotor/Materials/K_Arc",
+				"/Game/Breakwater/Machines/SM_Luna_Rotor/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Luna_Rotor/Materials/K_Luna_Skin",
+				"/Game/Breakwater/Machines/SM_M90/Materials/K_M90_Skin",
+				"/Game/Breakwater/Machines/SM_M90_Bolt/Materials/K_M90_Skin",
+				"/Game/Breakwater/Machines/SM_M90_Mag/Materials/K_M90_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_K11/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_Kestrel/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_Luna/Materials/K_Arc",
+				"/Game/Breakwater/Machines/SM_Outfit_Luna/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Outfit_Luna/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_M90/Materials/K_Mint",
+				"/Game/Breakwater/Machines/SM_Outfit_M90/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_R47/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_S08/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_SAW/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outfit_TB2/Materials/K_Arc",
+				"/Game/Breakwater/Machines/SM_Outfit_TB2/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Outfit_TB2/Materials/K_Outfit_Skin",
+				"/Game/Breakwater/Machines/SM_Outrider/Materials/K_Outrider_Skin",
+				"/Game/Breakwater/Machines/SM_P12/Materials/K_P12_Skin",
+				"/Game/Breakwater/Machines/SM_P12_Mag/Materials/K_P12_Skin",
+				"/Game/Breakwater/Machines/SM_P12_Slide/Materials/K_Mint",
+				"/Game/Breakwater/Machines/SM_P12_Slide/Materials/K_P12_Skin",
+				"/Game/Breakwater/Machines/SM_P12_Slide/Materials/K_Sodium",
+				"/Game/Breakwater/Machines/SM_R47/Materials/K_R47_Skin",
+				"/Game/Breakwater/Machines/SM_R47_Bolt/Materials/K_R47_Skin",
+				"/Game/Breakwater/Machines/SM_R47_Mag/Materials/K_R47_Skin",
+				"/Game/Breakwater/Machines/SM_Reactor/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Reactor/Materials/K_Mint",
+				"/Game/Breakwater/Machines/SM_Reactor/Materials/K_Reactor_Skin",
+				"/Game/Breakwater/Machines/SM_Reactor_Shard/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_Reactor_Shard/Materials/K_Prism",
+				"/Game/Breakwater/Machines/SM_Reactor_Shard/Materials/K_PrismDeep",
+				"/Game/Breakwater/Machines/SM_Reactor_Shard/Materials/K_PrismHot",
+				"/Game/Breakwater/Machines/SM_Reactor_Shard/Materials/K_Reactor_Skin",
+				"/Game/Breakwater/Machines/SM_S08/Materials/K_Mint",
+				"/Game/Breakwater/Machines/SM_S08/Materials/K_S08_Skin",
+				"/Game/Breakwater/Machines/SM_S08_Mag/Materials/K_S08_Skin",
+				"/Game/Breakwater/Machines/SM_S08_Pump/Materials/K_S08_Skin",
+				"/Game/Breakwater/Machines/SM_SAW/Materials/K_SAW_Skin",
+				"/Game/Breakwater/Machines/SM_SAW_Belt/Materials/K_SAW_Skin",
+				"/Game/Breakwater/Machines/SM_SAW_Cover/Materials/K_SAW_Skin",
+				"/Game/Breakwater/Machines/SM_SAW_Rest/Materials/K_SAW_Skin",
+				"/Game/Breakwater/Machines/SM_Sentinel/Materials/K_Dot",
+				"/Game/Breakwater/Machines/SM_Sentinel/Materials/K_Sentinel_Skin",
+				"/Game/Breakwater/Machines/SM_Sentinel/Materials/K_Sodium",
+				"/Game/Breakwater/Machines/SM_Sentinel/Materials/K_Visor",
+				"/Game/Breakwater/Machines/SM_Surge/Materials/K_Nickel",
+				"/Game/Breakwater/Machines/SM_Tac/Materials/K_Tac_Skin",
+				"/Game/Breakwater/Machines/SM_Tac_Cup/Materials/K_Tac_Skin",
+				"/Game/Breakwater/Machines/SM_Tac_Front/Materials/K_Tac_Skin",
+				"/Game/Breakwater/Machines/SM_Tac_Index/Materials/K_Tac_Skin",
+				"/Game/Breakwater/Machines/SM_Tac_Sleeve/Materials/K_Tac_Skin",
+				"/Game/Breakwater/Machines/SM_TacM/Materials/K_TacM_Skin",
+				"/Game/Breakwater/Machines/SM_TacM_Cup/Materials/K_TacM_Skin",
+				"/Game/Breakwater/Machines/SM_TacM_Front/Materials/K_TacM_Skin",
+				"/Game/Breakwater/Machines/SM_TacM_Index/Materials/K_TacM_Skin",
+				"/Game/Breakwater/Machines/SM_TacM_Sleeve/Materials/K_TacM_Skin",
+				"/Game/Breakwater/Machines/SM_TB2/Materials/K_Arc",
+				"/Game/Breakwater/Machines/SM_TB2/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_TB2/Materials/K_Sodium",
+				"/Game/Breakwater/Machines/SM_TB2/Materials/K_TB2_Skin",
+				"/Game/Breakwater/Machines/SM_TB2_CellA/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_TB2_CellB/Materials/K_CyanLight",
+				"/Game/Breakwater/Machines/SM_TB2_Mag/Materials/K_Arc",
+				"/Game/Breakwater/Machines/SM_TB2_Mag/Materials/K_TB2_Skin",
+				"/Game/Breakwater/Machines/SM_TB2_Yoke/Materials/K_TB2_Skin",
+				"/Game/Breakwater/Machines/SM_Ticker/Materials/K_Ticker_Skin",
+				"/Game/Breakwater/Machines/SM_Ticker_Grip/Materials/K_Ticker_Skin",
+				"/Game/Breakwater/Machines/SM_Ticker_Minute/Materials/K_Ticker_Skin",
+				"/Game/Breakwater/Machines/SM_Ticker_Needle/Materials/K_Sodium",
+				"/Game/Breakwater/Machines/SM_Ticker_Needle/Materials/K_Ticker_Skin",
+				"/Game/Breakwater/Machines/SM_Ticker_Watch/Materials/K_Mint",
+				"/Game/Breakwater/Machines/SM_Ticker_Watch/Materials/K_Ticker_Skin",
+				"/Game/Breakwater/Machines/SM_TideRig/Materials/K_TideRig_Skin",
+				"/Game/Breakwater/Machines/SM_Vanguard/Materials/K_Dot",
+				"/Game/Breakwater/Machines/SM_Vanguard/Materials/K_Vanguard_Skin",
+				"/Game/Breakwater/Machines/SM_Whip/Materials/K_Nickel"
+			]
+		},
+		{
+			"ShaderMapHash": "D03F58B57FBF0BDD",
+			"Assets": [
+				"/ControlRig/M_Manip"
+			]
+		},
+		{
+			"ShaderMapHash": "D0EB209F872A5913",
+			"Assets": [
+				"/Game/Field/M_ImpactChip"
+			]
+		},
+		{
+			"ShaderMapHash": "D24B1C24A2695712",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Masked_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "D2D19B3DF518B43C",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent_OutputDepthAndVelocity"
+			]
+		},
+		{
+			"ShaderMapHash": "D3C1D71B47A2CE5D",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SelectBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "D44D8685DED1067E",
+			"Assets": [
+				"/Engine/BasicShapes/BasicShapeMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "D5B3FD508E500C76",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque"
+			]
+		},
+		{
+			"ShaderMapHash": "D6BFD5D9628F7D5F",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_Flow_Aurora"
+			]
+		},
+		{
+			"ShaderMapHash": "DAAF67E75B14107A",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultTextMaterialOpaque"
+			]
+		},
+		{
+			"ShaderMapHash": "DB2ECDA7B9F853A2",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_PortShaft"
+			]
+		},
+		{
+			"ShaderMapHash": "DC426DD6A6F30B67",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_TailCloud"
+			]
+		},
+		{
+			"ShaderMapHash": "E001D4B98B4C3C4F",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/Main"
+			]
+		},
+		{
+			"ShaderMapHash": "E2F2C10E14267774",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultPostProcessMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "E3CE9247D1FD9839",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent"
+			]
+		},
+		{
+			"ShaderMapHash": "EBFCDE202C4CC7F4",
+			"Assets": [
+				"/Game/Breakwater/Surfaces/M_Airfield"
+			]
+		},
+		{
+			"ShaderMapHash": "EC25DB550240F23E",
+			"Assets": [
+				"/Engine/EngineMaterials/M_InvalidLightmapSettings"
+			]
+		},
+		{
+			"ShaderMapHash": "EF202AABC1162E57",
+			"Assets": [
+				"/Game/Breakwater/Particles/M_AshfallSite"
+			]
+		},
+		{
+			"ShaderMapHash": "F5762D8D4FE5C302",
+			"Assets": [
+				"/Game/Breakwater/Props/PH_portable_generator/Materials/portable_generator"
+			]
+		},
+		{
+			"ShaderMapHash": "F588E1E1765BB45E",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "F792E58E28A359B6",
+			"Assets": [
+				"/HairStrands/Materials/HairDebugMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F7E567C512505580",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_OutputDepthAndVelocity",
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent_OutputDepthAndVelocity_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "F8F9314991D586DF",
+			"Assets": [
+				"/Game/Breakwater/Machines/Surfaces/M_PrismDeep"
+			]
+		},
+		{
+			"ShaderMapHash": "FA8E51162E3D4CD6",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SelectBrushMaterial_SelectedRegion"
+			]
+		},
+		{
+			"ShaderMapHash": "FAF4EF46B7753BAC",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Masked"
+			]
+		}
+	]
+}

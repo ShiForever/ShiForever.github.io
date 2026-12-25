@@ -302,10 +302,10 @@ td:first-child{white-space:nowrap;color:var(--accent);width:1%}
 :root{--cover-top:#10171e;--cover-bottom:#10171e}
 </style>
 <meta name="ue-memory64" content="lowered">
-<meta name="description" content="裂变协议 · 核心守卫 V4　每波三选一构筑卡组，过关购入武器、技能和属性，在两翼援兵围攻下击败零号巨像。请使用支持 WebGPU 的桌面浏览器和键鼠。">
+<meta name="description" content="裂变协议 · 核心守卫 V4　第三关「暗潮」全员隐身。循着水纹开火，用手电和照明弹守住核心。请使用支持 WebGPU 的桌面浏览器和键鼠。">
 <style id="riftguard">
 :root{--paint:#ffbc56;--accent:#ffbc56;--cover-bottom:#0a1117;--cover-top:#10171f}
-#art{background:linear-gradient(90deg,#050a10f5 0%,#060b12d6 27%,#05091125 61%,#080c1517),linear-gradient(0deg,#070d16bd,transparent 32%),#0a1117 url("containment.png") 58% 46%/cover no-repeat}
+#art{background:linear-gradient(90deg,#050a10f5 0%,#060b12d6 27%,#05091125 61%,#080c1517),linear-gradient(0deg,#070d16bd,transparent 32%),#0a1117 url("undertow.png") 58% 46%/cover no-repeat}
 #cover:not(.unsupported) #art .title{left:7.2cqw;right:auto;top:49%;transform:translateY(-50%);text-align:left;width:min(39cqw,610px)}
 #art .rg-unit{font:700 clamp(11px,1.04cqw,17px)/1.5 'Segoe UI',system-ui,sans-serif;color:#ffc46b;display:flex;align-items:center;gap:.9em;letter-spacing:.22em}
 #art .rg-unit::before{content:"";width:2.45em;height:3px;background:#ffbc56;box-shadow:0 5px #ffbc5645}
@@ -318,10 +318,10 @@ td:first-child{white-space:nowrap;color:var(--accent);width:1%}
 #art #progress-text{min-height:21px;display:flex;align-items:center;gap:.6em;margin-top:14px;font:600 clamp(14px,1.12cqw,18px)/1.5 'Segoe UI','Microsoft YaHei UI',system-ui,sans-serif;text-align:left;color:#f0f1f2;font-variant-numeric:tabular-nums}
 #art #notice{width:100%;text-align:left;line-height:1.65;margin-left:0;border-radius:2px}
 #cover.click #art .bar{display:none}
-#cover.click #art #progress-text,#cover.gate #art #progress-text{display:inline-flex;padding:13px 24px;background:#ffbc56;color:#10171f;font-weight:750;font-size:clamp(16px,1.3cqw,21px);margin:0;min-width:7em;justify-content:space-between;transition:background .2s ease}
+#cover.click #art #progress-text,#cover.gate #art #progress-text{display:inline-flex;padding:13px 24px;background:#ffbc56;color:#10171f;font-weight:750;font-size:clamp(16px,1.3cqw,21px);margin:0;min-width:7em;justify-content:space-between;box-shadow:0 4px 22px #10172238}
 #cover.click #art #progress-text::after,#cover.gate #art #progress-text::after{content:"→";font-size:1.1em;line-height:1}
 #cover.click #art #progress-text:hover{background:#ffd490}
-#rg-keys{display:flex;align-items:center;flex-wrap:wrap;gap:1.15em;color:#ccdae4;font:500 clamp(12px,1cqw,16px)/1.9 'Segoe UI','Microsoft YaHei UI',system-ui,sans-serif;margin-top:4.8cqh}
+#rg-keys{display:flex;align-items:center;flex-wrap:wrap;gap:.5em 1.1em;color:#dce5ec;font:500 clamp(12px,1cqw,16px)/1.9 'Segoe UI','Microsoft YaHei UI',system-ui,sans-serif;margin-top:4.8cqh}
 #rg-keys kbd{color:white;display:inline-block;min-width:1.1em;font:650 12px/1.65 'Segoe UI',sans-serif;border-radius:3px;padding:0 .4em;border:1px solid #a4afb478;margin-right:6px;text-align:center;background:#18232d9e}
 #rg-keys>span{white-space:nowrap}
 #rg-caption{position:absolute;bottom:4.7cqh;right:5.1cqw;color:#d2d5dd;font:600 clamp(11px,.95cqw,14px)/1.5 'Segoe UI',system-ui,sans-serif;letter-spacing:.11em;text-shadow:0 1px 6px #000}
@@ -364,11 +364,11 @@ html:not(:lang(zh)) .rg-cn,html:lang(zh) .rg-en{display:none}
 <div id="cover" role="dialog" aria-modal="true" aria-labelledby="cover-title" aria-busy="true">
   <div id="shell"></div>
   <div id="art">
-    <div id="rg-caption"><span class="rg-cn" lang="zh-Hans">05 &nbsp; / &nbsp; 零号收容区 &nbsp; · &nbsp; Windows 实机</span><span class="rg-en" lang="en">05 &nbsp; / &nbsp; CONTAINMENT &nbsp; · &nbsp; Windows capture</span></div>
-    <div class="title"><div class="rg-unit">RIFTGUARD &nbsp;/&nbsp; <span class="rg-cn" lang="zh-Hans">灰烬突击</span><span class="rg-en" lang="en">ASHFALL</span></div>
+    <div id="rg-caption"><span class="rg-cn" lang="zh-Hans">03 &nbsp; / &nbsp; 暴雨港区 &nbsp; · &nbsp; Windows 实机</span><span class="rg-en" lang="en">03 &nbsp; / &nbsp; STORM HARBOR &nbsp; · &nbsp; Windows capture</span></div>
+    <div class="title"><div class="rg-unit">RIFTGUARD &nbsp;/&nbsp; <span class="rg-cn" lang="zh-Hans">暗潮</span><span class="rg-en" lang="en">UNDERTOW</span></div>
     <h1 id="cover-title" lang="zh-Hans">裂变协议<span class="rg-sector">核心守卫<span class="rg-version">V4</span></span></h1>
       <div id="loader"><div class="bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressbar"><div id="bar"></div></div><div id="progress-text" role="status" aria-live="polite" data-i18n>Starting...</div></div>
-      <div id="notice" hidden></div><div id="rg-keys"><span><kbd>P</kbd><span class="rg-cn" lang="zh-Hans">暂停</span><span class="rg-en" lang="en">Pause</span></span><span><kbd>Esc</kbd><span class="rg-cn" lang="zh-Hans">释放鼠标</span><span class="rg-en" lang="en">Unlock mouse</span></span><span><kbd>O</kbd><span class="rg-cn" lang="zh-Hans">画质</span><span class="rg-en" lang="en">Quality</span></span></div></div></div>
+      <div id="notice" hidden></div><div id="rg-keys"><span><kbd>P</kbd><span class="rg-cn" lang="zh-Hans">暂停</span><span class="rg-en" lang="en">Pause</span></span><span><kbd>Esc</kbd><span class="rg-cn" lang="zh-Hans">释放鼠标</span><span class="rg-en" lang="en">Unlock mouse</span></span><span><kbd>O</kbd><span class="rg-cn" lang="zh-Hans">画质</span><span class="rg-en" lang="en">Quality</span></span><span><kbd>K</kbd><span class="rg-cn" lang="zh-Hans">阴影</span><span class="rg-en" lang="en">Shadows</span></span></div></div></div>
   <ol id="steps" aria-label="Start-up steps"></ol>
   <div id="ended" class="card endcard" hidden><h1 id="ended-title" data-i18n>Thanks for playing</h1>
     <p class="sub" id="ended-sub" data-i18n>The game has ended.</p><p class="sub" id="ended-why" hidden></p>
@@ -433,10 +433,10 @@ for (const level of ['log', 'warn', 'error']) {
 <script src="wasm-profile.js"></script>
 <script src="wasm-harness.js"></script>
 <script src="wasm-gate.js"></script>
-<script src="wasm-compat.js"></script>
+<script src="wasm-compat.js?v=feae48d5"></script>
 <script src="wasm-prewarm.js"></script>
 <script src="wasm-play.js"></script>
-<script src="wasm-loader.js"></script>
+<script src="wasm-loader.js?v=feae48d5"></script>
 <script>
 // The page's default hooks: pointer lock for mouse look, taken on a click in the canvas (and within the cover's click in
 // ue-start=click). A game that installs its own Module.ueWebPage ({lock(), wanted}) keeps it.

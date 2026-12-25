@@ -1002,9 +1002,15 @@ async function fetchWhole(key, entry, url, load = loads.get(key)) {
   const scope = self.registration.scope;
   const bodies = [];
   for (const part of entry.parts) {
-    const response = await fetch(new URL(part.url, scope).href + '?v=' + part.sha1, stoppable({ cache: 'no-store' }));
+    const response = await fetch(new URL(part.url, scope).href + '?v=' + (part.wireHash || part.sha1), stoppable({ cache: 'no-store' }));
     if (!response.ok) return response;
-    bodies.push(response.body);
+    // GitHub Pages delivers numbered parts as binary data. Inflate the code
+    // before UE verifies the original size, code section and content digest.
+    if (part.wire && (response.status !== 200 || !response.body))
+      throw new Error('Incomplete transfer: '+part.url+' ('+response.status+')');
+    bodies.push(part.encoding === 'deflate'
+        ? response.body.pipeThrough(new DecompressionStream('deflate'))
+        : response.body);
   }
   const stream = new ReadableStream({
     async pull(controller) {

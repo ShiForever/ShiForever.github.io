@@ -775,7 +775,7 @@ window.ueCompat = (() => {
       // the tiers unknown, { unread: true }, which reads as forward-only for the pick, as before, except that a harness start
       // without ?tier= gets no worker cap, a harness ?tier=desktop keeps its ask (resolveChoice) and runningTier lets the switches
       // decide)
-      stageTiers = fetch('wasm-tiers.json', { cache: 'no-cache' })
+      stageTiers = fetch('wasm-tiers.json?v=feae48d5', { cache: 'no-cache' })
         .then(r => (r.ok ? r.json() : r.status === 404 || r.status === 410 ? {} : { unread: true })).catch(() => ({ unread: true }))
         .then((s) => (s && typeof s === 'object' && !Array.isArray(s) ? s : { unread: true }))
         .then((s) => { stageNow = s; return s; });
