@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>逐风 · 云阙城 | 施嘉文</title>
+  <meta name="description" content="用绳钩荡过云阙城，甩出去的那一刻回身开枪。《逐风》是施嘉文制作的第三人称单人动作射击游戏。在这里观看游戏实机、了解五区路线、下载 Windows 完整版。">
+  <meta name="theme-color" content="#07151e">
+  <meta property="og:title" content="逐风 · 云阙城">
+  <meta property="og:description" content="钩住飞檐，回身开火。五区突袭与湖心追猎，附 4K 实机录像和 Windows 完整版。">
+  <meta property="og:image" content="https://shiforever.github.io/games/zhufeng/img/share.jpg">
+  <meta property="og:url" content="https://shiforever.github.io/games/zhufeng/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://shiforever.github.io/games/zhufeng/">
+  <link rel="stylesheet" href="wind.css">
+  <script>
+    (function(){
+      let lang=new URLSearchParams(location.search).get("lang");
+      if(!['en','zh'].includes(lang)){ try{lang=localStorage.getItem('homepage_lang')}catch(e){} }
+      if(lang==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}
+    })()
+  </script>
+  <script src="wind.js" defer></script>
+</head>
+<body>
+  <header class="bar page">
+    <a href="/#zhufeng" class="home"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg><span lang="zh-CN">施嘉文</span><span lang="en">Jiawen Shi</span></a>
+    <nav>
+      <a href="#yunque"><span lang="zh-CN">序章</span><span lang="en">Story</span></a>
+      <a href="#film"><span lang="zh-CN">实机</span><span lang="en">Footage</span></a>
+      <a href="#flight"><span lang="zh-CN">身法</span><span lang="en">Flight</span></a>
+      <a href="#city"><span lang="zh-CN">五区</span><span lang="en">Districts</span></a>
+      <a href="#seals"><span lang="zh-CN">风印</span><span lang="en">Seals</span></a>
+      <a href="#controls"><span lang="zh-CN">操作</span><span lang="en">Controls</span></a>
+      <a href="#download"><span lang="zh-CN">下载</span><span lang="en">Download</span></a>
+    </nav>
+    <button id="lang" type="button"><span lang="zh-CN">EN</span><span lang="en">中文</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <img class="landscape" alt="" src="img/cover.webp" srcset="img/cover-m.webp 1440w, img/cover.webp 2880w" sizes="(max-width: 670px) 167vw, 100vw" width="2880" height="1620" fetchpriority="high">
+      <div class="page hero-in">
+        <h1><img src="img/title.webp" width="920" height="368" alt="逐风"><span><span lang="zh-CN">云阙城</span><span lang="en">YUNQUE CITY</span></span></h1>
+        <p class="lead"><span lang="zh-CN">钩住飞檐，回身开火。</span><span lang="en">Catch an eave. Swing around. Take the shot.</span></p>
+        <div class="actions">
+          <a class="btn solid" href="#film" data-play><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4l13 8-13 8Z" fill="currentColor" stroke-width="1.4"/></svg><span lang="zh-CN">看实机</span><span lang="en">Watch footage</span> <small>1:36</small></a>
+          <a class="btn ghost" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span lang="zh-CN">下载 Windows 版</span><span lang="en">Get Windows build</span></a>
+        </div>
+        <p class="sub"><span lang="zh-CN">单人 · 第三人称动作射击 · 键鼠操作</span><span lang="en">Solo · Third-person shooter · Mouse and keyboard · Chinese UI</span></p>
+      </div>
+    </section>
+    <section class="page letter" id="yunque">
+      <div class="letter-inside">
+        <div class="eyebrow"><span lang="zh-CN">渡口老周的来信</span><span lang="en">From the ferry landing</span></div>
+        <h2><span lang="zh-CN">「岚，最后一船过峡了。<wbr>城里的人都平安。」</span><span lang="en">“Lan, the last boat is through the gorge. Everyone made it out.”</span></h2>
+        <p><span lang="zh-CN">最后一班渡船已经走远，河两岸的灯还亮着。五条风缆越过重重屋脊，牵着半空中那座庞然大物。占领云阙城的敌军把风缆改成了供能线。只要「天阙」还在湖上，渡船就回不了家。</span><span lang="en">The night market stands empty. Every lantern along the river is still lit. Five great cables stretch over the rooftops to Tianque, suspended above the lake. The occupying army has turned those cables into power lines. Until Tianque falls, the ferries cannot come home.</span></p>
+        <p><span lang="zh-CN">《逐风》是一款以中国山水为背景的第三人称动作射击游戏。你将以逐风使的身份，带着长风步枪和绳钩重返云阙城。断开五条风缆，等天阙落进湖中，再击穿它的反应炉。</span><span lang="en">ZhuFeng is a third-person action shooter set in a Chinese fantasy city. Take up the Changfeng rifle and return to Yunque as a wind courier. Sever all five lines. When the fortress falls into the lake, destroy its reactor and open a way home.</span></p>
+      </div>
+    </section>
+    <section class="page film" id="film">
+      <div class="heading">
+        <h2><span lang="zh-CN">云阙城实机影像</span><span lang="en">Yunque in motion</span></h2>
+        <a class="link" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-4K60.mp4"><span lang="zh-CN">下载 4K 原片</span><span lang="en">Download in 4K</span> <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      </div>
+      <div class="player">
+        <video id="reel" width="1920" height="1080" controls playsinline preload="none" poster="img/poster.webp" aria-label="逐风 · ZhuFeng">
+          <source src="play14.mp4" type="video/mp4">
+          <track label="中文 · 音效与画面" kind="captions" srclang="zh" src="zh.vtt">
+          <track label="English · Sound and action" kind="captions" srclang="en" src="en.vtt">
+        </video>
+        <button type="button" data-play class="big-play" aria-label="播放实机 Play footage"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4l13 8-13 8Z" fill="currentColor" stroke-width="1.4"/></svg></button>
+      </div>
+      <div class="chapters">
+        <button type="button" data-seek="0"><time>0:00</time><span lang="zh-CN">月夜入城</span><span lang="en">Moonlight</span></button>
+        <button type="button" data-seek="22.5"><time>0:22</time><span lang="zh-CN">钟楼断柱</span><span lang="en">The tower</span></button>
+        <button type="button" data-seek="30.6"><time>0:30</time><span lang="zh-CN">挂索凌空</span><span lang="en">Grapple</span></button>
+        <button type="button" data-seek="57.3333"><time>0:57</time><span lang="zh-CN">追猎衔烛</span><span lang="en">The hunt</span></button>
+        <button type="button" data-seek="72.2333"><time>1:12</time><span lang="zh-CN">锁风阵</span><span lang="en">Windlock</span></button>
+      </div>
+      <p class="note"><span lang="zh-CN">开场为游戏内运镜。战斗选自同一局自动输入实测，原速剪辑。在线播放 1080p60，可下载逐帧录制的 4K60 版本。</span><span lang="en">The opening uses an in-game camera. Combat is edited at normal speed from a single automated playthrough. Stream in 1080p60 or download the frame-by-frame 4K60 capture.</span></p>
+    </section>
+
+    <article class="page story" id="flight">
+      <div class="story-in">
+        <div class="eyebrow"><span lang="zh-CN">御风 · 身法</span><span lang="en">On the line</span></div>
+        <h2><span lang="zh-CN">从屋檐下飞出去</span><span lang="en">A street above the street</span></h2>
+        <p><span lang="zh-CN">从长街纵身一跃，把钩子送上檐角。脚下的石板路越来越近，风声也越来越响。刚摆过最低处就松手，能一口气越过整排屋脊。要是还想再开一枪，就握紧绳索。等身子在高处缓下来，你会荡回刚才的窗口。</span><span lang="en">Leap from street level and hook the corner of a roof. The wind rushes past as the paving stones draw near. Let go just past the bottom of the swing to clear a row of rooftops. Hold on instead and you’ll slow at the crest, then sweep past the same window for another shot.</span></p>
+        <p><span lang="zh-CN">也可以再等一等。你刚刚掠过的那扇窗，等绳子回摆，还会再经过一次。回身，开枪。若追兵封了去路，就蹬墙转向，趁下落展翼，贴着河面滑进桥洞。</span><span lang="en">Keep your grip and you’ll swing back past the same window for a second shot. When the alley fills with pursuers, kick off the wall, open your wings on the descent and skim the river under the bridge.</span></p>
+      </div>
+      <figure>
+        <img src="img/pilot.webp" alt="岚掠过云阙城的屋脊 · Lan crossing the rooftops" loading="lazy" width="1920" height="1080">
+        <figcaption><span lang="zh-CN">逐风使 · 岚　／　月夜实机</span><span lang="en">Lan, wind courier　/　Moonlit flight</span></figcaption>
+      </figure>
+    </article>
+    <article class="page collapse">
+      <div class="story-in">
+        <div class="eyebrow"><span lang="zh-CN">机关 · 破坏</span><span lang="en">Structural damage</span></div>
+        <h2><span lang="zh-CN">钟楼的第三根柱子</span><span lang="en">The third pillar</span></h2>
+        <p><span lang="zh-CN">钟楼前的广场上，浑天仪正向天阙输送能量。隔着广场打坏机关，回程还能借钟楼荡上高处。要是追兵太多，就先打断靠近浑天仪的两根相邻塔柱。</span><span lang="en">An armillary sphere in the square feeds power to Tianque. Shoot the device from afar to keep the tower as a high anchor for the return trip. If the garrison is closing in, take out the two adjacent pillars facing the sphere.</span></p>
+        <p><span lang="zh-CN">等守军赶到广场，再打断第三根。钟楼朝浑天仪轰然倒去，追兵也在落点之内。等你在湖心追上机械龙，城区一侧的高架挂点就会换成一条贴水的斜坡。</span><span lang="en">Wait for the patrol to reach the square before taking out the third pillar. A well-aimed collapse can crush the sphere and your pursuers together. That decision follows you to the dragon hunt. Where a high anchor would have stood along the shore, a ramp now offers a low route over the water.</span></p>
+      </div>
+      <figure>
+        <img src="img/impact.webp" alt="繁华城区的钟楼倾倒 · The falling bell tower" width="1920" height="1080" loading="lazy">
+        <figcaption><span lang="zh-CN">繁华城区 · 断柱倒塔</span><span lang="en">Bell district　/　Collapse</span></figcaption>
+      </figure>
+    </article>
+
+    <section class="atlas" id="city">
+      <div class="page">
+        <div class="heading"><h2><span lang="zh-CN">云阙五境</span><span lang="en">Five districts of Yunque</span></h2><p><span lang="zh-CN">任选一处启程</span><span lang="en">Start anywhere</span></p></div>
+        <p class="intro"><span lang="zh-CN">从城楼上望去，山门浮在云端，金叶林间一道白瀑直落入湖。顺着水路穿过桥洞，便能望见古庭里探出墙头的花枝。清早的青瓦、斜阳里的金叶、月下的一河灯影，随你选择入城的时辰。</span><span lang="en">From the bell tower you can see a gate above the clouds and a white ribbon of water threading through the goldleaf trees. Follow the river under the bridge to find blossoms spilling over the garden walls. Choose your hour. Gray tiles catch the morning sun, gold leaves glow at dusk and lanterns ripple on the river by moonlight.</span></p>
+        <div class="locations">
+          <div class="place-list" role="group" aria-label="五区路线 Districts">
+            <button type="button" data-loc="city" aria-controls="city-view" aria-pressed="true"><span lang="zh-CN">繁华城区</span><span lang="en">Bell district</span></button>
+            <button type="button" data-loc="falls" aria-controls="falls-view" aria-pressed="false"><span lang="zh-CN">金叶瀑谷</span><span lang="en">Goldleaf Falls</span></button>
+            <button type="button" data-loc="gate" aria-controls="gate-view" aria-pressed="false"><span lang="zh-CN">云海山门</span><span lang="en">Cloud Gate</span></button>
+            <button type="button" data-loc="harbor" aria-controls="harbor-view" aria-pressed="false"><span lang="zh-CN">乘风天港</span><span lang="en">Skyport</span></button>
+            <button type="button" data-loc="garden" aria-controls="garden-view" aria-pressed="false"><span lang="zh-CN">垂花古庭</span><span lang="en">Hanging Gardens</span></button>
+          </div>
+          <div class="views" aria-live="polite">
+            <figure id="city-view"><div class="wipe"><img src="img/city-day.webp" alt="繁华城区 · Bell district" loading="lazy" width="1920" height="1080"><div class="split" hidden><img data-dark="img/city.webp" alt="" width="1920" height="1080"><i aria-hidden="true"><svg viewBox="0 0 28 20" width="26" height="19"><path fill="none" stroke="currentColor" stroke-width="2" d="M10 4 4 10l6 6M18 4l6 6-6 6"/></svg></i><input id="compare" type="range" min="0" max="100" value="51" aria-label="昼夜对照 / Day and night"></div></div><div class="weather" role="group" aria-label="同机位时辰 Time of day"><button type="button" aria-pressed="true" data-sky="city-day"><span lang="zh-CN">晴昼</span><span lang="en">Day</span></button><button type="button" aria-pressed="false" data-sky="city-gold"><span lang="zh-CN">金晖</span><span lang="en">Dusk</span></button><button type="button" aria-pressed="false" data-sky="city"><span lang="zh-CN">月夜</span><span lang="en">Night</span></button><button type="button" aria-pressed="false" data-sky="split"><span lang="zh-CN">昼夜对照</span><span lang="en">Compare</span></button></div><figcaption><h3><span lang="zh-CN">繁华城区</span><span lang="en">Bell district</span></h3><p><span lang="zh-CN">晴昼，青瓦下是一条通往钟楼的长街。到了月夜，万家灯火照进水里，隔着几重飞檐也能望见塔影。要保住这条空中捷径，就得让钟楼留下来。</span><span lang="en">By day, a long street runs under blue tiles to the bell tower. At night, lights spill into the river and the tower rises above the roofs. Keep it standing to preserve a shortcut across the skyline.</span></p></figcaption></figure>
+            <figure id="falls-view" hidden><img src="img/falls.webp" alt="金叶瀑谷 · Goldleaf Falls" loading="lazy" width="1920" height="1080"><figcaption><h3><span lang="zh-CN">金叶瀑谷</span><span lang="en">Goldleaf Falls</span></h3><p><span lang="zh-CN">悬桥横过瀑前，桥侧两处挂锁牵住整座桥身。贴水滑进谷底，把绳钩送上崖壁。再一次荡出水雾时，两把锁便在枪口前。</span><span lang="en">Two locks hold the bridge across the falls. Skim up the gorge and cast your line into the cliff. On the swing out of the mist, both locks come into view.</span></p></figcaption></figure>
+            <figure id="gate-view" hidden><img src="img/gate.webp" alt="云海山门 · Cloud Gate" loading="lazy" width="1920" height="1080"><figcaption><h3><span lang="zh-CN">云海山门</span><span lang="en">Cloud Gate</span></h3><p><span lang="zh-CN">群峰之间，山门长檐伸向云海。四处锁扣藏在殿柱两侧。去时打掉两枚，借绳索回摆，剩下的两枚就有了新的射角。</span><span lang="en">The gate’s eaves reach out over a sea of clouds. Four clasps guard the hall. Strike two on the way out and use the return swing to line up the others.</span></p></figcaption></figure>
+            <figure id="harbor-view" hidden><img src="img/harbor.webp" alt="乘风天港 · Skyport" loading="lazy" width="1920" height="1080"><figcaption><h3><span lang="zh-CN">乘风天港</span><span lang="en">Skyport</span></h3><p><span lang="zh-CN">金翎号的船影掠过港口。钩住飞舟，借着船速绕到舷侧。你可以逐一击毁四台推进器，也可以贴着船身，直接向供能装置开火。</span><span lang="en">Catch the airship Jinling as it passes overhead. Use its momentum to swing alongside. Destroy all four thrusters, or fire straight at the relay on the hull.</span></p></figcaption></figure>
+            <figure id="garden-view" hidden><img src="img/garden.webp" alt="垂花古庭 · Hanging Gardens" loading="lazy" width="1920" height="1080"><figcaption><h3><span lang="zh-CN">垂花古庭</span><span lang="en">Hanging Gardens</span></h3><p><span lang="zh-CN">过了花墙，风缆却在树影间断了踪迹。攀上层层枝台，越过最后一重花冠，才能看清藏在树顶的机关。</span><span lang="en">Beyond the garden walls the cable disappears among the branches. Climb from bough to bough until you clear the last veil of blossom and find the relay in the crown.</span></p></figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="page seals" id="seals">
+      <div class="eyebrow"><span lang="zh-CN">逐风使 · 长风步枪</span><span lang="en">The Changfeng rifle</span></div>
+      <h2><span lang="zh-CN">十枚风印</span><span lang="en">One rifle, ten wind seals</span></h2>
+      <p class="intro"><span lang="zh-CN">每切断一条风缆，散开的风就会在你身边结成三枚风印。从中留下一枚，风印的力量就伴你同行。等到湖心，手中已有五枚。</span><span lang="en">After each relay falls, wind gathers into three seals. Pick one to carry on. There are ten in all, and the five you collect work together when you reach the lake.</span></p>
+      <div class="seal-index">
+        <div class="seal-row" role="group" aria-label="风印图鉴 · Wind seals">
+          <button type="button" class="rune" data-seal="0" aria-controls="detail0" aria-pressed="true"><i aria-hidden="true" class="crest c0"></i><span class="visually-hidden"><span lang="zh-CN">雷霆之索</span><span lang="en">Storm Line</span></span></button>
+          <button type="button" class="rune" data-seal="1" aria-controls="detail1" aria-pressed="false"><i aria-hidden="true" class="crest c1"></i><span class="visually-hidden"><span lang="zh-CN">轻羽滑翔</span><span lang="en">Featherlight</span></span></button>
+          <button type="button" class="rune" data-seal="2" aria-controls="detail2" aria-pressed="false"><i aria-hidden="true" class="crest c2"></i><span class="visually-hidden"><span lang="zh-CN">超速射击</span><span lang="en">Rapid Fire</span></span></button>
+          <button type="button" class="rune" data-seal="3" aria-controls="detail3" aria-pressed="false"><i aria-hidden="true" class="crest c3"></i><span class="visually-hidden"><span lang="zh-CN">弹射专家</span><span lang="en">Catapult</span></span></button>
+          <button type="button" class="rune" data-seal="4" aria-controls="detail4" aria-pressed="false"><i aria-hidden="true" class="crest c4"></i><span class="visually-hidden"><span lang="zh-CN">爆裂弹头</span><span lang="en">Blast Rounds</span></span></button>
+          <button type="button" class="rune" data-seal="5" aria-controls="detail5" aria-pressed="false"><i aria-hidden="true" class="crest c5"></i><span class="visually-hidden"><span lang="zh-CN">追踪浮炮</span><span lang="en">Wing Guns</span></span></button>
+          <button type="button" class="rune" data-seal="6" aria-controls="detail6" aria-pressed="false"><i aria-hidden="true" class="crest c6"></i><span class="visually-hidden"><span lang="zh-CN">幻影分身</span><span lang="en">Afterimage</span></span></button>
+          <button type="button" class="rune" data-seal="7" aria-controls="detail7" aria-pressed="false"><i aria-hidden="true" class="crest c7"></i><span class="visually-hidden"><span lang="zh-CN">引力坍缩</span><span lang="en">Gravity Well</span></span></button>
+          <button type="button" class="rune" data-seal="8" aria-controls="detail8" aria-pressed="false"><i aria-hidden="true" class="crest c8"></i><span class="visually-hidden"><span lang="zh-CN">空中猎手</span><span lang="en">Aerial Hunter</span></span></button>
+          <button type="button" class="rune" data-seal="9" aria-controls="detail9" aria-pressed="false"><i aria-hidden="true" class="crest c9"></i><span class="visually-hidden"><span lang="zh-CN">风暴降临</span><span lang="en">Stormfront</span></span></button>
+        </div>
+        <div class="seal-readout" aria-live="polite">
+          <div class="seal-info" id="detail0"><h3><span lang="zh-CN">雷霆之索</span><span lang="en">Storm Line</span></h3><p><span lang="zh-CN">绳索擦过敌人，雷光会在附近的守军间跳跃，最多连锁四名敌人。</span><span lang="en">Clip a guard with your line and lightning leaps through up to four enemies.</span></p></div>
+          <div class="seal-info" id="detail1" hidden><h3><span lang="zh-CN">轻羽滑翔</span><span lang="en">Featherlight</span></h3><p><span lang="zh-CN">风翼展开后下沉更慢。多留在空中的这一小段时间，刚好够你飞过下一道屋脊。</span><span lang="en">Sink more slowly under your wings. A few more moments aloft can carry you past the next roof.</span></p></div>
+          <div class="seal-info" id="detail2" hidden><h3><span lang="zh-CN">超速射击</span><span lang="en">Rapid Fire</span></h3><p><span lang="zh-CN">长风步枪的射速随身法加快，最高提升 48%。在摆荡的最低处扣动扳机。</span><span lang="en">The faster you move, the faster the Changfeng fires, up to 48% faster. Squeeze the trigger at the bottom of a swing.</span></p></div>
+          <div class="seal-info" id="detail3" hidden><h3><span lang="zh-CN">弹射专家</span><span lang="en">Catapult</span></h3><p><span lang="zh-CN">在摆荡最低处或上升途中松手，离索时速度更快，也能飞得更高。</span><span lang="en">Release at the bottom of your arc or on the upswing for extra height and speed.</span></p></div>
+          <div class="seal-info" id="detail4" hidden><h3><span lang="zh-CN">爆裂弹头</span><span lang="en">Blast Rounds</span></h3><p><span lang="zh-CN">子弹在命中处炸开。追兵挤在桥面上时，瞄准人群正中。</span><span lang="en">Bullets burst on impact. Aim for the middle of a patrol as it crowds onto a bridge.</span></p></div>
+          <div class="seal-info" id="detail5" hidden><h3><span lang="zh-CN">追踪浮炮</span><span lang="en">Wing Guns</span></h3><p><span lang="zh-CN">两架浮炮跟在身边，交替向近处的敌人开火。你可以专心瞄准远处的机关。</span><span lang="en">A pair of floating guns take turns firing on nearby enemies while you line up a shot on a distant relay.</span></p></div>
+          <div class="seal-info" id="detail6" hidden><h3><span lang="zh-CN">幻影分身</span><span lang="en">Afterimage</span></h3><p><span lang="zh-CN">冲刺时，原地会留下一个短暂的残影。你一开枪，残影也会开火。</span><span lang="en">Dash to leave a brief echo behind. Each time you fire, it fires with you.</span></p></div>
+          <div class="seal-info" id="detail7" hidden><h3><span lang="zh-CN">引力坍缩</span><span lang="en">Gravity Well</span></h3><p><span lang="zh-CN">建筑倒塌、龙甲脱落，都会把附近的敌人拉向落点。</span><span lang="en">A collapsing building or a falling piece of dragon armor pulls enemies toward the impact.</span></p></div>
+          <div class="seal-info" id="detail8" hidden><h3><span lang="zh-CN">空中猎手</span><span lang="en">Aerial Hunter</span></h3><p><span lang="zh-CN">在空中击杀敌人或击破龙甲，立即恢复一格冲刺。</span><span lang="en">Score a midair kill or break a plate of dragon armor in flight to regain one dash.</span></p></div>
+          <div class="seal-info" id="detail9" hidden><h3><span lang="zh-CN">风暴降临</span><span lang="en">Stormfront</span></h3><p><span lang="zh-CN">高速掠过时，身后的风会卷成旋涡，持续伤害踏进风痕的敌人。</span><span lang="en">Fast movement leaves a spinning wake that keeps damaging enemies caught in your path.</span></p></div>
+        </div>
+      </div>
+      <div class="loadout">
+        <div>
+          <h3><span lang="zh-CN">离索的瞬间</span><span lang="en">On release</span></h3>
+          <p><span lang="zh-CN">「弹射专家」让你在上摆时松手飞得更高。若又拿到了「超速射击」，就趁最快的那一段扣紧扳机。速度越快，枪声越密。</span><span lang="en">With Catapult, releasing on the upswing sends you higher. Add Rapid Fire and squeeze the trigger while you’re still moving fast. The faster you fly, the faster the rifle cycles.</span></p>
+        </div>
+        <div>
+          <h3><span lang="zh-CN">与残影交叉开火</span><span lang="en">Crossfire</span></h3>
+          <p><span lang="zh-CN">「幻影分身」会在冲刺的起点留下一个和你同步开枪的身影。装备「空中猎手」，在空中击倒敌人又能补回一次冲刺。</span><span lang="en">Afterimage leaves a double firing from the place you dashed away from. Aerial Hunter restores a dash for each midair kill, so you can set up another angle before you land.</span></p>
+        </div>
+      </div>
+      <p class="tactic"><span lang="zh-CN">长风的弹匣里有三十发子弹。最后一发刚出膛，发动「马蜂针」，弹匣瞬间回满。接下来的六秒，子弹威力增加四成，枪膛怎么也打不空。要是敌人的齐射比你先到，「护风」能吸收 50 点伤害。即使护盾提前破裂，疗伤仍会持续。</span><span lang="en">The Changfeng carries thirty rounds. Activate Wasp Sting after the last shot to refill the magazine and fire for six seconds with unlimited rounds and 40% more damage. If an enemy volley arrives first, Wind Guard absorbs up to 50 damage and keeps healing you even if the shield breaks.</span></p>
+    </section>
+    <section class="page dragon">
+      <div class="story-in">
+        <h2><span lang="zh-CN">湖心追猎 · 衔烛</span><span lang="en">Xianzhu, dragon of the lake</span></h2>
+        <p><span lang="zh-CN">湖心的反应炉一破，衔烛就会冲出来。躲过一轮重炮，还有拖着光尾的追踪弹和从两侧包抄的援兵。先打掉两门侧炮，再趁它掠过头顶，把绳钩挂上龙身。与它并肩飞过楼顶，翼根就在眼前。</span><span lang="en">Break the reactor and the mechanical dragon Xianzhu takes flight. Watch for homing shots between heavy salvos. Reinforcements close in from both sides. Knock out both cannons and catch the dragon as it passes overhead. Keep pace on the line for a clear shot at the wing roots.</span></p>
+        <p><span lang="zh-CN">双翼折断，衔烛从云间坠下。湖心石台升起，锁风阵封住风脉，绳索和风翼都失去了作用。龙首压低，接连两次向你撞来。等它重新昂起头，口中蓄起的那束光，就要扫过前方的石台。</span><span lang="en">With both wings broken, Xianzhu plummets from the clouds. A stone arena rises from the lake and the wind dies. No line. No wings. The dragon lowers its head to charge, once, then again. Watch the light gathering between its jaws. A beam is about to sweep across the ground in front of it.</span></p>
+      </div>
+      <figure><img src="img/beam.webp" alt="" width="1920" height="1080" loading="lazy"><figcaption><span lang="zh-CN">湖心 · 锁风阵，已隐藏界面</span><span lang="en">The Windlock Arena · HUD hidden</span></figcaption></figure>
+    </section>
+    <section class="page controls" id="controls">
+      <h2><span lang="zh-CN">第一次进城</span><span lang="en">Your first flight</span></h2>
+      <p class="intro"><span lang="zh-CN">按 V 打开角色页，再按 Q 或 E，就能在岚和雷电将军之间切换。两人共用长风步枪和同一套技能。进城以后，Q 开护盾，E 开马蜂针。</span><span lang="en">Press V to see the characters and Q or E to switch between Lan and Raiden Shogun. They share a rifle and moveset. Once you enter the city, Q activates your shield and E gives you a six-second burst of unlimited ammo.</span></p>
+      <p class="intro"><span lang="zh-CN">标题页按 F 习飞。先别急着松右键，让绳子带你来回摆两次，感受绳索带你上升的那一刻。想安静看风景，在标题页按 P 切换到练习模式，再按回车。</span><span lang="en">Press F at the title to practise. Hold the right mouse button for a couple of swings and feel when the rope starts to lift you. To explore without taking damage, press P at the title, then Enter.</span></p>
+      <details>
+        <summary><span lang="zh-CN">查看默认键位</span><span lang="en">Default controls</span></summary>
+        <dl><div><dt><kbd>WASD</kbd></dt><dd><span lang="zh-CN">移动，按住 Shift 疾跑</span><span lang="en">Move. Hold Shift to sprint</span></dd></div><div><dt><kbd><span lang="zh-CN">空格</span><span lang="en">Space</span></kbd></dt><dd><span lang="zh-CN">轻按跳跃，下落时按住展翼。斜向贴墙按住跑墙，松开蹬离</span><span lang="en">Jump. Hold to glide when falling or to run along a wall at an angle. Release to kick away</span></dd></div><div><dt><kbd>Shift</kbd></dt><dd><span lang="zh-CN">配合空格纵跃，空中按下冲刺</span><span lang="en">Jump with Space for a high launch. Dash in the air</span></dd></div><div><dt><kbd>C</kbd></dt><dd><span lang="zh-CN">下蹲。疾跑中滑铲，挂索时收绳</span><span lang="en">Crouch, slide from a sprint or reel in on the rope</span></dd></div><div><dt><kbd><span lang="zh-CN">鼠标右键</span><span lang="en">Right click</span></kbd></dt><dd><span lang="zh-CN">按住挂索，松开甩出</span><span lang="en">Hold to grapple. Release to launch</span></dd></div><div><dt><kbd><span lang="zh-CN">鼠标左键</span><span lang="en">Left click</span></kbd></dt><dd><span lang="zh-CN">点射或按住连射</span><span lang="en">Tap or hold to fire</span></dd></div><div><dt><kbd><span lang="zh-CN">左 Alt</span><span lang="en">Left Alt</span></kbd></dt><dd><span lang="zh-CN">按住精瞄，X 换肩，R 换弹</span><span lang="en">Aim. X switches shoulders and R reloads</span></dd></div><div><dt><kbd>Q</kbd></dt><dd><span lang="zh-CN">护风。吸收 50 点伤害，持续回血 6 秒</span><span lang="en">Block 50 damage and heal over six seconds</span></dd></div><div><dt><kbd>E</kbd></dt><dd><span lang="zh-CN">马蜂针。6 秒免装填，步枪伤害提高 40%</span><span lang="en">Six seconds of unlimited rounds and 40% more damage</span></dd></div><div><dt><kbd>F</kbd></dt><dd><span lang="zh-CN">双重牵引。6 秒内连接两点，至少一端为敌人或弱点</span><span lang="en">Link two points within six seconds. One must be an enemy or a weak spot</span></dd></div><div><dt><kbd>Tab</kbd></dt><dd><span lang="zh-CN">暂停查看地图、目标和操作</span><span lang="en">Pause for the map, objectives and controls</span></dd></div><div><dt><kbd>Esc</kbd></dt><dd><span lang="zh-CN">暂停后按 F2 进入详细设置</span><span lang="en">Pause, then press F2 for detailed settings</span></dd></div></dl>
+      </details>
+      <details>
+        <summary><span lang="zh-CN">这段实机是怎么录的？</span><span lang="en">About this recording</span></summary>
+        <p><span lang="zh-CN">画面来自《逐风》Play14 的实际地图。运镜时关闭战斗界面，进战斗后由测试程序输入移动、瞄准和射击指令，按游戏里的伤害、弹药和冷却规则跑完全程。音轨由游戏音效和本作配乐重新混合。</span><span lang="en">The opening was filmed inside Play14 with the HUD hidden. A test driver then moved, aimed and fired under the regular rules for damage, ammunition and cooldowns. The soundtrack mixes game effects and music made for ZhuFeng.</span></p>
+        <p><span lang="zh-CN">原片逐帧录制，分辨率为 3840 × 2160。每秒 60 帧是成片的播放速度，实际帧率随电脑配置和场景变化。</span><span lang="en">The 3840 × 2160 master was captured frame by frame. It plays at 60 fps. In-game frame rates vary with hardware and the scene.</span></p>
+      </details>
+    </section>
+    <section class="download" id="download">
+      <img class="landscape" src="img/night.webp" alt="" width="1920" height="1080" loading="lazy">
+      <div class="page">
+        <h2><span lang="zh-CN">逐风 · 云阙城</span><span lang="en">ZhuFeng · Yunque City</span></h2>
+        <p><span lang="zh-CN">Windows 64 位 · 中文 · 键鼠 · 单人战役 · 双角色</span><span lang="en">Windows 64-bit · Chinese UI · Mouse and keyboard · Solo campaign · Two characters</span></p>
+        <a class="btn solid" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span lang="zh-CN">下载完整版</span><span lang="en">Download full game</span><small>ZIP · 836 MB</small></a>
+        <p><span lang="zh-CN">解压整个文件夹，打开 <code>Windows/ZhuFeng.exe</code>。</span><span lang="en">Extract the whole archive, then run <code>Windows/ZhuFeng.exe</code>.</span></p>
+        <a class="link" href="https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play14"><span lang="zh-CN">Play14 更新说明与文件校验</span><span lang="en">Play14 notes and checksums</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M7 6h11v11"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="page">
+    <a href="/#zhufeng"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg><span lang="zh-CN">返回施嘉文的主页</span><span lang="en">Jiawen Shi’s homepage</span></a>
+    <div class="credits"><p><span lang="zh-CN">施嘉文制作 · Codex 协助开发 · 岚的基础模型由 Tripo 生成</span><span lang="en">By Jiawen Shi · Built with Codex · Lan’s base model made with Tripo</span></p>
+    <p><span lang="zh-CN">雷电将军为按《原神》参考图重制的非官方同人外观。</span><span lang="en">Raiden Shogun is an unofficial fan appearance modeled from Genshin Impact references.</span></p></div>
+  </footer>
+</body>
+</html>

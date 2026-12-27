@@ -389,6 +389,95 @@
       color: var(--background);
     }
 
+    #zhufeng {
+      --zf-gold: #f1d6a2;
+      margin-block: 20px 44px;
+      color: #c5d0d8;
+      line-height: 1.85;
+    }
+    #zhufeng a:hover { text-decoration: none; }
+    #zhufeng .zf-still {
+      isolation: isolate;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      align-items: flex-start;
+      aspect-ratio: 2.28 / 1;
+      min-height: 215px;
+      padding: 5% 6%;
+      overflow: hidden;
+      color: #fff6df;
+      border-radius: 8px;
+      background: #102334;
+    }
+    #zhufeng .zf-moon {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 51%;
+      z-index: -2;
+    }
+    #zhufeng .zf-still::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, #021629cf, #04132433 48%, transparent 66%), linear-gradient(0deg, #04162877, transparent 32%);
+      z-index: -1;
+    }
+    #zhufeng .zf-wordmark {
+      width: clamp(128px, 33%, 268px);
+      text-align: center;
+      font-family: "Songti SC", "SimSun", Georgia, serif;
+      font-weight: bold;
+      font-size: clamp(13px, 1.4vw, 17px);
+      text-shadow: 1px 2px 5px #001021;
+    }
+    #zhufeng .zf-wordmark img { width: 100%; height:auto; display: block; margin: 0 auto; }
+    #zhufeng .zf-wordmark .lang-zh { letter-spacing: .55em; margin-right: -.55em; }
+    #zhufeng .zf-wordmark .lang-en { letter-spacing: .08em; }
+    #zhufeng .zf-watch {
+      position: absolute;
+      right: 4%;
+      bottom: 8%;
+      padding: 7px 14px;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      background: #041925bf;
+      border: 1px solid #f1d6a2bb;
+      border-radius: 30px;
+      line-height: 1.4;
+    }
+    #zhufeng .zf-still:hover .zf-watch { background: var(--zf-gold); color: #102334; }
+    #zhufeng .entry-header { align-items: center; margin: 20px 0 6px; flex-wrap: wrap; gap: 3px 14px; }
+    #zhufeng .entry-title { font-size: 21px; color: #fff4d9; }
+    #zhufeng .entry-date { font-size: 13px; color: #a6b8c9; }
+    #zhufeng .entry-title a {color:inherit;text-decoration:none}
+    #zhufeng .entry-title a:hover {color:var(--zf-gold);text-decoration:underline;text-underline-offset:5px}
+    #zhufeng p { margin: 10px 0; }
+    #zhufeng .zf-letter { color: var(--zf-gold); font: 600 18px/1.6 Georgia,"Songti SC","SimSun",serif; margin-top: 18px; }
+    #zhufeng .zf-scenes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap: 14px 18px; margin: 20px 0 2px; }
+    #zhufeng figure { margin: 0; min-width: 0; }
+    #zhufeng .zf-scenes img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:5px; }
+    #zhufeng figcaption { color:#b6c3d0; font-size:14px; line-height:1.75; }
+    #zhufeng strong { display:block; font-size:16px; color:var(--zf-gold); margin:10px 0 2px; }
+    #zhufeng .zf-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+    #zhufeng .play-btn { margin:0; color:var(--zf-gold); border-color:#e4c48a87; background:none; }
+    #zhufeng .play-btn:first-child, #zhufeng .play-btn:hover { color:#102334; background:var(--zf-gold); }
+    #zhufeng .play-btn:first-child:hover { background:#fff5e1; }
+    @media (max-width:580px) {
+      #zhufeng .zf-still { aspect-ratio: 16 / 9; min-height: 170px; }
+      #zhufeng .zf-wordmark { width: 40%; }
+      #zhufeng .zf-watch { font-size:12px; padding:5px 11px; right:12px; bottom:12px; }
+      #zhufeng .zf-scenes { grid-template-columns:1fr; }
+      #zhufeng .zf-letter { font-size:17px; }
+      #zhufeng .play-btn { font-size:13px; padding:7px 11px; }
+    }
+
     footer {
       margin-top: 70px;
       padding-top: 20px;
@@ -1145,6 +1234,31 @@
         <span class="lang-zh">AI 趣作</span>
         <span class="lang-en">Playground</span>
       </h1>
+
+      <article class="entry" id="zhufeng">
+        <a class="zf-still" href="./games/zhufeng/#film">
+          <img class="zf-moon" src="./games/zhufeng/img/front.webp" width="1360" height="766" alt="" loading="lazy" decoding="async">
+          <span class="zf-wordmark"><img src="./games/zhufeng/img/title.webp" alt="逐风 · ZhuFeng" loading="lazy"><span class="lang-zh">云阙城</span><span class="lang-en">Yunque City</span></span>
+          <span class="zf-watch"><svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M5 2 18 10 5 18Z"/></svg><span class="lang-zh">观看实机</span><span class="lang-en">Watch gameplay</span></span>
+        </a>
+        <div class="entry-header">
+          <span class="entry-title"><a href="./games/zhufeng/"><span class="lang-zh">逐风 · 云阙城</span><span class="lang-en">ZhuFeng · Yunque City</span></a></span>
+          <span class="entry-date"><span class="lang-zh">Windows　/　单人第三人称动作射击</span><span class="lang-en">Windows　/　Single-player action shooter</span></span>
+        </div>
+        <p class="zf-letter"><span class="lang-zh">「岚，最后一船过峡了。城里的人都平安。」</span><span class="lang-en">“Lan, the last boat is through the gorge. Everyone made it out.”</span></p>
+        <p><span class="lang-zh">渡口的灯还亮着。沿河望去，五条风缆从城中升起，汇入悬在湖上的天阙。曾经牵引飞舟往来山间的风，如今正为占领这座城的机关供能。</span><span class="lang-en">The lamps are still burning at the ferry. Five cables rise above the rooftops and meet at Tianque, suspended over the lake. The wind that once carried ships through the mountains now powers the machines occupying the city.</span></p>
+        <p><span class="lang-zh">《逐风》是一款国风幻想第三人称动作射击游戏。你将作为逐风使，带着一把长风步枪和一副绳钩回到云阙城。穿过灯市，逆着瀑布攀上悬桥，或是直接把绳钩挂上天港的飞舟金翎号。断开五处供能，逼天阙坠入湖心，让渡船再有一条回家的路。</span><span class="lang-en">Return to Yunque City with the Changfeng rifle and a grappling hook in this third-person action game set in a Chinese fantasy world. Swing through the lantern district, climb the falls to the suspension bridge or hook your line to the airship Jinling. Sever the five connections to bring Tianque down and open the way home for the ferries.</span></p>
+        <p><span class="lang-zh">钟楼前的广场上，浑天仪缓缓转着。你可以隔街打碎它，留下钟楼当挂点。也可以先拆掉靠近浑天仪的两根相邻塔柱，等守军追进广场，再打断第三根。</span><span class="lang-en">In the square, a great armillary sphere turns below the bell tower. Shoot the sphere from across the street to keep the tower as an anchor. Or break two adjacent pillars facing the square, wait for the guards to arrive, then shoot out the third.</span></p>
+        <div class="zf-scenes">
+          <figure><img src="./games/zhufeng/img/pilot.webp" width="1920" height="1080" loading="lazy" decoding="async" alt=""><figcaption><strong><span class="lang-zh">檐下借风，空中交火</span><span class="lang-en">Fight on the swing</span></strong><span class="lang-zh">从街面跃起，绳钩咬住檐角，脚尖掠过灯笼。越过屋脊时展翼回身，刚才追你的那队守军就在脚下。</span><span class="lang-en">Let go just past the bottom of your swing to clear the rooftops. Spread your wings, turn and fire at the pursuers below.</span></figcaption></figure>
+          <figure><img src="./games/zhufeng/img/beam.webp" width="1920" height="1080" loading="lazy" decoding="async" alt=""><figcaption><strong><span class="lang-zh">断翼之后，湖上决战</span><span class="lang-en">A last stand on the lake</span></strong><span class="lang-zh">挂上机械龙「衔烛」的侧翼，贴近翼根开火。待它坠入锁风阵，绳钩与风翼一同失效。两次冲撞过后，龙息将横扫前方的石台。</span><span class="lang-en">Hook onto Xianzhu and shoot through its wing roots. On the platform below, the fallen dragon cuts off your line and wings. Dodge two charges, then watch its jaws for the first glint of a sweeping beam.</span></figcaption></figure>
+        </div>
+        <p><span class="lang-zh">每切断一处供能，就能从三枚风印里挑一枚带走。若拿到「弹射专家」和「超速射击」，试试在摆荡刚过最低点时松手。长风步枪的射速，会随着离索的速度一起提上去。</span><span class="lang-en">Choose one of three wind seals after each relay falls. If you pair Catapult with Rapid Fire, let go just past the low point of your swing. The faster you leave the line, the faster your rifle fires.</span></p>
+        <div class="zf-actions">
+          <a class="play-btn" href="./games/zhufeng/"><span class="lang-zh">进入游戏介绍 →</span><span class="lang-en">Explore the game →</span></a>
+          <a class="play-btn" href="https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip"><span class="lang-zh">下载 Windows 完整版 ↓</span><span class="lang-en">Get the Windows game ↓</span></a>
+        </div>
+      </article>
 
       <div class="entry">
         <div class="entry-header">
