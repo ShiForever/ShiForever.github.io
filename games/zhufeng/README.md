@@ -4,7 +4,9 @@
 
 **Windows 64 位　·　单人战役　·　中文　·　键盘与鼠标**
 
-[下载完整版（836 MB）](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip)　｜　[观看 1 分 36 秒实机](https://shiforever.github.io/games/zhufeng/#film)　｜　[下载 4K60 影像](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-4K60.mp4)　｜　[游戏介绍](https://shiforever.github.io/games/zhufeng/)
+[下载 Play15 预览版（1.00 GB）](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play15-preview/ZhuFeng-Play15-Preview-Windows.zip)　｜　[Play14 双角色版](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip)　｜　[观看 1 分 36 秒实机](https://shiforever.github.io/games/zhufeng/#film)　｜　[下载 4K60 影像](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-4K60.mp4)　｜　[游戏介绍](https://shiforever.github.io/games/zhufeng/)
+
+Play15 预览版使用岚，默认右键精瞄、左 Alt 挂索，标题页按 Y 对调。下方的双角色说明和实机影像对应 Play14。
 
 > 岚，最后一船过峡了。城里的人都平安。
 >
@@ -77,11 +79,12 @@
 
 前 22.5 秒在游戏内运镜，随后剪入同一局自动输入的战役实测，保留战斗界面与原速。音轨由本作配乐和游戏音效混合。原片按 3840 × 2160、60 帧逐帧录制，在线视频为 1080p60。实际运行帧率随配置与场景变化。
 
-[Play14 发布页](https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play14)
+[Play15 预览版说明](https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play15-preview)　｜　[Play14 发布页](https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play14)
 
 <details>
 <summary>文件校验值（SHA-256）</summary>
 
+- ZhuFeng-Play15-Preview-Windows.zip　`8f2b81fe010ea8d62778645baec9a85a8e2f690ff8afd40945154227a6148bb4`
 - ZhuFeng-Play14-Windows.zip　`85f8ac6a6a20523483fb0a9eb6b10af9c6d3f2896ae35290b67fc9a0ed5688f7`
 - ZhuFeng-Play14-4K60.mp4　`e8a12c5d9f2dc53c1b35e4fb9feb11422c5dd35c6f27dca67a4b07333dabb4b1`
 
