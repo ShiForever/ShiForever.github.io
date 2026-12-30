@@ -4,9 +4,9 @@
 
 **Windows 64 位　·　单人战役　·　中文　·　键盘与鼠标**
 
-[下载 Play16 完整版（0.95 GB）](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play16/ZhuFeng-Play16-Windows.zip)　｜　[Play15 预览版（1.00 GB）](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play15-preview/ZhuFeng-Play15-Preview-Windows.zip)　｜　[Play14 双角色版](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip)　｜　[观看 1 分 36 秒实机](https://shiforever.github.io/games/zhufeng/#film)　｜　[下载 4K60 影像](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-4K60.mp4)　｜　[游戏介绍](https://shiforever.github.io/games/zhufeng/)
+[下载 Play16 完整版（0.95 GB）](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play16/ZhuFeng-Play16-Windows.zip)　｜　[Play15 预览版（1.00 GB）](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play15-preview/ZhuFeng-Play15-Preview-Windows.zip)　｜　[Play14 双角色版](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play14/ZhuFeng-Play14-Windows.zip)　｜　[观看 Play16 实机（1 分 42 秒）](https://shiforever.github.io/games/zhufeng/#film)　｜　[下载 4K60 影像](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play16/ZhuFeng-Play16-4K60.mp4)　｜　[游戏介绍](https://shiforever.github.io/games/zhufeng/)
 
-Play16 完整版可选岚和雷电将军同人外观，标题页按 Q / E 切换。默认右键精瞄，按住鼠标侧键 4 挂索，松开断索。Ctrl 下蹲，疾跑时按下可滑铲。F2 可调整按键。下方的操作表和实机影像对应 Play14。
+Play16 完整版可选岚和雷电将军同人外观，标题页按 Q / E 切换。默认右键精瞄，按住鼠标侧键 4 挂索，松开断索。Ctrl 下蹲，疾跑时按下可滑铲。F2 可调整按键。实机影像为 Play16，下方的操作表沿用 Play14。
 
 > 岚，最后一船过峡了。城里的人都平安。
 >
@@ -77,7 +77,9 @@ Play16 完整版可选岚和雷电将军同人外观，标题页按 Q / E 切换
 
 ### 关于实机影像
 
-前 22.5 秒在游戏内运镜，随后剪入同一局自动输入的战役实测，保留战斗界面与原速。音轨由本作配乐和游戏音效混合。原片按 3840 × 2160、60 帧逐帧录制，在线视频为 1080p60。实际运行帧率随配置与场景变化。
+前 24 秒展示云阙城的昼夜景色，随后是夜市巷战、逐羽竞射、桥下摆荡、飞舟挂索和湖心龙战。影片录自 Play16 开发版，游玩片段使用雷电将军同人外观，由测试脚本控制角色，保留游戏界面和原速。音轨由本作配乐和游戏音效混合。原片逐帧录制为 4K60，在线播放为 1080p60。实际运行帧率随配置与场景变化。
+
+[下载 4K60 原片](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play16/ZhuFeng-Play16-4K60.mp4)　｜　[下载 1080p60 版](https://github.com/ShiForever/ShiForever.github.io/releases/download/zhufeng-play16/ZhuFeng-Play16-1080p60.mp4)
 
 [Play16 更新说明](https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play16)　｜　[Play15 预览版说明](https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play15-preview)　｜　[Play14 发布页](https://github.com/ShiForever/ShiForever.github.io/releases/tag/zhufeng-play14)
 
@@ -85,6 +87,8 @@ Play16 完整版可选岚和雷电将军同人外观，标题页按 Q / E 切换
 <summary>文件校验值（SHA-256）</summary>
 
 - ZhuFeng-Play16-Windows.zip　`d66240b7ace3e16c242a80c7576809eb5c60d38835176f4d0fabb0009aa692b0`
+- ZhuFeng-Play16-4K60.mp4　`c4e6dd32dae6587f2b6085288ffb16cc04ab331077988c1450cdc0cb4f6ddc63`
+- ZhuFeng-Play16-1080p60.mp4　`23dc60d36e91e63d84f33c5cd88eec9ffcaf074d3180924be13a3c55acc04f34`
 - ZhuFeng-Play15-Preview-Windows.zip　`8f2b81fe010ea8d62778645baec9a85a8e2f690ff8afd40945154227a6148bb4`
 - ZhuFeng-Play14-Windows.zip　`85f8ac6a6a20523483fb0a9eb6b10af9c6d3f2896ae35290b67fc9a0ed5688f7`
 - ZhuFeng-Play14-4K60.mp4　`e8a12c5d9f2dc53c1b35e4fb9feb11422c5dd35c6f27dca67a4b07333dabb4b1`
